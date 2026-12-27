@@ -13,6 +13,7 @@ const projects = {
 
     auren: {
         title: "Auren",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Auren/",
         category: "Business Website",
         subtitle: "A modern business website concept designed to communicate professionalism, build trust and create a strong digital presence.",
         overview: "Auren is a fictional business website concept focused on modern presentation, clean layouts and user-friendly navigation. The design explores how a business can communicate its identity, showcase its services and connect with potential customers through a professional online experience.",
@@ -371,7 +372,16 @@ projectVisual.className = `project-visual visual-${projectId}`;
 
     // Preview button
 
+    // Preview Website Button
+
+if (project.liveUrl) {
+    previewButton.href = project.liveUrl;
+    previewButton.target = "_blank";
+    previewButton.rel = "noopener noreferrer";
+    previewButton.hidden = false;
+} else {
     previewButton.hidden = true;
+}
 
 
     // Project features
