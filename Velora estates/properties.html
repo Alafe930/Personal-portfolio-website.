@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore premium properties for sale and rent with Velora Estates.">
+
+    <title>Explore Properties | Velora Estates</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/properties.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VELORA<span>.</span>
+                <small>ESTATES</small>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="properties.html" class="active">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+                <a href="contact.html" class="nav-cta">
+                    Get in Touch <span>↗</span>
+                </a>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navMenu"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="properties-hero">
+
+        <div class="container properties-hero-content">
+
+            <span class="section-label">
+                FIND YOUR NEXT ADDRESS
+            </span>
+
+            <h1>
+                Discover Exceptional<br>
+                <span>Properties.</span>
+            </h1>
+
+            <p>
+                Explore a curated collection of beautiful
+                homes, contemporary apartments and
+                outstanding investment opportunities.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Properties</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROPERTY LISTING -->
+    <section class="properties-section">
+
+        <div class="container">
+
+            <!-- LISTING HEADER -->
+            <div class="listing-heading">
+
+                <div>
+                    <span class="section-label">OUR PROPERTY COLLECTION</span>
+                    <h2>Explore Properties</h2>
+                    <p id="resultCount">Showing all properties</p>
+                </div>
+
+                <div class="sort-wrapper">
+                    <label for="sortProperties">Sort by:</label>
+
+                    <select id="sortProperties">
+                        <option value="default">Recommended</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- FILTER BAR -->
+            <div class="filter-panel">
+
+                <div class="filter-field">
+
+                    <label for="filterLocation">Location</label>
+
+                    <select id="filterLocation">
+                        <option value="">All Locations</option>
+                        <option value="lagos">Lagos</option>
+                        <option value="abuja">Abuja</option>
+                        <option value="ibadan">Ibadan</option>
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="filterType">Property Type</label>
+
+                    <select id="filterType">
+                        <option value="">All Types</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="house">House</option>
+                        <option value="duplex">Duplex</option>
+                        <option value="land">Land</option>
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="filterPurpose">Purpose</label>
+
+                    <select id="filterPurpose">
+                        <option value="">Buy or Rent</option>
+                        <option value="sale">For Sale</option>
+                        <option value="rent">For Rent</option>
+                    </select>
+
+                </div>
+
+
+                <button type="button" id="clearFilters" class="clear-filter">
+                    CLEAR FILTERS
+                </button>
+
+            </div>
+
+
+            <!-- PROPERTY GRID -->
+            <div class="listing-grid" id="listingGrid">
+
+
+                <!-- PROPERTY 1 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="lagos"
+                    data-type="duplex"
+                    data-purpose="sale"
+                    data-price="185000000"
+                >
+
+                    <a href="property-details.html?id=velora-001" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern luxury duplex"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            LEKKI PHASE 1, LAGOS
+                        </span>
+
+                        <h3>Modern Luxury Residence</h3>
+
+                        <div class="property-meta">
+                            <span>4 Bedrooms</span>
+                            <span>5 Bathrooms</span>
+                            <span>Duplex</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦185,000,000</strong>
+                            <a href="property-details.html?id=velora-001" aria-label="View Modern Luxury Residence">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 2 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="lagos"
+                    data-type="apartment"
+                    data-purpose="rent"
+                    data-price="12000000"
+                >
+
+                    <a href="property-details.html?id=velora-002" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                            alt="Contemporary apartment interior"
+                        >
+
+                        <span class="property-tag">FOR RENT</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            IKOYI, LAGOS
+                        </span>
+
+                        <h3>Contemporary City Apartment</h3>
+
+                        <div class="property-meta">
+                            <span>3 Bedrooms</span>
+                            <span>3 Bathrooms</span>
+                            <span>Apartment</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦12,000,000 / Year</strong>
+                            <a href="property-details.html?id=velora-002" aria-label="View Contemporary City Apartment">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 3 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="abuja"
+                    data-type="house"
+                    data-purpose="sale"
+                    data-price="250000000"
+                >
+
+                    <a href="property-details.html?id=velora-003" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                            alt="Elegant family home"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            MAITAMA, ABUJA
+                        </span>
+
+                        <h3>Elegant Family Home</h3>
+
+                        <div class="property-meta">
+                            <span>5 Bedrooms</span>
+                            <span>6 Bathrooms</span>
+                            <span>House</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦250,000,000</strong>
+                            <a href="property-details.html?id=velora-003" aria-label="View Elegant Family Home">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 4 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="lagos"
+                    data-type="house"
+                    data-purpose="sale"
+                    data-price="320000000"
+                >
+
+                    <a href="property-details.html?id=velora-004" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85"
+                            alt="Contemporary luxury family house"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            BANANA ISLAND, LAGOS
+                        </span>
+
+                        <h3>Signature Luxury Villa</h3>
+
+                        <div class="property-meta">
+                            <span>5 Bedrooms</span>
+                            <span>6 Bathrooms</span>
+                            <span>House</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦320,000,000</strong>
+                            <a href="property-details.html?id=velora-004" aria-label="View Signature Luxury Villa">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 5 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="ibadan"
+                    data-type="land"
+                    data-purpose="sale"
+                    data-price="35000000"
+                >
+
+                    <a href="property-details.html?id=velora-005" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+                            alt="Open land with green landscape"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            AKOBO, IBADAN
+                        </span>
+
+                        <h3>Prime Residential Land</h3>
+
+                        <div class="property-meta">
+                            <span>600 sqm</span>
+                            <span>Residential</span>
+                            <span>Land</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦35,000,000</strong>
+                            <a href="property-details.html?id=velora-005" aria-label="View Prime Residential Land">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 6 -->
+                <article
+                    class="property-card listing-card"
+                    data-location="abuja"
+                    data-type="apartment"
+                    data-purpose="rent"
+                    data-price="8500000"
+                >
+
+                    <a href="property-details.html?id=velora-006" class="property-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern apartment living room"
+                        >
+
+                        <span class="property-tag">FOR RENT</span>
+
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            WUSE 2, ABUJA
+                        </span>
+
+                        <h3>Modern Urban Apartment</h3>
+
+                        <div class="property-meta">
+                            <span>2 Bedrooms</span>
+                            <span>2 Bathrooms</span>
+                            <span>Apartment</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦8,500,000 / Year</strong>
+                            <a href="property-details.html?id=velora-006" aria-label="View Modern Urban Apartment">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="emptyState" hidden>
+
+                <h3>No Properties Found</h3>
+
+                <p>
+                    We couldn't find properties matching
+                    your selected filters. Try changing
+                    your search criteria.
+                </p>
+
+                <button type="button" id="emptyClearFilters">
+                    CLEAR SEARCH
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    VELORA<span>.</span>
+                    <small>ESTATES</small>
+                </a>
+
+                <p>
+                    Discover exceptional spaces and
+                    find a place that feels like home.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Explore</h4>
+
+                <a href="index.html">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Get in Touch</h4>
+
+                <a href="contact.html">Contact Our Team</a>
+                <a href="contact.html">Book a Viewing</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>© 2026 Velora Estates. All rights reserved.</p>
+
+            <span>EXCEPTIONAL SPACES. EXTRAORDINARY LIVING.</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/properties.js"></script>
+
+</body>
+</html>

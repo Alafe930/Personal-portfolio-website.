@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CareerConnect | Find Your Next Opportunity</title>
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <div class="container navbar">
+
+      <a href="index.html" class="logo">
+        Career<span>Connect</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle">
+        ☰
+      </button>
+
+      <nav id="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About Us</a>
+
+        <div class="nav-buttons">
+          <a href="login.html" class="login-btn">Log In</a>
+          <a href="register.html" class="register-btn">Get Started</a>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-content">
+
+      <span class="hero-label">
+        YOUR CAREER JOURNEY STARTS HERE
+      </span>
+
+      <h1>
+        Find the Job That
+        <span>Moves You Forward.</span>
+      </h1>
+
+      <p>
+        Discover exciting career opportunities, connect with
+        employers and take the next step towards your future.
+      </p>
+
+      <form class="search-box" id="hero-search">
+
+        <div class="search-field">
+          <label for="job-keyword">What job are you looking for?</label>
+          <input
+            type="text"
+            id="job-keyword"
+            placeholder="Job title or keyword"
+          >
+        </div>
+
+        <div class="search-field">
+          <label for="job-location">Where?</label>
+          <input
+            type="text"
+            id="job-location"
+            placeholder="City or location"
+          >
+        </div>
+
+        <button type="submit">Search Jobs</button>
+
+      </form>
+
+      <div class="popular-searches">
+        <span>Popular:</span>
+        <a href="jobs.html?keyword=Developer">Developer</a>
+        <a href="jobs.html?keyword=Designer">Designer</a>
+        <a href="jobs.html?keyword=Marketing">Marketing</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CATEGORIES -->
+  <section class="categories section-padding">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span>EXPLORE OPPORTUNITIES</span>
+        <h2>Popular Job Categories</h2>
+        <p>Find opportunities in industries that interest you.</p>
+      </div>
+
+      <div class="category-grid">
+
+        <a href="jobs.html?category=Technology" class="category-card">
+          <div class="category-icon">💻</div>
+          <h3>Technology</h3>
+          <p>Software, IT and more</p>
+        </a>
+
+        <a href="jobs.html?category=Design" class="category-card">
+          <div class="category-icon">🎨</div>
+          <h3>Design</h3>
+          <p>Creative opportunities</p>
+        </a>
+
+        <a href="jobs.html?category=Marketing" class="category-card">
+          <div class="category-icon">📈</div>
+          <h3>Marketing</h3>
+          <p>Growth and advertising</p>
+        </a>
+
+        <a href="jobs.html?category=Finance" class="category-card">
+          <div class="category-icon">💰</div>
+          <h3>Finance</h3>
+          <p>Banking and accounting</p>
+        </a>
+
+        <a href="jobs.html?category=Education" class="category-card">
+          <div class="category-icon">📚</div>
+          <h3>Education</h3>
+          <p>Teaching and training</p>
+        </a>
+
+        <a href="jobs.html?category=Healthcare" class="category-card">
+          <div class="category-icon">🏥</div>
+          <h3>Healthcare</h3>
+          <p>Medical opportunities</p>
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FEATURED JOBS -->
+  <section class="featured-jobs section-padding">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span>CAREER OPPORTUNITIES</span>
+        <h2>Featured Jobs</h2>
+        <p>Explore some of the latest opportunities.</p>
+      </div>
+
+      <div class="job-grid" id="featured-jobs">
+
+        <!-- Jobs will be loaded using JavaScript -->
+
+      </div>
+
+      <div class="center-button">
+        <a href="jobs.html" class="outline-btn">
+          Explore All Jobs →
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section-padding" id="how-it-works">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span>SIMPLE PROCESS</span>
+        <h2>How CareerConnect Works</h2>
+        <p>Your next opportunity is only a few steps away.</p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h3>Create Your Account</h3>
+          <p>Register and build your professional profile.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h3>Discover Opportunities</h3>
+          <p>Search and explore jobs that match your skills.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h3>Apply for Jobs</h3>
+          <p>Submit applications and track your progress.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- STATISTICS -->
+  <section class="statistics" id="about">
+
+    <div class="container stats-grid">
+
+      <div>
+        <h2>5,000+</h2>
+        <p>Job Opportunities</p>
+      </div>
+
+      <div>
+        <h2>2,000+</h2>
+        <p>Registered Job Seekers</p>
+      </div>
+
+      <div>
+        <h2>500+</h2>
+        <p>Employers</p>
+      </div>
+
+      <div>
+        <h2>1,200+</h2>
+        <p>Successful Connections</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CALL TO ACTION -->
+  <section class="cta section-padding">
+
+    <div class="container cta-content">
+
+      <h2>Ready to Take the Next Step?</h2>
+
+      <p>
+        Create your account today and discover opportunities
+        that can transform your career.
+      </p>
+
+      <a href="register.html" class="cta-btn">
+        Join CareerConnect
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-about">
+        <a href="index.html" class="logo">
+          Career<span>Connect</span>
+        </a>
+
+        <p>
+          Connecting talented people with opportunities
+          that help businesses and careers grow.
+        </p>
+      </div>
+
+      <div>
+        <h3>For Job Seekers</h3>
+        <a href="jobs.html">Browse Jobs</a>
+        <a href="register.html">Create Account</a>
+        <a href="seeker/dashboard.html">My Dashboard</a>
+      </div>
+
+      <div>
+        <h3>For Employers</h3>
+        <a href="register.html">Post a Job</a>
+        <a href="login.html">Employer Login</a>
+        <a href="employer/dashboard.html">Employer Dashboard</a>
+      </div>
+
+      <div>
+        <h3>Company</h3>
+        <a href="#about">About Us</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="mailto:hello@careerconnect.com">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 CareerConnect. All rights reserved.</p>
+    </div>
+
+  </footer>
+
+  <script src="scripts/jobs.js"></script>
+
+  <script src="scripts/app.js"></script>
+  
+</body>
+</html>

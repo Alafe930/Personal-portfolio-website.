@@ -1,0 +1,147 @@
+
+.auth-section {
+  min-height: 85vh;
+  padding: 55px 20px;
+  background: #f4f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 470px;
+  background: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(16, 35, 61, 0.08);
+}
+
+.auth-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-heading h1 {
+  color: #10233d;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.auth-heading p,
+.auth-switch {
+  color: #687386;
+  font-size: 14px;
+}
+
+.auth-card form label {
+  display: block;
+  margin: 16px 0 7px;
+  color: #26364b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-card form input,
+.auth-card form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce2e9;
+  border-radius: 7px;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.auth-card form input:focus,
+.auth-card form select:focus {
+  border-color: #10a36b;
+  box-shadow: 0 0 0 3px rgba(16, 163, 107, 0.1);
+}
+
+.auth-button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #10a36b;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: #0c8959;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.auth-switch a {
+  color: #10a36b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.form-message {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.form-message.error {
+  color: #d93025;
+}
+
+.form-message.success {
+  color: #0c8959;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-heading h1 {
+    font-size: 23px;
+  }
+}
+
+
+
+
+
+
+/* Fix mobile header alignment on auth pages */
+@media (max-width: 768px) {
+  .header .nav-container {
+    display: flex;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 70px;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: relative;
+  }
+
+  .header .logo {
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .header .menu-toggle {
+    display: block;
+    margin-left: auto;
+    position: static;
+    flex-shrink: 0;
+  }
+}

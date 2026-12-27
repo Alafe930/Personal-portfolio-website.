@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent Dashboard | EduManage</title>
+    <link rel="stylesheet" href="styles/parent-dashboard.css">
+</head>
+<body>
+
+<header class="top-header">
+    <div class="brand">
+        <h2>Edu<span>Manage</span></h2>
+    </div>
+    <div class="header-profile">
+        <span id="parent-header-name">Parent</span>
+        <div class="avatar" id="parent-avatar">P</div>
+    </div>
+</header>
+
+<main class="parent-container">
+
+    <section class="welcome-section">
+        <div>
+            <p class="eyebrow">PARENT PORTAL</p>
+            <h1>Welcome, <span id="parent-name">Parent</span></h1>
+            <p>Monitor your child's academic progress and school performance.</p>
+        </div>
+        <button id="logout-button" class="logout-btn">Logout</button>
+    </section>
+
+    <section class="child-section">
+        <h2>Student Information</h2>
+
+        <div class="child-selector">
+            <label for="child-select">Select Child</label>
+            <select id="child-select">
+                <option value="">Loading students...</option>
+            </select>
+        </div>
+
+        <div id="student-profile" class="profile-grid">
+            <div class="profile-item">
+                <span>Student Name</span>
+                <strong id="child-name">-</strong>
+            </div>
+            <div class="profile-item">
+                <span>Admission Number</span>
+                <strong id="child-admission">-</strong>
+            </div>
+            <div class="profile-item">
+                <span>Class</span>
+                <strong id="child-class">-</strong>
+            </div>
+            <div class="profile-item">
+                <span>Gender</span>
+                <strong id="child-gender">-</strong>
+            </div>
+            <div class="profile-item">
+                <span>Parent/Guardian</span>
+                <strong id="child-parent">-</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="results-section">
+        <div class="section-heading">
+            <div>
+                <h2>Academic Performance</h2>
+                <p>View your child's examination results.</p>
+            </div>
+        </div>
+
+        <div class="filter-grid">
+            <div>
+                <label for="term-select">Academic Term</label>
+                <select id="term-select">
+                    <option value="First Term">First Term</option>
+                    <option value="Second Term">Second Term</option>
+                    <option value="Third Term">Third Term</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="session-select">Academic Session</label>
+                <select id="session-select">
+                    <option value="">Select Session</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="summary-grid">
+            <div class="summary-card">
+                <span>Subjects</span>
+                <strong id="subject-count">0</strong>
+            </div>
+            <div class="summary-card">
+                <span>Total Score</span>
+                <strong id="total-score">0</strong>
+            </div>
+            <div class="summary-card">
+                <span>Average</span>
+                <strong id="average-score">0%</strong>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>CA</th>
+                        <th>Exam</th>
+                        <th>Total</th>
+                        <th>Grade</th>
+                        <th>Remark</th>
+                    </tr>
+                </thead>
+                <tbody id="result-list">
+                    <tr>
+                        <td colspan="6">Select a student to view results.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button id="print-button" class="print-btn">Print Results</button>
+        <p id="result-message" class="message"></p>
+    </section>
+
+    <footer class="dashboard-footer">
+        © <span id="footer-year">2026</span> EduManage. All rights reserved.
+    </footer>
+
+</main>
+
+<script src="scripts/parent-dashboard.js"></script>
+</body>
+</html>

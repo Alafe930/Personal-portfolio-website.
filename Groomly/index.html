@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GROOMLY | Men's Grooming Essentials</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    
+<header>
+    <div class="header-top">
+    <div class="logo">GROOM<span>LY.</span></div>
+
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+</div>
+
+    <nav id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="search-btn" onclick="document.getElementById('product-search').focus(); document.getElementById('products').scrollIntoView({behavior:'smooth'});">
+            Search
+        </button>
+
+        <button class="cart-btn">Cart (0)</button>
+    </div>
+</header>
+
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">THE MODERN MAN'S ESSENTIALS</p>
+
+            <h1>
+                LOOK GOOD.<br>
+                FEEL GOOD.<br>
+                <span>BE GROOMED.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover premium grooming essentials
+                designed to elevate your everyday routine.
+            </p>
+
+            <a href="#products" class="shop-btn">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=900"
+                alt="Men's grooming and beard care"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+
+        <div>
+            <h3>01.</h3>
+            <p>Premium Quality</p>
+        </div>
+
+        <div>
+            <h3>02.</h3>
+            <p>Everyday Essentials</p>
+        </div>
+
+        <div>
+            <h3>03.</h3>
+            <p>Made for Modern Men</p>
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCT SECTION -->
+    <section class="products" id="products">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Grooming Essentials</h2>
+        </div>
+
+        
+<div class="shop-controls">
+
+    <input
+        type="text"
+        id="product-search"
+        placeholder="Search grooming products..."
+    >
+
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Fragrances">Fragrances</button>
+        <button class="filter-btn" data-category="Skin Care">Skin Care</button>
+        <button class="filter-btn" data-category="Beard Care">Beard Care</button>
+    </div>
+
+</div>
+
+        <div id="product-list" class="product-grid">
+            <!-- Products will be added with JavaScript -->
+        </div>
+
+    </section>
+    
+    
+<!-- CART SECTION -->
+<section class="cart-section" id="cart-section" hidden>
+
+    <div class="section-heading">
+        <p>YOUR SELECTION</p>
+        <h2>Shopping Cart</h2>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+        <h3>Total: <span id="cart-total">₦0</span></h3>
+        <button id="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+</section>
+
+
+<!-- CHECKOUT SECTION -->
+
+<section class="checkout-section" id="checkout-section" hidden>
+
+    <div class="section-heading">
+        <p>ALMOST THERE</p>
+        <h2>Complete Your Order</h2>
+    </div>
+
+    <div class="checkout-container">
+
+        <form id="checkout-form">
+
+            <h3>Delivery Information</h3>
+
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name"
+                placeholder="Enter your full name" required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone"
+                placeholder="Enter your phone number" required>
+
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email"
+                placeholder="Enter your email address">
+
+            <label for="customer-address">Delivery Address</label>
+            <textarea id="customer-address"
+                placeholder="Enter your complete delivery address"
+                rows="4" required></textarea>
+
+            <label for="customer-city">City / State</label>
+            <input type="text" id="customer-city"
+                placeholder="e.g. Ibadan, Oyo State" required>
+
+            <button type="submit" id="place-order-btn">
+                Place Order
+            </button>
+
+        </form>
+
+        <div class="order-summary">
+
+            <h3>Order Summary</h3>
+
+            <div id="checkout-items"></div>
+
+            <h3 class="checkout-total">
+                Total: <span id="checkout-total">₦0</span>
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+            <p>EXPLORE YOUR STYLE</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <h3>Fragrances</h3>
+                <p>Leave a lasting impression.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Skin Care</h3>
+                <p>Take care of your skin.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Beard Care</h3>
+                <p>Keep your beard in shape.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <p>ABOUT GROOMLY</p>
+        <h2>Confidence begins with how you care for yourself.</h2>
+        <p>
+            We believe grooming is more than a routine.
+            It's a lifestyle. Discover essentials that
+            help you look sharp and feel confident.
+        </p>
+    </section>
+
+    
+<!-- CUSTOMER TESTIMONIALS -->
+
+<section class="testimonials">
+
+    <div class="section-heading">
+        <p>WHAT CUSTOMERS SAY</p>
+        <h2>Trusted by Men Who Care</h2>
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "The perfume smells amazing and lasts
+                throughout the day. Definitely worth it."
+            </p>
+            <h4>— Daniel O.</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "I love the quality of the beard oil.
+                My grooming routine has improved."
+            </p>
+            <h4>— Michael A.</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "Simple ordering process and great
+                product selection. I'll shop again."
+            </p>
+            <h4>— Samuel K.</h4>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+    <p>STAY IN THE LOOP</p>
+
+    <h2>Upgrade Your Grooming Routine</h2>
+
+    <p>
+        Get updates on new arrivals, special offers
+        and grooming tips.
+    </p>
+
+    <form id="newsletter-form">
+
+        <input
+            type="email"
+            id="newsletter-email"
+            placeholder="Enter your email address"
+            required
+        >
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+</section>
+
+    
+    
+    
+    <!-- FOOTER -->
+    
+<!-- GROOMLY FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <div class="logo">GROOM<span>LY.</span></div>
+
+            <p>
+                Helping men look good, feel confident
+                and stay well-groomed every day.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Customer Support</h3>
+
+            <a href="mailto:hello@groomly.com">Email Us</a>
+            <a href="#newsletter-form">Newsletter</a>
+            <a href="#products">Our Products</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+
+            <p>Email: hello@groomly.com</p>
+            <p>Phone: +234 800 000 0000</p>
+
+            <a
+                href="https://wa.me/2348000000000"
+                target="_blank"
+                rel="noopener"
+            >
+                Chat on WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 GROOMLY. All Rights Reserved.
+        </p>
+
+        <p>Designed with style. Built with confidence.</p>
+    </div>
+
+</footer>
+
+    
+<!-- PRODUCT DETAILS MODAL -->
+
+<div class="product-modal" id="product-modal" hidden>
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="close-modal">×</button>
+
+        <img id="modal-image" src="" alt="">
+
+        <div class="modal-info">
+            <p id="modal-category"></p>
+
+            <h2 id="modal-name"></h2>
+
+            <p id="modal-description"></p>
+
+            <h3 id="modal-price"></h3>
+
+            <button id="modal-add-cart">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+    
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+    href="https://wa.me/2348000000000"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Groomly on WhatsApp"
+>
+    WhatsApp
+</a>
+
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Velora Estates for property enquiries, consultations and viewing requests.">
+    <title>Contact Us | Velora Estates</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/contact.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+     <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VELORA<span>.</span>
+                <small>ESTATES</small>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="properties.html" class="active">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+                <a href="contact.html" class="nav-cta">
+                    Get in Touch <span>↗</span>
+                </a>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navMenu"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <span class="section-tag">WE'RE HERE TO HELP</span>
+            <h1>Let's Find Your <span>Next Property.</span></h1>
+            <p>
+                Whether you're buying, renting or exploring investment
+                opportunities, our team is ready to assist you.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2>We'd Love to <span>Hear From You.</span></h2>
+
+                <p class="contact-intro">
+                    Have a question or need professional guidance?
+                    Send us a message and let's start a conversation.
+                </p>
+
+                <div class="contact-info-list">
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">01</div>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>Speak directly with our team.</p>
+                            <a href="tel:+2340000000000">+234 000 000 0000</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">02</div>
+                        <div>
+                            <h3>Email Address</h3>
+                            <p>Send us your enquiries anytime.</p>
+                            <a href="mailto:info@veloraestates.com">
+                                info@veloraestates.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">03</div>
+                        <div>
+                            <h3>Our Location</h3>
+                            <p>Visit us for a personal consultation.</p>
+                            <span>Lagos, Nigeria</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a href="https://wa.me/234XXXXXXXXXX"
+                   class="contact-whatsapp"
+                   target="_blank"
+                   rel="noopener">
+                    <span>Chat With Us on WhatsApp</span>
+                    <span class="whatsapp-arrow">↗</span>
+                </a>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+                <div class="form-heading">
+                    <span class="section-tag">SEND AN ENQUIRY</span>
+                    <h2>How Can We <span>Assist You?</span></h2>
+                    <p>Fill in the details below and we'll get back to you.</p>
+                </div>
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="enquiryType">Enquiry Type</label>
+                            <select id="enquiryType" name="enquiryType" required>
+                                <option value="">Select an enquiry</option>
+                                <option value="Buying a Property">Buying a Property</option>
+                                <option value="Renting a Property">Renting a Property</option>
+                                <option value="Selling a Property">Selling a Property</option>
+                                <option value="Property Investment">Property Investment</option>
+                                <option value="General Enquiry">General Enquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What is your enquiry about?"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Tell us how we can help you..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        Send Message <span>↗</span>
+                    </button>
+
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="contact-cta">
+        <div class="contact-cta-content">
+            <span class="section-tag">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h2>Let's Make Your Property Goals a Reality.</h2>
+            <a href="properties.html" class="cta-button">
+                Explore Properties <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    VELORA<span>.</span>
+                    <small>ESTATES</small>
+                </a>
+
+                <p>
+                    Discover exceptional spaces and
+                    find a place that feels like home.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Explore</h4>
+
+                <a href="index.html">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Get in Touch</h4>
+
+                <a href="contact.html">Contact Our Team</a>
+                <a href="contact.html">Book a Viewing</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>© 2026 Velora Estates. All rights reserved.</p>
+
+            <span>EXCEPTIONAL SPACES. EXTRAORDINARY LIVING.</span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/contact.js"></script>
+
+</body>
+</html>

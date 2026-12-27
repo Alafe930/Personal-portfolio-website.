@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements | EduManage</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/announcements.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-user">
+            <span id="header-user-name">Administrator</span>
+            <button id="logout-button" type="button">Logout</button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="avatar" id="profile-avatar">A</div>
+            <h3 id="sidebar-user-name">Administrator</h3>
+            <p>School Administrator</p>
+        </div>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="classes.html">Classes</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="results.html">Results</a>
+            <a href="report-card.html">Report Cards</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="fees.html">School Fees</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="announcements.html" class="active">Announcements</a>
+        </nav>
+    </aside>
+
+    <!-- PAGE AREA -->
+    <div class="page-area">
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <div class="page-heading">
+                <h1>School Announcements</h1>
+                <p>Create and manage important school announcements.</p>
+            </div>
+
+            <!-- CREATE ANNOUNCEMENT -->
+            <section class="content-section">
+                <div class="section-heading">
+                    <h2>Create Announcement</h2>
+                    <p>Share important information with the school community.</p>
+                </div>
+
+                <form id="announcement-form">
+
+                    <div class="form-group">
+                        <label for="announcement-title">
+                            Announcement Title
+                        </label>
+                        <input
+                            type="text"
+                            id="announcement-title"
+                            placeholder="Enter announcement title"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="announcement-audience">
+                            Select Audience
+                        </label>
+                        <select id="announcement-audience" required>
+                            <option value="">Choose audience</option>
+                            <option value="Everyone">Everyone</option>
+                            <option value="Students">Students</option>
+                            <option value="Teachers">Teachers</option>
+                            <option value="Parents">Parents</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="announcement-message">
+                            Announcement Message
+                        </label>
+                        <textarea
+                            id="announcement-message"
+                            placeholder="Write your announcement here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" id="publish-button">
+                        Publish Announcement
+                    </button>
+
+                    <p id="announcement-feedback"></p>
+
+                </form>
+            </section>
+
+            <!-- ANNOUNCEMENT LIST -->
+            <section class="content-section">
+
+                <div class="section-heading">
+                    <h2>Published Announcements</h2>
+                    <p>View, search and manage published announcements.</p>
+                </div>
+
+                <div class="announcement-search">
+                    <input
+                        type="search"
+                        id="announcement-search"
+                        placeholder="Search announcements..."
+                    >
+                </div>
+
+                <div id="announcement-list">
+                    <!-- Announcements are displayed here by JavaScript -->
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="footer-year"></span>
+                EduManage. All Rights Reserved.
+            </p>
+            <p>Simplifying School Management, Empowering Education.</p>
+        </footer>
+
+    </div>
+
+    <script src="scripts/announcements.js"></script>
+
+</body>
+</html>

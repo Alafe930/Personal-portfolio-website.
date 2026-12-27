@@ -8,7 +8,7 @@ const formStatus = document.getElementById("formStatus");
 const submitBtn = document.getElementById("submitBtn");
 
 // Replace with your actual WhatsApp number
-const whatsappNumber = "234XXXXXXXXXX";
+const whatsappNumber = "2347063483091";
 
 
 contactForm.addEventListener("submit", (event) => {

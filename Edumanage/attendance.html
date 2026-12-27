@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management | EduManage</title>
+    <link rel="stylesheet" href="styles/attendance.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-user">
+            <span id="header-user-name">Administrator</span>
+            <button id="logout-button">Logout</button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="avatar" id="profile-avatar">A</div>
+            <h3 id="sidebar-user-name">Administrator</h3>
+            <p>Administrator</p>
+        </div>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="classes.html">Classes</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="results.html">Results</a>
+            <a href="attendance.html" class="active">Attendance</a>
+            <a href="report-card.html">Report Cards</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <section class="page-heading">
+            <h1>Attendance Management</h1>
+            <p>Record and monitor student attendance.</p>
+        </section>
+
+        <!-- ATTENDANCE FILTERS -->
+        <section class="attendance-controls">
+
+            <div class="form-group">
+                <label for="attendance-class">Select Class</label>
+                <select id="attendance-class">
+                    <option value="">Select a class</option>
+                    <option value="JSS1">JSS1</option>
+                    <option value="JSS2">JSS2</option>
+                    <option value="JSS3">JSS3</option>
+                    <option value="SS1">SS1</option>
+                    <option value="SS2">SS2</option>
+                    <option value="SS3">SS3</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="attendance-date">Attendance Date</label>
+                <input type="date" id="attendance-date">
+            </div>
+
+            <button type="button" id="load-students">
+                Load Students
+            </button>
+
+        </section>
+
+        <!-- ATTENDANCE SUMMARY -->
+        <section class="summary-grid">
+
+            <div class="summary-card">
+                <h3>Total Students</h3>
+                <p id="total-students">0</p>
+            </div>
+
+            <div class="summary-card present-card">
+                <h3>Present</h3>
+                <p id="present-count">0</p>
+            </div>
+
+            <div class="summary-card absent-card">
+                <h3>Absent</h3>
+                <p id="absent-count">0</p>
+            </div>
+
+            <div class="summary-card late-card">
+                <h3>Late</h3>
+                <p id="late-count">0</p>
+            </div>
+
+        </section>
+
+        <!-- ATTENDANCE TABLE -->
+        <section class="attendance-section">
+
+            <div class="section-heading">
+                <h2>Student Attendance</h2>
+                <p>Mark the attendance status of each student.</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S/N</th>
+                            <th>Admission Number</th>
+                            <th>Student Name</th>
+                            <th>Class</th>
+                            <th>Attendance Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="attendance-list">
+                        <tr>
+                            <td colspan="5">
+                                Select a class and date to load students.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="save-section">
+                <button type="button" id="save-attendance">
+                    Save Attendance
+                </button>
+            </div>
+
+            <p id="attendance-message"></p>
+
+        </section>
+
+        <!-- ATTENDANCE HISTORY -->
+        <section class="attendance-section history-section">
+
+            <div class="section-heading">
+                <h2>Attendance History</h2>
+                <p>View previously recorded attendance.</p>
+            </div>
+
+            <div class="form-group history-filter">
+                <label for="history-class">Filter by Class</label>
+                <select id="history-class">
+                    <option value="">All Classes</option>
+                    <option value="JSS1">JSS1</option>
+                    <option value="JSS2">JSS2</option>
+                    <option value="JSS3">JSS3</option>
+                    <option value="SS1">SS1</option>
+                    <option value="SS2">SS2</option>
+                    <option value="SS3">SS3</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Class</th>
+                            <th>Total Students</th>
+                            <th>Present</th>
+                            <th>Absent</th>
+                            <th>Late</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="attendance-history">
+                        <tr>
+                            <td colspan="6">No attendance records available.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="footer-year"></span>
+                EduManage. All rights reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="scripts/attendance.js"></script>
+
+</body>
+</html>

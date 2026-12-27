@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | The Gent's Edit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/product.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        THE MODERN MAN STARTS HERE — DISCOVER THE COLLECTION
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                THE GENT'S <span>EDIT.</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html"
+                   class="cart-icon-link"
+                   aria-label="Shopping cart">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8a3 3 0 0 1 6 0"></path>
+
+                    </svg>
+
+                    <span class="cart-count" id="cartCount">0</span>
+
+                </a>
+
+                <a href="shop.html" class="btn btn-primary header-cta">
+                    SHOP NOW
+                </a>
+
+                <button class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="nav-overlay" id="navOverlay"></div>
+
+        <div class="mobile-menu" id="mobileMenu">
+
+            <button class="menu-close" id="menuClose">
+                &times;
+            </button>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- BREADCRUMB -->
+    <div class="container product-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="shop.html">Shop</a>
+        <span>/</span>
+        <span id="breadcrumbProduct">Product</span>
+    </div>
+
+
+    <!-- PRODUCT DETAILS -->
+    <main class="product-page">
+
+        <div class="container">
+
+            <div class="product-detail-layout">
+
+                <div class="product-detail-image">
+
+                    <img
+                        id="detailImage"
+                        src=""
+                        alt="Product image">
+
+                    <span id="detailBadge" class="product-badge" hidden>
+                    </span>
+
+                </div>
+
+
+                <section class="product-information">
+
+                    <p class="product-category" id="detailCategory">
+                        CATEGORY
+                    </p>
+
+                    <h1 id="detailName">Product Name</h1>
+
+                    <div class="detail-rating">
+                        <span>★★★★★</span>
+                        <small id="detailRating">4.9</small>
+                    </div>
+
+                    <p class="detail-price" id="detailPrice">
+                        ₦0
+                    </p>
+
+                    <div class="product-description">
+                        <h2>Product Description</h2>
+
+                        <p id="detailDescription">
+                            Product description will appear here.
+                        </p>
+                    </div>
+
+                    <div class="detail-availability">
+                        <span></span>
+                        Available for order
+                    </div>
+
+
+                    <div class="detail-purchase">
+
+                        <div class="detail-quantity">
+
+                            <button id="quantityMinus"
+                                    type="button"
+                                    aria-label="Decrease quantity">
+                                −
+                            </button>
+
+                            <span id="detailQuantity">1</span>
+
+                            <button id="quantityPlus"
+                                    type="button"
+                                    aria-label="Increase quantity">
+                                +
+                            </button>
+
+                        </div>
+
+                        <button class="btn btn-primary detail-add-cart"
+                                id="detailAddToCart"
+                                type="button">
+                            ADD TO CART
+                        </button>
+
+                    </div>
+
+                    <p class="detail-note">
+                        A carefully selected essential for the modern gentleman.
+                    </p>
+
+                    <a href="shop.html" class="back-to-shop">
+                        &larr; BACK TO COLLECTION
+                    </a>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- RELATED PRODUCTS -->
+    <section class="related-products">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">COMPLETE YOUR ROUTINE</p>
+                <h2>You May Also Like</h2>
+            </div>
+
+            <div class="related-product-grid" id="relatedProducts">
+                <!-- Related products loaded by JavaScript -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-bottom">
+            <p>
+                &copy; 2026 THE GENT'S EDIT.
+                ALL RIGHTS RESERVED.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/product.js"></script>
+
+</body>
+</html>

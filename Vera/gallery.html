@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | VÉRA Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Good food. Great moments. Welcome to VÉRA.</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- GALLERY HERO -->
+    <section class="gallery-hero">
+
+        <div class="container gallery-hero-content">
+
+            <span class="section-label">A VISUAL EXPERIENCE</span>
+
+            <h1>The VÉRA <span>Gallery</span></h1>
+
+            <p>
+                A glimpse into our world of beautiful food,
+                elegant spaces and unforgettable moments.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY INTRODUCTION -->
+    <section class="gallery-intro">
+
+        <div class="container">
+
+            <span class="section-label">THE ART OF DINING</span>
+
+            <h2>Every Detail Tells <span>A Story.</span></h2>
+
+            <p>
+                From the presentation of our dishes to the atmosphere
+                of our dining space, discover the details that make
+                every VÉRA experience special.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY COLLECTION -->
+    <section class="gallery-section">
+
+        <div class="container">
+
+            <!-- FILTER BUTTONS -->
+            <div class="gallery-filters">
+
+                <button class="gallery-filter active" data-filter="all">
+                    All Photos
+                </button>
+
+                <button class="gallery-filter" data-filter="food">
+                    Our Food
+                </button>
+
+                <button class="gallery-filter" data-filter="interior">
+                    Interiors
+                </button>
+
+                <button class="gallery-filter" data-filter="dining">
+                    Dining Moments
+                </button>
+
+            </div>
+
+
+            <!-- IMAGE GRID -->
+            <div class="gallery-grid" id="galleryGrid">
+
+                <button class="gallery-item"
+                    data-category="food"
+                    data-full="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View fresh gourmet food">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+                        alt="Fresh gourmet meal"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Our Food</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="interior"
+                    data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View elegant restaurant interior">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=85"
+                        alt="Elegant restaurant interior"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Interiors</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="food"
+                    data-full="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View healthy gourmet dish">
+                    <img
+                        src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=85"
+                        alt="Colourful gourmet dish"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Our Food</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="dining"
+                    data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View fine dining table">
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=85"
+                        alt="Fine dining table setting"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Dining Moments</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="food"
+                    data-full="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View grilled food">
+                    <img
+                        src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=85"
+                        alt="Grilled food platter"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Our Food</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="interior"
+                    data-full="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View stylish restaurant interior">
+                    <img
+                        src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=85"
+                        alt="Stylish restaurant interior"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Interiors</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="dining"
+                    data-full="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View restaurant dining experience">
+                    <img
+                        src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=700&q=85"
+                        alt="Restaurant dining experience"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Dining Moments</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+
+                <button class="gallery-item"
+                    data-category="food"
+                    data-full="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1600&q=90"
+                    aria-label="View pasta dish">
+                    <img
+                        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85"
+                        alt="Beautifully prepared pasta"
+                        loading="lazy">
+                    <span class="gallery-item-overlay">
+                        <span>Our Food</span>
+                        <strong>View Image ↗</strong>
+                    </span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIGHTBOX -->
+    <div class="gallery-lightbox" id="galleryLightbox"
+        role="dialog" aria-modal="true" aria-label="Image viewer"
+        aria-hidden="true">
+
+        <button class="lightbox-close" id="lightboxClose"
+            aria-label="Close image viewer">
+            &times;
+        </button>
+
+        <button class="lightbox-prev" id="lightboxPrev"
+            aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img src="" alt="" id="lightboxImage">
+
+            <p id="lightboxCaption"></p>
+
+        </div>
+
+        <button class="lightbox-next" id="lightboxNext"
+            aria-label="Next image">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- GALLERY CTA -->
+    <section class="gallery-cta">
+
+        <div class="container">
+
+            <span class="section-label">YOUR EXPERIENCE AWAITS</span>
+
+            <h2>Come Create <span>Memories.</span></h2>
+
+            <p>
+                Beautiful food, a welcoming atmosphere and
+                moments worth sharing.
+            </p>
+
+            <a href="reservations.html" class="btn btn-primary">
+                Reserve Your Table
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        VÉRA<span>.</span>
+                        <small>RESTAURANT</small>
+                    </a>
+
+                    <p>
+                        Great food. Beautiful moments.
+                        An experience worth remembering.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="reservations.html">Reservations</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:hello@verarestaurant.com">Email Us</a>
+                    <a href="menu.html">Order Online</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                <p>MADE FOR GOOD TASTE.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/2348000000000"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Chat with us on WhatsApp">
+        ✆
+    </a>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/gallery.js"></script>
+
+</body>
+</html>

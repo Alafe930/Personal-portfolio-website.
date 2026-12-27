@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop Men's Essentials | The Gent's Edit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/shop.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        THE MODERN MAN STARTS HERE — DISCOVER THE COLLECTION
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                THE GENT'S <span>EDIT.</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html"
+                   class="cart-icon-link"
+                   aria-label="Shopping cart">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8a3 3 0 0 1 6 0"></path>
+
+                    </svg>
+
+                    <span class="cart-count" id="cartCount">0</span>
+
+                </a>
+
+                <a href="shop.html" class="btn btn-primary header-cta">
+                    SHOP NOW
+                </a>
+
+                <button class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="nav-overlay" id="navOverlay"></div>
+
+        <div class="mobile-menu" id="mobileMenu">
+
+            <button class="menu-close" id="menuClose">
+                &times;
+            </button>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- SHOP HERO -->
+    <section class="shop-hero">
+
+        <div class="container">
+
+            <p class="section-label">THE COLLECTION</p>
+
+            <h1>Essentials for the<br>Modern Gentleman.</h1>
+
+            <p>
+                Thoughtfully selected grooming, fragrance and everyday
+                essentials designed to elevate your routine.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP CONTENT -->
+    <main class="shop-page">
+
+        <div class="container">
+
+            <!-- SHOP TOOLBAR -->
+            <div class="shop-toolbar">
+
+                <div class="shop-result">
+                    <span id="productCount">8 products</span>
+                </div>
+
+                <div class="shop-controls">
+
+                    <div class="shop-search">
+                        <input type="search"
+                               id="productSearch"
+                               placeholder="Search products..."
+                               aria-label="Search products">
+
+                    </div>
+
+                    <select id="categoryFilter"
+                            aria-label="Filter by category">
+
+                        <option value="all">All Categories</option>
+                        <option value="fragrances">Fragrances</option>
+                        <option value="skincare">Skincare</option>
+                        <option value="beard">Beard & Hair</option>
+                        <option value="essentials">Everyday Essentials</option>
+
+                    </select>
+
+                    <select id="sortProducts"
+                            aria-label="Sort products">
+
+                        <option value="default">Sort: Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="shop-product-grid" id="shopProductGrid">
+
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card shop-product"
+                         data-category="fragrances"
+                         data-name="Signature Essence"
+                         data-price="28500">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">BESTSELLER</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700"
+                            alt="Signature Essence fragrance"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">FRAGRANCES</p>
+
+                        <h3>Signature Essence</h3>
+                        <a href="product.html?id=product-1"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.9</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦28,500</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-1"
+                                    data-name="Signature Essence"
+                                    data-price="28500">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card shop-product"
+                         data-category="skincare"
+                         data-name="Daily Skin Ritual"
+                         data-price="18000">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">NEW ARRIVAL</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700"
+                            alt="Daily Skin Ritual skincare"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">SKINCARE</p>
+
+                        <h3>Daily Skin Ritual</h3>
+                        <a href="product.html?id=product-2"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.8</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦18,000</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-2"
+                                    data-name="Daily Skin Ritual"
+                                    data-price="18000">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card shop-product"
+                         data-category="beard"
+                         data-name="Beard Care Essential"
+                         data-price="12500">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=700"
+                            alt="Beard Care Essential grooming product"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">BEARD & HAIR</p>
+
+                        <h3>Beard Care Essential</h3>
+                        <a href="product.html?id=product-3"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.7</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦12,500</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-3"
+                                    data-name="Beard Care Essential"
+                                    data-price="12500">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+                <article class="product-card shop-product"
+                         data-category="essentials"
+                         data-name="Everyday Comfort Pack"
+                         data-price="15000">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">POPULAR</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700"
+                            alt="Everyday Comfort Pack"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">EVERYDAY ESSENTIALS</p>
+
+                        <h3>Everyday Comfort Pack</h3>
+                        <a href="product.html?id=product-4"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.9</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦15,000</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-4"
+                                    data-name="Everyday Comfort Pack"
+                                    data-price="15000">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+                <article class="product-card shop-product"
+                         data-category="fragrances"
+                         data-name="Noir Oud"
+                         data-price="35000">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700"
+                            alt="Noir Oud fragrance"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">FRAGRANCES</p>
+
+                        <h3>Noir Oud</h3>
+                        <a href="product.html?id=product-5"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.8</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦35,000</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-5"
+                                    data-name="Noir Oud"
+                                    data-price="35000">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+                <article class="product-card shop-product"
+                         data-category="skincare"
+                         data-name="Gentleman's Face Wash"
+                         data-price="9500">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700"
+                            alt="Gentleman's Face Wash"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">SKINCARE</p>
+
+                        <h3>Gentleman's Face Wash</h3>
+                        <a href="product.html?id=product-6"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.7</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦9,500</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-6"
+                                    data-name="Gentleman's Face Wash"
+                                    data-price="9500">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+                <article class="product-card shop-product"
+                         data-category="beard"
+                         data-name="The Beard Tonic"
+                         data-price="11000">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700"
+                            alt="The Beard Tonic grooming product"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">BEARD & HAIR</p>
+
+                        <h3>The Beard Tonic</h3>
+                        <a href="product.html?id=product-7"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.8</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦11,000</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-7"
+                                    data-name="The Beard Tonic"
+                                    data-price="11000">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+                <article class="product-card shop-product"
+                         data-category="essentials"
+                         data-name="Daily Grooming Kit"
+                         data-price="22000">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">EDITOR'S PICK</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700"
+                            alt="Daily Grooming Kit"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <p class="product-category">EVERYDAY ESSENTIALS</p>
+
+                        <h3>Daily Grooming Kit</h3>
+                        <a href="product.html?id=product-8"
+   class="view-details">
+    VIEW DETAILS
+</a>
+
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <small>4.9</small>
+                        </div>
+
+                        <div class="product-bottom">
+
+                            <span class="product-price">₦22,000</span>
+
+                            <button class="add-to-cart"
+                                    data-id="product-8"
+                                    data-name="Daily Grooming Kit"
+                                    data-price="22000">
+                                ADD TO CART
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+            <div class="no-products" id="noProducts" hidden>
+
+                <h2>No products found</h2>
+
+                <p>Try another search or choose a different category.</p>
+
+                <button id="resetFilters" class="btn btn-primary">
+                    CLEAR FILTERS
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-bottom">
+            <p>
+                &copy; 2026 THE GENT'S EDIT.
+                ALL RIGHTS RESERVED.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/shop.js"></script>
+
+</body>
+</html>

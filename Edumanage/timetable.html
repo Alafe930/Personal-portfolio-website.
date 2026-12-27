@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Management | EduManage</title>
+    <link rel="stylesheet" href="styles/timetable.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-user">
+            <span id="header-user-name">Administrator</span>
+            <button id="logout-button">Logout</button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="avatar" id="profile-avatar">A</div>
+            <h3 id="sidebar-user-name">Administrator</h3>
+            <p>Administrator</p>
+        </div>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="classes.html">Classes</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="results.html">Results</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="fees.html">Fees Management</a>
+            <a href="timetable.html" class="active">Timetable</a>
+            <a href="report-card.html">Report Cards</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <section class="page-heading">
+            <h1>Timetable Management</h1>
+            <p>Create and manage weekly lesson schedules for all classes.</p>
+        </section>
+
+        <!-- TIMETABLE FORM -->
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>Create Lesson Schedule</h2>
+                <p>Assign subjects, teachers and periods to classes.</p>
+            </div>
+
+            <form id="timetable-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="timetable-class">Class</label>
+                        <select id="timetable-class" required>
+                            <option value="">Select Class</option>
+                            <option value="JSS1">JSS1</option>
+                            <option value="JSS2">JSS2</option>
+                            <option value="JSS3">JSS3</option>
+                            <option value="SS1">SS1</option>
+                            <option value="SS2">SS2</option>
+                            <option value="SS3">SS3</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timetable-day">Day</label>
+                        <select id="timetable-day" required>
+                            <option value="">Select Day</option>
+                            <option value="Monday">Monday</option>
+                            <option value="Tuesday">Tuesday</option>
+                            <option value="Wednesday">Wednesday</option>
+                            <option value="Thursday">Thursday</option>
+                            <option value="Friday">Friday</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timetable-subject">Subject</label>
+                        <select id="timetable-subject" required>
+                            <option value="">Select Subject</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timetable-teacher">Teacher</label>
+                        <select id="timetable-teacher" required>
+                            <option value="">Select Teacher</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timetable-start">Start Time</label>
+                        <input type="time" id="timetable-start" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timetable-end">End Time</label>
+                        <input type="time" id="timetable-end" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="timetable-submit">
+                    Save Lesson
+                </button>
+
+                <p id="timetable-message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- WEEKLY TIMETABLE -->
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>Weekly Timetable</h2>
+                <p>Select a class to view its weekly lesson schedule.</p>
+            </div>
+
+            <div class="timetable-filter">
+                <label for="view-class">Select Class</label>
+
+                <select id="view-class">
+                    <option value="">Select Class</option>
+                    <option value="JSS1">JSS1</option>
+                    <option value="JSS2">JSS2</option>
+                    <option value="JSS3">JSS3</option>
+                    <option value="SS1">SS1</option>
+                    <option value="SS2">SS2</option>
+                    <option value="SS3">SS3</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Time</th>
+                            <th>Subject</th>
+                            <th>Teacher</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="timetable-list">
+                        <tr>
+                            <td colspan="5">
+                                Select a class to view its timetable.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="footer-year"></span>
+                EduManage. All rights reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="scripts/timetable.js"></script>
+
+</body>
+</html>

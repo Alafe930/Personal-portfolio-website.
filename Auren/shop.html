@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore premium skincare, fragrances, beard care and body essentials at AUREN.">
+    <title>Shop All Products | AUREN</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="shop-page">
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above ₦50,000
+    </div>
+
+    <header class="shop-header">
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+
+        <nav class="shop-nav">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="index.html#about">Our Story</a>
+        </nav>
+
+        <button class="shop-bag-link" id="shopCartBtn">
+    Bag (<span id="shopCartCount">0</span>)
+</button>
+    </header>
+
+    <main>
+
+        <!-- SHOP INTRO -->
+        <section class="shop-hero">
+            <p class="section-eyebrow">THE AUREN COLLECTION</p>
+            <h1>Everyday Essentials.<br>Elevated Standards.</h1>
+            <p>
+                Discover thoughtfully selected grooming essentials
+                designed to make every day feel exceptional.
+            </p>
+        </section>
+
+        <!-- PRODUCT CATALOGUE -->
+        <section class="shop-catalogue" id="shopCatalogue">
+
+            <div class="shop-catalogue-heading">
+                <div>
+                    <p class="section-eyebrow">CURATED FOR YOU</p>
+                    <h2>Shop All Products</h2>
+                    <p id="productResultCount">8 products</p>
+                </div>
+
+                <div class="shop-sort">
+                    <label for="sortProducts">Sort by:</label>
+                    <select id="sortProducts">
+                        <option value="default">Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- CATEGORY FILTERS -->
+            <div class="shop-filters">
+                <button class="shop-filter active" data-filter="all">All Products</button>
+                <button class="shop-filter" data-filter="skincare">Skincare</button>
+                <button class="shop-filter" data-filter="fragrance">Fragrances</button>
+                <button class="shop-filter" data-filter="beard">Beard Care</button>
+                <button class="shop-filter" data-filter="body">Body Care</button>
+            </div>
+
+            <!-- PRODUCTS -->
+            <div class="shop-product-grid" id="shopProductGrid">
+
+                <article class="shop-product-card" data-category="skincare" data-name="Daily Facial Cleanser" data-price="18500">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700" alt="Daily facial cleanser">
+                        <span class="product-tag">Bestseller</span>
+                    </div>
+                    <div class="shop-product-info">
+                        <p>SKINCARE</p>
+                        <h3>Daily Facial Cleanser</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦18,500</strong>
+                            <button class="shop-add-btn" data-id="1" data-name="Daily Facial Cleanser" data-price="18500" data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="fragrance" data-name="Signature Eau de Parfum" data-price="35000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700" alt="Signature perfume">
+                        <span class="product-tag">Featured</span>
+                    </div>
+                    <div class="shop-product-info">
+                        <p>FRAGRANCE</p>
+                        <h3>Signature Eau de Parfum</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦35,000</strong>
+                            <button class="shop-add-btn" data-id="2" data-name="Signature Eau de Parfum" data-price="35000" data-image="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="beard" data-name="Premium Beard Oil" data-price="15000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=700" alt="Premium beard care">
+                    </div>
+                    <div class="shop-product-info">
+                        <p>BEARD CARE</p>
+                        <h3>Premium Beard Oil</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦15,000</strong>
+                            <button class="shop-add-btn" data-id="3" data-name="Premium Beard Oil" data-price="15000" data-image="https://images.unsplash.com/photo-1621607512214-68297480165e?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="body" data-name="Daily Body Essentials" data-price="22000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700" alt="Body care essentials">
+                    </div>
+                    <div class="shop-product-info">
+                        <p>BODY CARE</p>
+                        <h3>Daily Body Essentials</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦22,000</strong>
+                            <button class="shop-add-btn" data-id="4" data-name="Daily Body Essentials" data-price="22000" data-image="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="skincare" data-name="Hydrating Face Moisturiser" data-price="24000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700" alt="Face moisturiser">
+                    </div>
+                    <div class="shop-product-info">
+                        <p>SKINCARE</p>
+                        <h3>Hydrating Face Moisturiser</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦24,000</strong>
+                            <button class="shop-add-btn" data-id="5" data-name="Hydrating Face Moisturiser" data-price="24000" data-image="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="fragrance" data-name="Midnight Oud Cologne" data-price="42000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=700" alt="Luxury cologne">
+                    </div>
+                    <div class="shop-product-info">
+                        <p>FRAGRANCE</p>
+                        <h3>Midnight Oud Cologne</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦42,000</strong>
+                            <button class="shop-add-btn" data-id="6" data-name="Midnight Oud Cologne" data-price="42000" data-image="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="beard" data-name="Beard Grooming Kit" data-price="28000">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=700" alt="Beard grooming kit">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-product-info">
+                        <p>BEARD CARE</p>
+                        <h3>Beard Grooming Kit</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦28,000</strong>
+                            <button class="shop-add-btn" data-id="7" data-name="Beard Grooming Kit" data-price="28000" data-image="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="shop-product-card" data-category="body" data-name="Nourishing Body Lotion" data-price="19500">
+                    <div class="shop-product-image">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700" alt="Nourishing body lotion">
+                    </div>
+                    <div class="shop-product-info">
+                        <p>BODY CARE</p>
+                        <h3>Nourishing Body Lotion</h3>
+                        <div class="shop-product-bottom">
+                            <strong>₦19,500</strong>
+                            <button class="shop-add-btn" data-id="8" data-name="Nourishing Body Lotion" data-price="19500" data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700">Add to Bag +</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="shopNoResults" class="shop-no-results hidden">
+                No products found in this category.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="shop-footer">
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+        <p>The Art of Men's Grooming.</p>
+        <p>© 2026 AUREN. All rights reserved.</p>
+    </footer>
+    
+    
+    <!-- SHOPPING BAG DRAWER -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button id="cartClose">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty hidden" id="cartEmpty">
+        <p>Your bag is currently empty.</p>
+        <button id="continueShopping">Continue Shopping</button>
+    </div>
+
+    <div class="cart-footer hidden" id="cartFooter">
+
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₦0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">
+            Proceed to Checkout
+        </button>
+
+        <button id="keepShopping" class="keep-shopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+
+    <script src="scripts/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | The Gent's Edit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        THE MODERN MAN STARTS HERE — DISCOVER THE COLLECTION
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                THE GENT'S <span>EDIT.</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html"
+                   class="cart-icon-link"
+                   aria-label="Shopping cart">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8a3 3 0 0 1 6 0"></path>
+
+                    </svg>
+
+                    <span class="cart-count" id="cartCount">0</span>
+
+                </a>
+
+                <a href="shop.html" class="btn btn-primary header-cta">
+                    SHOP NOW
+                </a>
+
+                <button class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="nav-overlay" id="navOverlay"></div>
+
+        <div class="mobile-menu" id="mobileMenu">
+
+            <button class="menu-close" id="menuClose">
+                &times;
+            </button>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CHECKOUT -->
+    <main class="checkout-page">
+
+        <div class="container">
+
+            <div class="checkout-heading">
+                <p class="section-label">ALMOST YOURS</p>
+                <h1>Complete Your Order</h1>
+                <p>Just a few details before your essentials are on their way.</p>
+            </div>
+
+
+            <div class="checkout-layout">
+
+                <!-- CUSTOMER FORM -->
+                <section class="checkout-form-section">
+
+                    <form id="checkoutForm">
+
+                        <div class="checkout-form-heading">
+                            <span>01</span>
+                            <h2>Contact Information</h2>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="customerName">Full Name</label>
+                            <input type="text"
+                                   id="customerName"
+                                   name="customerName"
+                                   placeholder="Enter your full name"
+                                   required>
+                        </div>
+
+                        <div class="checkout-form-grid">
+
+                            <div class="checkout-field">
+                                <label for="customerEmail">Email Address</label>
+                                <input type="email"
+                                       id="customerEmail"
+                                       name="customerEmail"
+                                       placeholder="you@example.com"
+                                       required>
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="customerPhone">Phone Number</label>
+                                <input type="tel"
+                                       id="customerPhone"
+                                       name="customerPhone"
+                                       placeholder="08012345678"
+                                       required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="checkout-form-heading">
+                            <span>02</span>
+                            <h2>Delivery Information</h2>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="deliveryAddress">Delivery Address</label>
+                            <textarea id="deliveryAddress"
+                                      name="deliveryAddress"
+                                      rows="3"
+                                      placeholder="House number, street name and area"
+                                      required></textarea>
+                        </div>
+
+                        <div class="checkout-form-grid">
+
+                            <div class="checkout-field">
+                                <label for="deliveryCity">City</label>
+                                <input type="text"
+                                       id="deliveryCity"
+                                       name="deliveryCity"
+                                       placeholder="Your city"
+                                       required>
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="deliveryState">State</label>
+                                <select id="deliveryState"
+                                        name="deliveryState"
+                                        required>
+
+                                    <option value="">Select state</option>
+                                    <option>Abia</option>
+                                    <option>Adamawa</option>
+                                    <option>Akwa Ibom</option>
+                                    <option>Anambra</option>
+                                    <option>Bauchi</option>
+                                    <option>Bayelsa</option>
+                                    <option>Benue</option>
+                                    <option>Borno</option>
+                                    <option>Cross River</option>
+                                    <option>Delta</option>
+                                    <option>Ebonyi</option>
+                                    <option>Edo</option>
+                                    <option>Ekiti</option>
+                                    <option>Enugu</option>
+                                    <option>FCT</option>
+                                    <option>Gombe</option>
+                                    <option>Imo</option>
+                                    <option>Jigawa</option>
+                                    <option>Kaduna</option>
+                                    <option>Kano</option>
+                                    <option>Katsina</option>
+                                    <option>Kebbi</option>
+                                    <option>Kogi</option>
+                                    <option>Kwara</option>
+                                    <option>Lagos</option>
+                                    <option>Nasarawa</option>
+                                    <option>Niger</option>
+                                    <option>Ogun</option>
+                                    <option>Ondo</option>
+                                    <option>Osun</option>
+                                    <option>Oyo</option>
+                                    <option>Plateau</option>
+                                    <option>Rivers</option>
+                                    <option>Sokoto</option>
+                                    <option>Taraba</option>
+                                    <option>Yobe</option>
+                                    <option>Zamfara</option>
+
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="deliveryNotes">
+                                Delivery Instructions
+                                <span>(Optional)</span>
+                            </label>
+
+                            <textarea id="deliveryNotes"
+                                      name="deliveryNotes"
+                                      rows="3"
+                                      placeholder="Any helpful directions for delivery?"></textarea>
+                        </div>
+
+
+                        <div class="checkout-form-heading">
+                            <span>03</span>
+                            <h2>Payment Method</h2>
+                        </div>
+
+                        <div class="payment-option">
+
+                            <input type="radio"
+                                   id="payOnDelivery"
+                                   name="paymentMethod"
+                                   value="Pay on Delivery"
+                                   checked>
+
+                            <label for="payOnDelivery">
+                                <strong>Pay on Delivery</strong>
+                                <small>Payment arrangements will be confirmed with you.</small>
+                            </label>
+
+                        </div>
+
+                        <p class="checkout-demo-note">
+                            Demo checkout: no payment will be collected.
+                        </p>
+
+                        <button type="submit"
+                                class="btn btn-primary place-order-btn">
+                            PLACE ORDER
+                        </button>
+
+                    </form>
+
+                    <div id="orderSuccess" class="order-success" hidden>
+
+                        <div class="success-icon">&#10003;</div>
+
+                        <h2>Thank You!</h2>
+
+                        <p id="successMessage">
+                            Your demo order has been placed.
+                        </p>
+
+                        <a href="index.html" class="btn btn-primary">
+                            BACK TO HOME
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ORDER SUMMARY -->
+                <aside class="checkout-summary">
+
+                    <h2>Your Order</h2>
+
+                    <div id="checkoutItems">
+                        <!-- Products will be loaded here -->
+                    </div>
+
+                    <div class="checkout-summary-divider"></div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="checkoutSubtotal">₦0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span>To be confirmed</span>
+                    </div>
+
+                    <div class="checkout-summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="checkoutTotal">₦0</strong>
+                    </div>
+
+                    <a href="cart.html" class="edit-cart-link">
+                        EDIT YOUR BAG
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-bottom">
+            <p>
+                &copy; 2026 THE GENT'S EDIT.
+                ALL RIGHTS RESERVED.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | CareerConnect</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+
+  
+<header class="header">
+  <div class="container nav-container">
+
+    <a href="index.html" class="logo">
+      Career<span>Connect</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">
+      ☰
+    </button>
+
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="login.html">Log In</a>
+      
+    </nav>
+
+  </div>
+</header>
+
+
+  <main class="auth-section">
+    <div class="auth-card">
+      <div class="auth-heading">
+        <h1>Create your account</h1>
+        <p>Join CareerConnect and take the next step.</p>
+      </div>
+
+      <form id="register-form">
+        <label for="register-role">I want to join as</label>
+        <select id="register-role" required>
+          <option value="seeker">Job Seeker</option>
+          <option value="employer">Employer</option>
+        </select>
+
+        <label for="register-name">Full name</label>
+        <input type="text" id="register-name" placeholder="Enter your full name" required>
+
+        <div id="company-field" class="hidden">
+          <label for="company-name">Company name</label>
+          <input type="text" id="company-name" placeholder="Enter your company name">
+        </div>
+
+        <label for="register-email">Email address</label>
+        <input type="email" id="register-email" placeholder="you@example.com" required>
+
+        <label for="register-phone">Phone number</label>
+        <input type="tel" id="register-phone" placeholder="Enter your phone number" required>
+
+        <label for="register-password">Password</label>
+        <input type="password" id="register-password" placeholder="At least 6 characters" required>
+
+        <label for="confirm-password">Confirm password</label>
+        <input type="password" id="confirm-password" placeholder="Enter password again" required>
+
+        <p id="register-message" class="form-message" aria-live="polite"></p>
+
+        <button type="submit" class="auth-button">Create Account</button>
+      </form>
+
+      <p class="auth-switch">
+        Already have an account? <a href="login.html">Log in</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="scripts/app.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/register.js"></script>
+</body>
+</html>

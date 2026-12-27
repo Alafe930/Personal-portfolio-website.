@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | AUREN</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        Complimentary delivery on orders above ₦50,000
+    </div>
+
+    <!-- HEADER -->
+    <header class="shop-header">
+
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+
+        <nav class="shop-nav">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="index.html#about">Our Story</a>
+        </nav>
+
+        <a href="shop.html" class="shop-bag-link">
+            Explore Shop
+        </a>
+
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <p class="eyebrow">LET'S TALK</p>
+
+        <h1>We'd Love to <span>Hear From You.</span></h1>
+
+        <p>
+            Questions, feedback or just want to say hello?
+            Our team is always happy to connect.
+        </p>
+
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>Let's make your grooming experience better.</h2>
+
+                <p class="contact-description">
+                    Whether you need help choosing a product or have
+                    a question about an order, we're here to help.
+                </p>
+
+                <div class="contact-detail">
+
+                    <span class="contact-icon">✉</span>
+
+                    <div>
+                        <small>EMAIL US</small>
+                        <a href="mailto:princelyalafe@gmail.com">
+                            princelyalafe@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <span class="contact-icon">◷</span>
+
+                    <div>
+                        <small>SUPPORT HOURS</small>
+                        <p>Monday – Saturday</p>
+                        <p>9:00 AM – 5:00 PM</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <span class="contact-icon">⌖</span>
+
+                    <div>
+                        <small>LOCATION</small>
+                        <p>Lagos, Nigeria</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-social">
+
+                    <p>CONNECT WITH US</p>
+
+                    <a href="#" aria-label="Instagram">Instagram ↗</a>
+
+                    <a href="#" aria-label="Facebook">Facebook ↗</a>
+
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+
+                <p class="eyebrow">SEND US A MESSAGE</p>
+
+                <h2>How can we help?</h2>
+
+                <form id="contactForm">
+
+                    <div class="contact-form-row">
+
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+
+                            <input
+                                type="text"
+                                id="contactName"
+                                placeholder="Enter your name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contactSubject">Subject</label>
+
+                        <select id="contactSubject" required>
+
+                            <option value="">Select a subject</option>
+                            <option value="Product Enquiry">Product Enquiry</option>
+                            <option value="Order Support">Order Support</option>
+                            <option value="Delivery">Delivery</option>
+                            <option value="Returns">Returns</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contactMessage">Your Message</label>
+
+                        <textarea
+                            id="contactMessage"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <button type="submit" class="contact-submit-btn">
+                        Send Message
+                        <span>→</span>
+                    </button>
+
+                    <p id="contactStatus" class="contact-status"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="contact-bottom">
+
+        <p class="eyebrow">THE AUREN EXPERIENCE</p>
+
+        <h2>Good grooming starts with the right choices.</h2>
+
+        <a href="shop.html" class="contact-shop-btn">
+            Explore Our Collection
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="shop-footer">
+        <p>© 2026 AUREN. The Art of Men's Grooming.</p>
+    </footer>
+
+    <script src="scripts/contact.js"></script>
+
+</body>
+</html>

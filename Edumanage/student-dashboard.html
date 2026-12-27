@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | EduManage</title>
+    <link rel="stylesheet" href="styles/student-dashboard.css">
+</head>
+<body>
+
+    <header class="student-header">
+        <h2>Edu<span>Manage</span></h2>
+        <button id="logout-button">Logout</button>
+    </header>
+
+    <main class="student-container">
+
+        <section class="welcome-card">
+            <div>
+                <p>STUDENT PORTAL</p>
+                <h1>Welcome, <span id="student-name">Student</span>!</h1>
+                <p id="student-class">Your academic dashboard</p>
+            </div>
+            <div class="student-avatar" id="student-avatar">S</div>
+        </section>
+
+        <section class="profile-section">
+            <h2>My Profile</h2>
+
+            <div class="profile-grid">
+                <div>
+                    <small>Full Name</small>
+                    <p id="profile-name">-</p>
+                </div>
+
+                <div>
+                    <small>Admission Number</small>
+                    <p id="profile-admission">-</p>
+                </div>
+
+                <div>
+                    <small>Class</small>
+                    <p id="profile-class">-</p>
+                </div>
+
+                <div>
+                    <small>Gender</small>
+                    <p id="profile-gender">-</p>
+                </div>
+
+                <div>
+                    <small>Email Address</small>
+                    <p id="profile-email">-</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="section-heading">
+                <h2>My Academic Results</h2>
+                <select id="term-select">
+                    <option value="First Term">First Term</option>
+                    <option value="Second Term">Second Term</option>
+                    <option value="Third Term">Third Term</option>
+                </select>
+            </div>
+
+            <label for="session-select">Academic Session</label>
+            <select id="session-select">
+                <option value="">Select Session</option>
+            </select>
+
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <small>Subjects</small>
+                    <h2 id="subject-count">0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <small>Total Score</small>
+                    <h2 id="total-score">0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <small>Average</small>
+                    <h2 id="average-score">0%</h2>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>CA</th>
+                            <th>Exam</th>
+                            <th>Total</th>
+                            <th>Grade</th>
+                            <th>Remark</th>
+                        </tr>
+                    </thead>
+                    <tbody id="student-results">
+                        <tr>
+                            <td colspan="6">Select an academic session to view results.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> EduManage. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/student-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Report Card | EduManage</title>
+
+    <link rel="stylesheet" href="styles/admin-dashboard.css">
+
+    <style>
+        .report-controls {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group select,
+        .form-group input {
+            padding: 12px;
+            border: 1px solid #dce3eb;
+            border-radius: 6px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .generate-btn {
+            margin-top: 18px;
+            padding: 13px 20px;
+            border: none;
+            border-radius: 6px;
+            background: #10a36b;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .report-card {
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border: 1px solid #e8edf2;
+            border-radius: 8px;
+        }
+
+        .report-header {
+            text-align: center;
+            border-bottom: 3px solid #10a36b;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .report-header h2 {
+            color: #10233d;
+            margin-bottom: 5px;
+        }
+
+        .student-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .report-table-container {
+            overflow-x: auto;
+        }
+
+        .report-table {
+            width: 100%;
+            min-width: 600px;
+            border-collapse: collapse;
+        }
+
+        .report-table th,
+        .report-table td {
+            padding: 12px;
+            border: 1px solid #dce3eb;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .report-table th {
+            background: #10233d;
+            color: white;
+        }
+
+        .report-summary {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f4f7fb;
+            border-radius: 6px;
+        }
+
+        .report-summary p {
+            margin: 8px 0;
+        }
+
+        .print-btn {
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #10233d;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 600px) {
+            .report-controls {
+                grid-template-columns: 1fr;
+            }
+
+            .student-details {
+                grid-template-columns: 1fr;
+            }
+
+            .report-card {
+                padding: 15px;
+            }
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+
+            #report-card,
+            #report-card * {
+                visibility: visible;
+            }
+
+            #report-card {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                border: none;
+                margin: 0;
+            }
+
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-header">
+        <button id="sidebar-toggle" class="menu-toggle">☰</button>
+
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-profile">
+            <div id="header-avatar">A</div>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-profile">
+        <div class="profile-avatar" id="profile-avatar">A</div>
+        <h3 id="sidebar-user-name">Administrator</h3>
+        <p>Administrator</p>
+    </div>
+
+    <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="students.html" class="nav-link">Students</a>
+        <a href="teachers.html" class="nav-link">Teachers</a>
+        <a href="classes.html" class="nav-link active">Classes</a>
+        <a href="#" class="nav-link">Subjects</a>
+        <a href="#" class="nav-link">Results</a>
+        <a href="#" class="nav-link">Settings</a>
+        <a href="#" class="nav-link" id="logout-button">Logout</a>
+    </nav>
+
+</aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main-content">
+
+        <section class="welcome-section">
+            <h2>Student Report Cards</h2>
+            <p>Generate and print students' academic reports.</p>
+        </section>
+
+        <section class="dashboard-panel no-print">
+
+            <h2>Generate Report</h2>
+
+            <form id="report-form" class="report-controls">
+
+                <div class="form-group">
+                    <label for="report-class">Class</label>
+                    <select id="report-class" required>
+                        <option value="">Select Class</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-student">Student</label>
+                    <select id="report-student" required>
+                        <option value="">Select Student</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-term">Academic Term</label>
+                    <select id="report-term" required>
+                        <option value="">Select Term</option>
+                        <option value="First Term">First Term</option>
+                        <option value="Second Term">Second Term</option>
+                        <option value="Third Term">Third Term</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="report-session">Academic Session</label>
+                    <input type="text" id="report-session"
+                        placeholder="e.g. 2026/2027" required>
+                </div>
+
+                <button type="submit" class="generate-btn">
+                    Generate Report Card
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="report-card" class="report-card" style="display:none;">
+
+            <div class="report-header">
+                <h2>EduManage Secondary School</h2>
+                <p>STUDENT ACADEMIC REPORT</p>
+            </div>
+
+            <div id="student-details" class="student-details"></div>
+
+            <h3>Academic Performance</h3>
+
+            <div class="report-table-container">
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>CA (40)</th>
+                            <th>Exam (60)</th>
+                            <th>Total (100)</th>
+                            <th>Grade</th>
+                            <th>Remark</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="report-results"></tbody>
+                </table>
+            </div>
+
+            <div id="report-summary" class="report-summary"></div>
+
+        </section>
+
+        <div class="no-print">
+            <button id="print-report" class="print-btn"
+                style="display:none;">
+                Print Report Card
+            </button>
+        </div>
+
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="dashboard-year"></span>
+                <span>EduManage</span>. All Rights Reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="scripts/dashboard.js"></script>
+    <script src="scripts/report-card.js"></script>
+
+</body>
+</html>

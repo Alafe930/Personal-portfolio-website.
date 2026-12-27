@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Cart | VÉRA Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <p>GOOD FOOD. GREAT MOMENTS. <span>WELCOME TO VÉRA.</span></p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+    <!-- CART HERO -->
+    <section class="cart-hero">
+
+        <div class="container">
+
+            <span class="section-label">YOUR ORDER</span>
+
+            <h1>Your <span>Shopping Cart</span></h1>
+
+            <p>Review your selections and get ready for something delicious.</p>
+
+        </div>
+
+    </section>
+
+    <!-- CART SECTION -->
+    <section class="cart-section">
+
+        <div class="container">
+
+            <div class="cart-heading">
+                <div>
+                    <span class="section-label">ORDER SUMMARY</span>
+                    <h2>Your Selection</h2>
+                </div>
+
+                <a href="menu.html" class="continue-shopping">
+                    &larr; Continue Shopping
+                </a>
+            </div>
+
+            <div class="cart-layout">
+
+                <!-- CART ITEMS -->
+                <div class="cart-items-area">
+
+                    <div class="cart-items-header">
+                        <span>Your Items</span>
+                        <span id="cartItemCount">0 Items</span>
+                    </div>
+
+                    <div class="cart-items" id="cartItems">
+                        <!-- Cart items will be added here with JavaScript -->
+                    </div>
+
+                    <!-- EMPTY CART -->
+                    <div class="empty-cart" id="emptyCart" hidden>
+
+                        <div class="empty-cart-icon">
+                            <span>✦</span>
+                        </div>
+
+                        <h3>Your cart is waiting</h3>
+
+                        <p>You haven't added anything delicious yet.</p>
+
+                        <a href="menu.html" class="btn btn-primary">
+                            Explore Our Menu
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- ORDER SUMMARY -->
+                <aside class="cart-summary" id="cartSummary">
+
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="cartSubtotal">₦0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <strong id="deliveryFee">₦2,000</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="cartTotal">₦0</strong>
+                    </div>
+
+                    <a href="checkout.html" class="btn btn-primary checkout-btn" id="checkoutBtn">
+                        Proceed to Checkout
+                    </a>
+
+                    <p class="checkout-note">
+                        Your order details will be reviewed before confirmation.
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+     <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        VÉRA<span>.</span>
+                        <small>RESTAURANT</small>
+                    </a>
+
+                    <p>
+                        Great food. Beautiful moments.
+                        An experience worth remembering.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="reservations.html">Reservations</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:hello@verarestaurant.com">Email Us</a>
+                    <a href="menu.html">Order Online</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                <p>MADE FOR GOOD TASTE.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/2348000000000"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Chat with us on WhatsApp">
+        ✆
+    </a>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/cart.js"></script>
+
+</body>
+</html>

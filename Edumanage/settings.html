@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | EduManage</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/settings.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-user">
+            <span id="header-user-name">Administrator</span>
+            <button id="logout-button" type="button">Logout</button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-profile">
+            <div class="avatar" id="profile-avatar">A</div>
+            <h3 id="sidebar-user-name">Administrator</h3>
+            <p>School Administrator</p>
+        </div>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="classes.html">Classes</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="results.html">Results</a>
+            <a href="report-card.html">Report Cards</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="fees.html">School Fees</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="settings.html" class="active">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- PAGE AREA -->
+    <div class="page-area">
+
+        <main class="main-content">
+
+            <div class="page-heading">
+                <h1>System Settings</h1>
+                <p>Manage your school's information and academic preferences.</p>
+            </div>
+
+            <form id="settings-form">
+
+                <!-- SCHOOL PROFILE -->
+                <section class="settings-section">
+                    <div class="section-heading">
+                        <h2>School Profile</h2>
+                        <p>Update your school's basic information.</p>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="school-name">School Name</label>
+                            <input type="text" id="school-name"
+                                placeholder="Enter school name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="school-email">School Email</label>
+                            <input type="email" id="school-email"
+                                placeholder="Enter school email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="school-phone">Phone Number</label>
+                            <input type="tel" id="school-phone"
+                                placeholder="Enter phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="school-address">School Address</label>
+                            <input type="text" id="school-address"
+                                placeholder="Enter school address">
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- ACADEMIC SETTINGS -->
+                <section class="settings-section">
+                    <div class="section-heading">
+                        <h2>Academic Settings</h2>
+                        <p>Set the current academic session and term.</p>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="academic-session">
+                                Current Academic Session
+                            </label>
+                            <input type="text" id="academic-session"
+                                placeholder="e.g. 2026/2027">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="academic-term">Current Term</label>
+                            <select id="academic-term">
+                                <option value="">Select current term</option>
+                                <option value="First Term">First Term</option>
+                                <option value="Second Term">Second Term</option>
+                                <option value="Third Term">Third Term</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- ADMIN PROFILE -->
+                <section class="settings-section">
+                    <div class="section-heading">
+                        <h2>Administrator Profile</h2>
+                        <p>Update the administrator's display information.</p>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="admin-name">Administrator Name</label>
+                            <input type="text" id="admin-name"
+                                placeholder="Enter administrator name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="admin-email">Administrator Email</label>
+                            <input type="email" id="admin-email"
+                                placeholder="Enter administrator email">
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- SAVE SETTINGS -->
+                <div class="settings-actions">
+                    <button type="submit" id="save-settings">
+                        Save Settings
+                    </button>
+
+                    <p id="settings-feedback"></p>
+                </div>
+
+            </form>
+
+        </main>
+
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="footer-year"></span>
+                EduManage. All Rights Reserved.
+            </p>
+            <p>Simplifying School Management, Empowering Education.</p>
+        </footer>
+
+    </div>
+
+    <script src="scripts/settings.js"></script>
+
+</body>
+</html>

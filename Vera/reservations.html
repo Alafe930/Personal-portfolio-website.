@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve your table at VÉRA Restaurant for an unforgettable dining experience.">
+
+    <title>Reservations | VÉRA Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>An unforgettable dining experience awaits you at VÉRA.</p>
+    </div>
+
+    <!-- HEADER -->
+        <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <main>
+
+        <!-- RESERVATION HERO -->
+        <section class="reservation-hero">
+            <div class="container">
+
+                <p class="section-eyebrow">YOUR TABLE AWAITS</p>
+
+                <h1>Make a <span>Reservation</span></h1>
+
+                <p>
+                    Whether it's an intimate dinner, a special celebration,
+                    or simply a moment to unwind, we'd love to host you.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- RESERVATION SECTION -->
+        <section class="reservation-section">
+            <div class="container reservation-layout">
+
+                <!-- LEFT INFORMATION -->
+                <div class="reservation-info">
+
+                    <p class="section-eyebrow">THE VÉRA EXPERIENCE</p>
+
+                    <h2>A Place for <span>Beautiful Moments.</span></h2>
+
+                    <p class="reservation-description">
+                        At VÉRA, every visit is an opportunity to enjoy
+                        exceptional food, warm hospitality and an atmosphere
+                        designed to make every moment memorable.
+                    </p>
+
+                    <div class="reservation-detail">
+
+                        <h3>Opening Hours</h3>
+
+                        <p>Monday – Friday</p>
+                        <span>10:00 AM – 10:00 PM</span>
+
+                        <p>Saturday – Sunday</p>
+                        <span>12:00 PM – 11:00 PM</span>
+
+                    </div>
+
+                    <div class="reservation-detail">
+                        <h3>Need Assistance?</h3>
+
+                        <p>For special requests or group reservations, contact us.</p>
+
+                        <a href="https://wa.me/2348000000000"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Chat with us on WhatsApp
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- BOOKING FORM -->
+                <div class="reservation-form-wrapper">
+
+                    <div class="reservation-form-heading">
+                        <p class="section-eyebrow">BOOK YOUR EXPERIENCE</p>
+                        <h2>Reserve Your Table</h2>
+                        <p>Fill in your details to request a reservation.</p>
+                    </div>
+
+                    <form id="reservationForm" class="reservation-form">
+
+                        <div class="reservation-form-grid">
+
+                            <div class="form-group">
+                                <label for="reservationName">Full Name</label>
+                                <input
+                                    type="text"
+                                    id="reservationName"
+                                    name="name"
+                                    placeholder="Enter your full name"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationPhone">Phone Number</label>
+                                <input
+                                    type="tel"
+                                    id="reservationPhone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationEmail">Email Address</label>
+                                <input
+                                    type="email"
+                                    id="reservationEmail"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationGuests">Number of Guests</label>
+                                <select id="reservationGuests" name="guests" required>
+                                    <option value="">Select guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="7">7 Guests</option>
+                                    <option value="8">8 Guests</option>
+                                    <option value="9">9 Guests</option>
+                                    <option value="10">10 Guests</option>
+                                    <option value="More than 10">More than 10</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationDate">Reservation Date</label>
+                                <input
+                                    type="date"
+                                    id="reservationDate"
+                                    name="date"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationTime">Preferred Time</label>
+                                <select id="reservationTime" name="time" required>
+                                    <option value="">Select a time</option>
+                                    <option value="10:00 AM">10:00 AM</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="12:00 PM">12:00 PM</option>
+                                    <option value="1:00 PM">1:00 PM</option>
+                                    <option value="2:00 PM">2:00 PM</option>
+                                    <option value="3:00 PM">3:00 PM</option>
+                                    <option value="4:00 PM">4:00 PM</option>
+                                    <option value="5:00 PM">5:00 PM</option>
+                                    <option value="6:00 PM">6:00 PM</option>
+                                    <option value="7:00 PM">7:00 PM</option>
+                                    <option value="8:00 PM">8:00 PM</option>
+                                    <option value="9:00 PM">9:00 PM</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reservationOccasion">Special Occasion</label>
+
+                            <select id="reservationOccasion" name="occasion">
+                                <option value="None">No special occasion</option>
+                                <option value="Birthday">Birthday</option>
+                                <option value="Anniversary">Anniversary</option>
+                                <option value="Date Night">Date Night</option>
+                                <option value="Business Meeting">Business Meeting</option>
+                                <option value="Other Celebration">Other Celebration</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reservationNotes">Additional Requests</label>
+
+                            <textarea
+                                id="reservationNotes"
+                                name="notes"
+                                rows="4"
+                                placeholder="Tell us about any special requests..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary reservation-submit">
+                            Request Reservation
+                        </button>
+
+                        <p class="reservation-form-note">
+                            Submitting this form creates a demo reservation request.
+                            It does not confirm a real table booking.
+                        </p>
+
+                    </form>
+
+                    <!-- SUCCESS MESSAGE -->
+                    <div class="reservation-success" id="reservationSuccess" hidden>
+
+                        <div class="success-icon">✓</div>
+
+                        <h3>Reservation Request Received!</h3>
+
+                        <p>
+                            Thank you for choosing VÉRA. Your demo reservation
+                            request has been recorded in this browser.
+                        </p>
+
+                        <button type="button" id="newReservationBtn" class="btn btn-primary">
+                            Make Another Reservation
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+     <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        VÉRA<span>.</span>
+                        <small>RESTAURANT</small>
+                    </a>
+
+                    <p>
+                        Great food. Beautiful moments.
+                        An experience worth remembering.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="reservations.html">Reservations</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:hello@verarestaurant.com">Email Us</a>
+                    <a href="menu.html">Order Online</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                <p>MADE FOR GOOD TASTE.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/2348000000000"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with VÉRA on WhatsApp">
+        <span>✆</span>
+    </a>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/reservations.js"></script>
+
+</body>
+</html>

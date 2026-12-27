@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Experience exceptional dining at VÉRA Restaurant. Discover delicious meals, handcrafted dishes and unforgettable flavours.">
+
+    <title>VÉRA Restaurant | An Elevated Dining Experience</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MAIN STYLESHEET -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>GOOD FOOD. GREAT MOMENTS. <span>WELCOME TO VÉRA.</span></p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="section-label">
+                        <span></span> THE ART OF GREAT DINING
+                    </p>
+
+                    <h1>
+                        A Taste of
+                        <span>Something</span>
+                        Extraordinary.
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover exceptional flavours, thoughtfully
+                        prepared dishes and memorable moments.
+                        Welcome to the VÉRA experience.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="menu.html" class="btn btn-primary">
+                            Explore Our Menu
+                            <span>&rarr;</span>
+                        </a>
+
+                        <a href="reservations.html" class="btn btn-outline">
+                            Book a Table
+                        </a>
+
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="hero-note-line"></span>
+                        <p>CRAFTED WITH PASSION. SERVED WITH PURPOSE.</p>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-image-frame">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=1000&q=85"
+                            alt="Beautifully presented restaurant dish"
+                        >
+
+                    </div>
+
+                    <div class="hero-image-caption">
+                        <span>01 / 03</span>
+                        <p>THE VÉRA EXPERIENCE</p>
+                    </div>
+
+                    <div class="hero-decoration">V</div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO DISCOVER</span>
+                <span class="scroll-line"></span>
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="introduction">
+
+            <div class="container introduction-container">
+
+                <p class="section-label">
+                    <span></span> MORE THAN JUST A MEAL
+                </p>
+
+                <h2>
+                    Where passion meets
+                    <span>exceptional flavour.</span>
+                </h2>
+
+                <p>
+                    At VÉRA, dining is an experience worth remembering.
+                    From carefully selected ingredients to beautifully
+                    prepared meals, every detail is designed to make
+                    every visit special.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIGNATURE MENU -->
+        <section class="signature-menu" id="signatureMenu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="section-label">
+                            <span></span> OUR SELECTION
+                        </p>
+
+                        <h2>Signature <span>Dishes</span></h2>
+                    </div>
+
+                    <a href="menu.html" class="text-link">
+                        Explore Full Menu &rarr;
+                    </a>
+
+                </div>
+
+                <div class="signature-grid">
+
+                    <!-- FOOD CARD 1 -->
+                    <article class="signature-card">
+
+                        <div class="signature-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=700&q=85"
+                                alt="Grilled chicken wings"
+                            >
+                        </div>
+
+                        <div class="signature-info">
+                            <p>STARTERS</p>
+                            <h3>Crispy Chicken Wings</h3>
+                            <span>₦8,500</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FOOD CARD 2 -->
+                    <article class="signature-card">
+
+                        <div class="signature-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=85"
+                                alt="Grilled meat platter"
+                            >
+                        </div>
+
+                        <div class="signature-info">
+                            <p>MAIN COURSE</p>
+                            <h3>Grilled Chicken Platter</h3>
+                            <span>₦15,500</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FOOD CARD 3 -->
+                    <article class="signature-card">
+
+                        <div class="signature-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700&q=85"
+                                alt="Creamy pasta"
+                            >
+                        </div>
+
+                        <div class="signature-info">
+                            <p>PASTA</p>
+                            <h3>Creamy Alfredo Pasta</h3>
+                            <span>₦12,000</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+      
+        
+<!-- OUR PHILOSOPHY -->
+<section class="philosophy-section">
+
+    <div class="container philosophy-container">
+
+        <div class="philosophy-image">
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&q=85"
+                alt="Elegant restaurant dining atmosphere"
+                loading="lazy"
+            >
+
+            <div class="image-caption">
+                <span>THE VÉRA PHILOSOPHY</span>
+                <span>EST. 2026</span>
+            </div>
+        </div>
+
+        <div class="philosophy-content">
+
+            <p class="section-label">
+                <span></span> OUR PHILOSOPHY
+            </p>
+
+            <h2>
+                Every detail.
+                <span>Every flavour.</span>
+                Every moment.
+            </h2>
+
+            <p>
+                We believe exceptional dining begins long before
+                the first bite. It begins with the ingredients we
+                select, the care we put into preparation and the
+                atmosphere we create.
+            </p>
+
+            <p>
+                At VÉRA, we bring these elements together to create
+                an experience that celebrates good food and
+                meaningful moments.
+            </p>
+
+            <a href="about.html" class="text-link">
+                Discover Our Story &rarr;
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DINING EXPERIENCE -->
+<section class="experience-section">
+
+    <div class="container">
+
+        <div class="experience-heading">
+
+            <p class="section-label">
+                <span></span> THE VÉRA EXPERIENCE
+            </p>
+
+            <h2>
+                Made to be
+                <span>experienced.</span>
+            </h2>
+
+            <p>
+                More than food. An atmosphere, a feeling
+                and a reason to come back.
+            </p>
+
+        </div>
+
+        <div class="experience-grid">
+
+            <div class="experience-card experience-large">
+
+                <img
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000&q=85"
+                    alt="Fine dining food presentation"
+                    loading="lazy"
+                >
+
+                <div class="experience-overlay">
+                    <span>01</span>
+                    <h3>Thoughtful Dining</h3>
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&q=85"
+                    alt="Warm restaurant interior"
+                    loading="lazy"
+                >
+
+                <div class="experience-overlay">
+                    <span>02</span>
+                    <h3>Beautiful Atmosphere</h3>
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&q=85"
+                    alt="Fresh ingredients prepared for dining"
+                    loading="lazy"
+                >
+
+                <div class="experience-overlay">
+                    <span>03</span>
+                    <h3>Fresh Ingredients</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESERVATION CTA -->
+<section class="reservation-cta">
+
+    <div class="reservation-cta-content">
+
+        <p class="section-label">
+            <span></span> YOUR TABLE AWAITS
+        </p>
+
+        <h2>
+            Good food deserves
+            <span>good company.</span>
+        </h2>
+
+        <p>
+            Make your next dining moment memorable.
+            Reserve your table and experience VÉRA.
+        </p>
+
+        <a href="reservations.html" class="btn btn-primary">
+            Reserve Your Table
+            <span>&rarr;</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="container">
+
+                <div class="footer-main">
+
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo">
+                            VÉRA<span>.</span>
+                            <small>RESTAURANT</small>
+                        </a>
+
+                        <p>
+                            Great food. Beautiful moments.
+                            An experience worth remembering.
+                        </p>
+                    </div>
+
+                    <div class="footer-links">
+                        <h3>Explore</h3>
+                        <a href="menu.html">Our Menu</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="reservations.html">Reservations</a>
+                    </div>
+
+                    <div class="footer-links">
+                        <h3>Get in Touch</h3>
+                        <a href="mailto:hello@verarestaurant.com">
+                            Email Us
+                        </a>
+                        <a href="menu.html">Order Online</a>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                    <p>MADE FOR GOOD TASTE.</p>
+                </div>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+        href="https://wa.me/2348000000000"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with VÉRA on WhatsApp"
+    >
+        WA
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/script.js"></script>
+
+</body>
+</html>

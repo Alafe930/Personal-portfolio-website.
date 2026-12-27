@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium men's grooming essentials at AUREN.">
+    <title>Product Details | AUREN</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="product-page">
+
+    <div class="announcement-bar">
+        Complimentary delivery on orders above ₦50,000
+    </div>
+
+    <header class="shop-header">
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+
+        <nav class="shop-nav">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="index.html#about">Our Story</a>
+        </nav>
+
+        <button class="shop-bag-link" id="detailCartBtn">
+    Bag (<span id="detailCartCount">0</span>)
+</button>
+    </header>
+
+    <main class="product-detail-main">
+
+        <a href="shop.html" class="product-back-link">
+            ← Back to Shop
+        </a>
+
+        <section class="product-detail-layout">
+
+            <div class="product-detail-image">
+                <img id="detailImage" src="" alt="Product image">
+            </div>
+
+            <div class="product-detail-info">
+
+                <p class="section-eyebrow" id="detailCategory">
+                    PRODUCT CATEGORY
+                </p>
+
+                <h1 id="detailName">Product Name</h1>
+
+                <p class="detail-price" id="detailPrice">₦0</p>
+
+                <p class="detail-description" id="detailDescription"></p>
+
+                <div class="detail-divider"></div>
+
+                <p class="detail-label">QUANTITY</p>
+
+                <div class="detail-purchase-row">
+
+                    <div class="detail-quantity">
+                        <button id="quantityDecrease" aria-label="Decrease quantity">−</button>
+                        <span id="detailQuantity">1</span>
+                        <button id="quantityIncrease" aria-label="Increase quantity">+</button>
+                    </div>
+
+                    <button id="detailAddToBag" class="detail-add-btn">
+                        ADD TO BAG
+                    </button>
+
+                </div>
+
+                <p id="detailMessage" class="detail-message"></p>
+
+                <div class="detail-divider"></div>
+
+                <div class="product-information">
+                    <div>
+                        <span>Collection</span>
+                        <strong>AUREN Essentials</strong>
+                    </div>
+
+                    <div>
+                        <span>Category</span>
+                        <strong id="detailCategoryName">Grooming</strong>
+                    </div>
+
+                    <div>
+                        <span>Shopping</span>
+                        <strong>Secure demo checkout</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCT DESCRIPTION -->
+        <section class="product-story">
+            <p class="section-eyebrow">THE AUREN EXPERIENCE</p>
+            <h2>Designed for Your Everyday Ritual.</h2>
+            <p id="detailLongDescription"></p>
+        </section>
+
+        <!-- RELATED PRODUCTS -->
+        <section class="related-products">
+            <div class="related-heading">
+                <div>
+                    <p class="section-eyebrow">EXPLORE MORE</p>
+                    <h2>You May Also Like</h2>
+                </div>
+
+                <a href="shop.html">View All Products →</a>
+            </div>
+
+            <div class="related-product-grid" id="relatedProductGrid">
+                <!-- Related products generated with JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="shop-footer">
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+        <p>The Art of Men's Grooming.</p>
+        <p>© 2026 AUREN. All rights reserved.</p>
+    </footer>
+  
+  <!-- SHOPPING BAG DRAWER -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button id="cartClose">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty hidden" id="cartEmpty">
+        <p>Your bag is currently empty.</p>
+        <button id="continueShopping">Continue Shopping</button>
+    </div>
+
+    <div class="cart-footer hidden" id="cartFooter">
+
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₦0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">
+            Proceed to Checkout
+        </button>
+
+        <button id="keepShopping" class="keep-shopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+  
+  
+
+    <script src="scripts/product.js"></script>
+
+</body>
+</html>

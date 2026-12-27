@@ -1,0 +1,449 @@
+
+/* =====================================
+   TRIVEE EMPIRE
+   COLLECTIONS PAGE STYLES
+===================================== */
+
+
+/* =====================================
+   1. COLLECTIONS HERO
+===================================== */
+
+.collections-hero {
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    background: var(--dark);
+    overflow: hidden;
+}
+
+.collections-hero-content {
+    padding: 90px 8% 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.collections-hero-content h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(48px, 5.5vw, 75px);
+    font-weight: 400;
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.collections-hero-content h1 span {
+    display: block;
+    color: var(--champagne);
+    font-style: italic;
+}
+
+.collections-hero-content > p:not(.eyebrow) {
+    max-width: 400px;
+    color: var(--stone);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.collections-hero-image {
+    min-height: 570px;
+    position: relative;
+    overflow: hidden;
+}
+
+.collections-hero-image img {
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    transition: transform 1s ease;
+}
+
+.collections-hero-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =====================================
+   2. COLLECTION INTRODUCTION
+===================================== */
+
+.collection-intro {
+    background: var(--ivory);
+    color: var(--dark);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.collection-intro .container {
+    max-width: 850px;
+}
+
+.collection-intro .eyebrow {
+    color: var(--burgundy);
+}
+
+.collection-intro h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 5vw, 62px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.collection-intro h2 span {
+    color: var(--burgundy);
+    font-style: italic;
+    display: block;
+}
+
+.collection-intro > .container > p:last-child {
+    max-width: 580px;
+    margin: auto;
+    color: #68615b;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   3. COLLECTION LIST SECTION
+===================================== */
+
+.collection-list-section {
+    padding: 110px 0;
+    background: var(--dark);
+}
+
+.collection-page-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.collection-page-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 4vw, 54px);
+    font-weight: 400;
+}
+
+.collection-page-heading > p {
+    max-width: 330px;
+    color: var(--stone);
+    font-size: 12px;
+    line-height: 2;
+    padding-bottom: 8px;
+}
+
+
+/* =====================================
+   4. COLLECTION GRID
+===================================== */
+
+.collection-page-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 65px 30px;
+}
+
+.collection-page-card {
+    min-width: 0;
+}
+
+.collection-page-image {
+    display: block;
+    height: 520px;
+    position: relative;
+    overflow: hidden;
+    background: var(--dark-light);
+}
+
+.collection-page-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.collection-page-card:hover .collection-page-image img {
+    transform: scale(1.06);
+}
+
+
+/* IMAGE OVERLAY */
+
+.collection-page-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.35),
+        transparent 40%
+    );
+    pointer-events: none;
+}
+
+
+/* IMAGE NUMBER */
+
+.collection-number {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    z-index: 2;
+    color: var(--white);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* IMAGE ARROW */
+
+.collection-arrow {
+    position: absolute;
+    right: 22px;
+    bottom: 22px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ivory);
+    color: var(--dark);
+    font-size: 20px;
+    border-radius: 50%;
+    z-index: 2;
+    transition: 0.3s ease;
+}
+
+.collection-page-card:hover .collection-arrow {
+    background: var(--burgundy);
+    color: var(--white);
+    transform: rotate(45deg);
+}
+
+
+/* COLLECTION INFORMATION */
+
+.collection-page-info {
+    padding-top: 23px;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: start;
+    gap: 20px;
+}
+
+.collection-category {
+    color: var(--champagne);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.collection-page-info h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.collection-page-info > p {
+    color: var(--stone);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   5. BESPOKE CALL TO ACTION
+===================================== */
+
+.collection-bespoke {
+    padding: 115px 20px;
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(23,23,23,0.90),
+            rgba(23,23,23,0.90)
+        ),
+        url("https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1600&q=85")
+        center/cover no-repeat;
+}
+
+.collection-bespoke-content {
+    max-width: 760px;
+}
+
+.collection-bespoke-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.collection-bespoke-content h2 span {
+    display: block;
+    color: var(--champagne);
+    font-style: italic;
+}
+
+.collection-bespoke-content > p:not(.eyebrow) {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: var(--stone);
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   6. TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .collections-hero-content {
+        padding-left: 8%;
+        padding-right: 5%;
+    }
+
+    .collection-page-image {
+        height: 430px;
+    }
+
+    .collection-page-info {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+}
+
+
+/* =====================================
+   7. MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 700px) {
+
+    /* HERO */
+
+    .collections-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .collections-hero-content {
+        padding: 75px 7% 55px;
+    }
+
+    .collections-hero-content h1 {
+        font-size: 52px;
+    }
+
+    .collections-hero-content > p:not(.eyebrow) {
+        font-size: 12px;
+    }
+
+    .collections-hero-image {
+        min-height: 450px;
+    }
+
+
+    /* INTRODUCTION */
+
+    .collection-intro {
+        padding: 75px 0;
+    }
+
+    .collection-intro h2 {
+        font-size: 43px;
+    }
+
+
+    /* COLLECTION GRID */
+
+    .collection-list-section {
+        padding: 75px 0;
+    }
+
+    .collection-page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 35px;
+    }
+
+    .collection-page-heading h2 {
+        font-size: 40px;
+    }
+
+    .collection-page-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .collection-page-image {
+        height: 470px;
+    }
+
+    .collection-page-info {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 15px;
+    }
+
+    .collection-page-info h3 {
+        font-size: 23px;
+    }
+
+
+    /* BESPOKE */
+
+    .collection-bespoke {
+        padding: 85px 20px;
+    }
+
+    .collection-bespoke-content h2 {
+        font-size: 44px;
+    }
+
+}
+
+
+/* =====================================
+   8. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .collections-hero-content h1 {
+        font-size: 44px;
+    }
+
+    .collection-intro h2 {
+        font-size: 37px;
+    }
+
+    .collection-page-image {
+        height: 390px;
+    }
+
+    .collection-page-info {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-page-info h3 {
+        font-size: 22px;
+    }
+
+    .collection-bespoke-content h2 {
+        font-size: 38px;
+    }
+
+}
+
+

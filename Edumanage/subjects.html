@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subject Management | EduManage</title>
+    <link rel="stylesheet" href="styles/admin-dashboard.css">
+
+    <style>
+        .page-heading {
+            margin-bottom: 25px;
+        }
+
+        .page-heading h2 {
+            color: #10233d;
+            margin-bottom: 8px;
+        }
+
+        .subject-form {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: #263445;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select {
+            padding: 12px;
+            border: 1px solid #dce3eb;
+            border-radius: 6px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .subject-form button {
+            background: #10a36b;
+            color: white;
+            border: none;
+            padding: 13px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            grid-column: 1 / -1;
+        }
+
+        .subject-form button:hover {
+            background: #087c50;
+        }
+
+        .subject-search {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px;
+            border: 1px solid #dce3eb;
+            border-radius: 6px;
+            margin: 15px 0;
+            box-sizing: border-box;
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .subject-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+        }
+
+        .subject-table th,
+        .subject-table td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf2;
+            font-size: 13px;
+        }
+
+        .subject-table th {
+            background: #f4f7fb;
+            color: #10233d;
+        }
+
+        .edit-btn,
+        .delete-btn {
+            border: none;
+            padding: 7px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 3px;
+        }
+
+        .edit-btn {
+            background: #e5f2ff;
+            color: #1765a5;
+        }
+
+        .delete-btn {
+            background: #ffe8e8;
+            color: #c62828;
+        }
+
+        @media (max-width: 600px) {
+            .subject-form {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-header">
+        <button id="sidebar-toggle" class="menu-toggle">☰</button>
+
+        <div class="brand">
+            <h2>Edu<span>Manage</span></h2>
+        </div>
+
+        <div class="header-profile">
+            <div id="header-avatar">A</div>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-profile">
+        <div class="profile-avatar" id="profile-avatar">A</div>
+        <h3 id="sidebar-user-name">Administrator</h3>
+        <p>Administrator</p>
+    </div>
+
+    <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="students.html" class="nav-link">Students</a>
+        <a href="teachers.html" class="nav-link">Teachers</a>
+        <a href="classes.html" class="nav-link active">Classes</a>
+        <a href="#" class="nav-link">Subjects</a>
+        <a href="#" class="nav-link">Results</a>
+        <a href="#" class="nav-link">Settings</a>
+        <a href="#" class="nav-link" id="logout-button">Logout</a>
+    </nav>
+
+</aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main-content">
+
+        <section class="welcome-section">
+            <h2>Subject Management</h2>
+            <p>Manage subjects and assign teachers to classes.</p>
+        </section>
+
+        <section class="dashboard-panel">
+
+            <div class="page-heading">
+                <h2>Add New Subject</h2>
+                <p>Enter the subject details below.</p>
+            </div>
+
+            <form id="subject-form" class="subject-form">
+
+                <div class="form-group">
+                    <label for="subject-name">Subject Name</label>
+                    <input type="text" id="subject-name"
+                        placeholder="e.g. Mathematics" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject-code">Subject Code</label>
+                    <input type="text" id="subject-code"
+                        placeholder="e.g. MTH101">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject-class">Assigned Class</label>
+                    <select id="subject-class" required>
+                        <option value="">Select Class</option>
+                        <option value="JSS1">JSS1</option>
+                        <option value="JSS2">JSS2</option>
+                        <option value="JSS3">JSS3</option>
+                        <option value="SS1">SS1</option>
+                        <option value="SS2">SS2</option>
+                        <option value="SS3">SS3</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject-teacher">Subject Teacher</label>
+                    <select id="subject-teacher" required>
+                        <option value="">Select Teacher</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="subject-submit">
+                    Add Subject
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="dashboard-panel">
+
+            <h2>Registered Subjects</h2>
+
+            <input
+                type="search"
+                id="subject-search"
+                class="subject-search"
+                placeholder="Search by subject, code or class..."
+            >
+
+            <div class="table-container">
+                <table class="subject-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Code</th>
+                            <th>Class</th>
+                            <th>Teacher</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="subject-list">
+                        <tr>
+                            <td colspan="5">No subjects registered yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>
+                &copy; <span id="dashboard-year"></span>
+                <span>EduManage</span>.
+                All Rights Reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="scripts/dashboard.js"></script>
+    <script src="scripts/subjects.js"></script>
+
+</body>
+</html>

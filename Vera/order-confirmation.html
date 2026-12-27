@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmed | VÉRA Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+   <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <p>GOOD FOOD. GREAT MOMENTS. <span>WELCOME TO VÉRA.</span></p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CONFIRMATION PAGE -->
+    <main class="confirmation-section">
+
+        <div class="container">
+
+            <div class="confirmation-card">
+
+                <div class="confirmation-icon">
+                    ✓
+                </div>
+
+                <span class="section-label">ORDER CONFIRMATION</span>
+
+                <h1 id="confirmationTitle">Thank You!</h1>
+
+                <p class="confirmation-message" id="confirmationMessage">
+                    Your order has been received.
+                </p>
+
+                <div class="confirmation-reference">
+
+                    <span>YOUR ORDER REFERENCE</span>
+
+                    <strong id="confirmationNumber">Loading...</strong>
+
+                </div>
+
+                <!-- CUSTOMER DETAILS -->
+                <div class="confirmation-details">
+
+                    <h2>Delivery Information</h2>
+
+                    <div class="confirmation-detail-row">
+                        <span>Customer</span>
+                        <strong id="confirmationName">-</strong>
+                    </div>
+
+                    <div class="confirmation-detail-row">
+                        <span>Phone Number</span>
+                        <strong id="confirmationPhone">-</strong>
+                    </div>
+
+                    <div class="confirmation-detail-row">
+                        <span>Delivery Address</span>
+                        <strong id="confirmationAddress">-</strong>
+                    </div>
+
+                    <div class="confirmation-detail-row">
+                        <span>Payment Method</span>
+                        <strong id="confirmationPayment">-</strong>
+                    </div>
+
+                </div>
+
+                <!-- ORDER ITEMS -->
+                <div class="confirmation-order">
+
+                    <h2>Order Summary</h2>
+
+                    <div id="confirmationItems">
+                        <!-- Items added with JavaScript -->
+                    </div>
+
+                    <div class="confirmation-total">
+                        <span>Total Paid / Due</span>
+                        <strong id="confirmationTotal">₦0</strong>
+                    </div>
+
+                </div>
+
+                <p class="confirmation-notice">
+                    This is a portfolio demonstration. No real order
+                    has been transmitted and no payment has been processed.
+                </p>
+
+                <a href="menu.html" class="btn btn-primary confirmation-btn">
+                    Continue Exploring VÉRA
+                </a>
+
+                <a href="index.html" class="confirmation-home-link">
+                    Return to Homepage
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+   <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        VÉRA<span>.</span>
+                        <small>RESTAURANT</small>
+                    </a>
+
+                    <p>
+                        Great food. Beautiful moments.
+                        An experience worth remembering.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="reservations.html">Reservations</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:hello@verarestaurant.com">Email Us</a>
+                    <a href="menu.html">Order Online</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                <p>MADE FOR GOOD TASTE.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <a href="https://wa.me/2348000000000"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Chat with us on WhatsApp">
+        ✆
+    </a>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/confirmation.js"></script>
+
+</body>
+</html>

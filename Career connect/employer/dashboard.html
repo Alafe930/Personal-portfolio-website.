@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employer Dashboard | CareerConnect</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">
+        Career<span>Connect</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+      <nav id="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../jobs.html">Find Jobs</a>
+        <a href="#" id="logout-link">Log Out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+      <div>
+        <p class="welcome-label">EMPLOYER DASHBOARD</p>
+        <h1>Welcome, <span id="employer-name">Employer</span>!</h1>
+        <p>Manage your vacancies and find the right people for your team.</p>
+      </div>
+
+      <button class="dashboard-primary-btn" id="show-job-form">
+        + Post a Job
+      </button>
+    </section>
+
+    <section class="dashboard-stats">
+      <div class="stat-card">
+        <p>Jobs Posted</p>
+        <h2 id="total-jobs">0</h2>
+        <span>Your published vacancies</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Total Applicants</p>
+        <h2 id="total-applicants">0</h2>
+        <span>Applications received</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Pending Review</p>
+        <h2 id="pending-review">0</h2>
+        <span>Awaiting your decision</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Accepted</p>
+        <h2 id="total-accepted">0</h2>
+        <span>Successful applications</span>
+      </div>
+    </section>
+
+    <section class="dashboard-panel employer-profile">
+      <div>
+        <h2 id="company-name">Company Name</h2>
+        <p>Employer account</p>
+      </div>
+      <span class="employer-account-label">Verified demo account</span>
+    </section>
+
+    <section class="dashboard-panel job-form-panel hidden" id="job-form-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Post a New Job</h2>
+          <p>Provide details about the vacancy.</p>
+        </div>
+        <button type="button" class="close-form" id="close-job-form">×</button>
+      </div>
+
+      <form id="job-form" class="job-post-form">
+
+        <div class="form-grid">
+          <div>
+            <label for="job-title">Job Title</label>
+            <input type="text" id="job-title" required
+              placeholder="e.g. Frontend Developer">
+          </div>
+
+          <div>
+            <label for="job-location">Location</label>
+            <input type="text" id="job-location" required
+              placeholder="e.g. Lagos or Remote">
+          </div>
+
+          <div>
+            <label for="job-category">Category</label>
+            <select id="job-category" required>
+              <option value="">Select category</option>
+              <option>Technology</option>
+              <option>Design</option>
+              <option>Marketing</option>
+              <option>Finance</option>
+              <option>Education</option>
+              <option>Customer Service</option>
+              <option>Engineering</option>
+              <option>Healthcare</option>
+              <option>Administration</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="job-type">Employment Type</label>
+            <select id="job-type" required>
+              <option value="">Select employment type</option>
+              <option>Full-time</option>
+              <option>Part-time</option>
+              <option>Contract</option>
+              <option>Internship</option>
+              <option>Remote</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="job-salary">Salary Range</label>
+            <input type="text" id="job-salary" required
+              placeholder="e.g. ₦200,000 - ₦300,000">
+          </div>
+
+          <div>
+            <label for="job-experience">Experience Level</label>
+            <select id="job-experience" required>
+              <option value="">Select experience</option>
+              <option>Entry-level</option>
+              <option>Intermediate</option>
+              <option>Experienced</option>
+              <option>Senior</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="job-description">Job Description</label>
+          <textarea id="job-description" rows="5" required
+            placeholder="Describe the role and responsibilities..."></textarea>
+        </div>
+
+        <div>
+          <label for="job-requirements">Requirements</label>
+          <textarea id="job-requirements" rows="4" required
+            placeholder="Enter each requirement on a new line..."></textarea>
+        </div>
+
+        <p id="job-form-message" class="form-message" aria-live="polite"></p>
+
+        <button type="submit" class="dashboard-primary-btn">
+          Publish Job
+        </button>
+      </form>
+    </section>
+
+    <section class="dashboard-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Your Job Listings</h2>
+          <p>Manage the vacancies published by your company.</p>
+        </div>
+      </div>
+
+      <div id="employer-jobs">
+        <p class="empty-state">Loading your job listings...</p>
+      </div>
+    </section>
+
+    <section class="dashboard-panel" id="applicants-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Applicants</h2>
+          <p>Review applications submitted to your company.</p>
+        </div>
+      </div>
+
+      <div id="employer-applicants">
+        <p class="empty-state">Select a job to review applicants.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 CareerConnect. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../scripts/auth.js"></script>
+  <script src="../scripts/jobs.js"></script>
+  <script src="../scripts/applications.js"></script>
+  <script src="../scripts/employer-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Professional Profile | CareerConnect</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">
+        Career<span>Connect</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+      <nav id="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../jobs.html">Find Jobs</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" id="logout-link">Log Out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+      <div>
+        <p class="welcome-label">PROFESSIONAL PROFILE</p>
+        <h1>Build your career profile</h1>
+        <p>Show employers what you can bring to their organisation.</p>
+      </div>
+
+      <a href="dashboard.html" class="dashboard-primary-btn">
+        Back to Dashboard
+      </a>
+    </section>
+
+    <section class="dashboard-panel profile-edit-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Personal Information</h2>
+          <p>Your basic contact and professional details.</p>
+        </div>
+      </div>
+
+      <form id="profile-form">
+
+        <div class="form-grid">
+          <div>
+            <label for="profile-fullname">Full Name</label>
+            <input type="text" id="profile-fullname" required>
+          </div>
+
+          <div>
+            <label for="profile-email">Email Address</label>
+            <input type="email" id="profile-email" disabled>
+          </div>
+
+          <div>
+            <label for="profile-phone">Phone Number</label>
+            <input type="tel" id="profile-phone" required>
+          </div>
+
+          <div>
+            <label for="profile-headline">Professional Headline</label>
+            <input type="text" id="profile-headline"
+              placeholder="e.g. Frontend Developer">
+          </div>
+        </div>
+
+        <div class="profile-form-group">
+          <label for="profile-summary">Career Summary</label>
+          <textarea id="profile-summary" rows="5"
+            placeholder="Introduce yourself, your experience and career goals..."></textarea>
+        </div>
+
+        <div class="profile-form-group">
+          <label for="profile-skills">Skills</label>
+          <textarea id="profile-skills" rows="4"
+            placeholder="Enter your skills separated by commas. Example: HTML, CSS, JavaScript, Communication"></textarea>
+        </div>
+
+        <div class="profile-form-group">
+          <label for="profile-education">Education</label>
+          <textarea id="profile-education" rows="4"
+            placeholder="Institution, qualification, course of study and graduation year..."></textarea>
+        </div>
+
+        <div class="profile-form-group">
+          <label for="profile-experience">Work Experience</label>
+          <textarea id="profile-experience" rows="5"
+            placeholder="Job title, organisation, responsibilities and duration..."></textarea>
+        </div>
+
+        <div class="profile-form-group">
+          <label for="profile-resume">Upload CV / Resume (PDF)</label>
+          <input type="file" id="profile-resume" accept=".pdf,application/pdf">
+          <p class="upload-hint">PDF only. Maximum file size: 1 MB for this demo.</p>
+          <p id="resume-current" class="resume-current"></p>
+        </div>
+
+        <p id="profile-message" class="form-message" aria-live="polite"></p>
+
+        <button type="submit" class="dashboard-primary-btn">
+          Save Profile
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 CareerConnect. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../scripts/app.js"></script>
+  <script src="../scripts/auth.js"></script>
+  <script src="../scripts/profile.js"></script>
+  
+</body>
+</html>

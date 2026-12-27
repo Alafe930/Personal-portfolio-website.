@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanderlust Travels | Explore the World</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                WANDERLUST<span>.</span>
+            </a>
+
+            <button id="menu-toggle" class="menu-toggle">
+                ☰
+            </button>
+
+            <nav id="main-nav">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+                <a href="#booking" class="nav-button">Book a Trip</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content container">
+
+            <span class="hero-label">
+                TRAVEL BEYOND EXPECTATIONS
+            </span>
+
+            <h1>
+                Discover the World.<br>
+                Create Memories.
+            </h1>
+
+            <p>
+                From breathtaking destinations to unforgettable
+                experiences, let us help you plan your next journey.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="primary-button">
+                    Explore Destinations
+                </a>
+
+                <a href="#booking" class="secondary-button">
+                    Plan Your Trip
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATIONS SECTION -->
+    <section class="destinations section-padding" id="destinations">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>EXPLORE THE WORLD</span>
+                <h2>Popular Destinations</h2>
+                <p>
+                    Discover some of the world's most beautiful places.
+                </p>
+            </div>
+
+            <div class="destination-grid" id="destination-grid">
+                <!-- Destination cards will be added with JavaScript -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PACKAGES SECTION -->
+    <section class="packages section-padding" id="packages">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>TRAVEL YOUR WAY</span>
+                <h2>Our Tour Packages</h2>
+                <p>
+                    Find a travel experience that suits your budget and style.
+                </p>
+            </div>
+
+            <div class="package-grid" id="package-grid">
+                <!-- Package cards will be added with JavaScript -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+
+        <div class="container about-container">
+
+            <div class="about-image">
+                <!-- About image will be added with CSS -->
+            </div>
+
+            <div class="about-content">
+
+                <span>ABOUT WANDERLUST</span>
+
+                <h2>Making Every Journey Worth Remembering</h2>
+
+                <p>
+                    At Wanderlust Travels, we believe travelling is
+                    more than visiting new places. It is about
+                    discovering cultures, creating memories and
+                    experiencing life differently.
+                </p>
+
+                <p>
+                    We help travellers explore exciting destinations
+                    through carefully planned travel experiences.
+                </p>
+
+                <a href="#booking" class="primary-button">
+                    Start Planning
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+    <section class="booking section-padding" id="booking">
+
+        <div class="container booking-container">
+
+            <div class="booking-intro">
+                <span>LET'S PLAN YOUR JOURNEY</span>
+
+                <h2>Your Next Adventure Starts Here.</h2>
+
+                <p>
+                    Tell us about your dream destination.
+                    We'll help you turn your travel plans into
+                    an unforgettable experience.
+                </p>
+
+                <div class="booking-points">
+                    <p>✓ Personalised travel experiences</p>
+                    <p>✓ Flexible travel options</p>
+                    <p>✓ Dedicated travel assistance</p>
+                </div>
+            </div>
+
+            <div class="booking-form-wrapper">
+
+                <h3>Request a Travel Plan</h3>
+                <p>Fill in your travel details below.</p>
+
+                <form id="booking-form">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="customer-name">Full Name</label>
+                            <input
+                                type="text"
+                                id="customer-name"
+                                placeholder="Enter your name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-email">Email Address</label>
+                            <input
+                                type="email"
+                                id="customer-email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travel-destination">Destination</label>
+
+                        <select id="travel-destination" required>
+                            <option value="">Select destination</option>
+                            <option value="Dubai">Dubai</option>
+                            <option value="Paris">Paris</option>
+                            <option value="London">London</option>
+                            <option value="Maldives">Maldives</option>
+                            <option value="Cape Town">Cape Town</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="travel-date">Departure Date</label>
+                            <input
+                                type="date"
+                                id="travel-date"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="travellers">Number of Travellers</label>
+
+                            <select id="travellers" required>
+                                <option value="">Select number</option>
+                                <option value="1">1 Traveller</option>
+                                <option value="2">2 Travellers</option>
+                                <option value="3">3 Travellers</option>
+                                <option value="4">4 Travellers</option>
+                                <option value="5+">5 or more</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="trip-message">Additional Information</label>
+
+                        <textarea
+                            id="trip-message"
+                            rows="4"
+                            placeholder="Tell us about your travel preferences..."
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button">
+                        Submit Travel Enquiry
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+<!-- TESTIMONIALS SECTION -->
+
+<section class="testimonials section-padding" id="testimonials">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span>TRAVELLER STORIES</span>
+      <h2>What Our Travellers Say</h2>
+      <p>Experiences and memories from journeys around the world.</p>
+    </div>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+
+        <p>
+          "My trip to Dubai was absolutely amazing.
+          Everything was well organised, and the
+          experience exceeded my expectations."
+        </p>
+
+        <div class="testimonial-author">
+          <div class="author-avatar">AO</div>
+          <div>
+            <h4>Amaka O.</h4>
+            <span>Dubai Traveller</span>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+
+        <p>
+          "I had an unforgettable experience in Paris.
+          The planning was smooth, and every detail
+          was carefully considered."
+        </p>
+
+        <div class="testimonial-author">
+          <div class="author-avatar">DO</div>
+          <div>
+            <h4>Daniel O.</h4>
+            <span>Paris Traveller</span>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+
+        <p>
+          "Cape Town was beautiful! I enjoyed every
+          moment of the adventure. I look forward
+          to travelling again."
+        </p>
+
+        <div class="testimonial-author">
+          <div class="author-avatar">CE</div>
+          <div>
+            <h4>Chika E.</h4>
+            <span>Cape Town Traveller</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- NEWSLETTER SECTION -->
+
+<section class="newsletter section-padding" id="newsletter">
+
+  <div class="container newsletter-container">
+
+    <div class="newsletter-content">
+      <span class="newsletter-label">TRAVEL INSPIRATION</span>
+
+      <h2>Let the World Inspire You</h2>
+
+      <p>
+        Subscribe to receive travel inspiration,
+        destination guides and updates about our
+        latest travel packages.
+      </p>
+    </div>
+
+    <form id="newsletter-form" class="newsletter-form">
+
+      <input
+        type="email"
+        id="newsletter-email"
+        placeholder="Enter your email address"
+        required
+      >
+
+      <button type="submit">
+        Subscribe
+      </button>
+
+    </form>
+
+    <p id="newsletter-message" class="newsletter-message"></p>
+
+  </div>
+
+</section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+
+        <div class="container">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Let's Talk About Your Next Trip</h2>
+
+            <p>
+                Have questions or need help planning your journey?
+                We'd love to hear from you.
+            </p>
+
+            <p>Email: hello@wanderlusttravels.com</p>
+            <p>Phone: +234 800 000 0000</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    
+<!-- WEBSITE FOOTER -->
+
+<footer class="footer">
+
+  <div class="container footer-container">
+
+    <!-- COMPANY INFORMATION -->
+    <div class="footer-column footer-about">
+
+      <h2>Wanderlust <span>Travels</span></h2>
+
+      <p class="footer-tagline">
+        Discover the World. Create Memories.
+      </p>
+
+      <p>
+        We help travellers explore beautiful destinations,
+        discover new experiences and create unforgettable memories.
+      </p>
+
+    </div>
+
+
+    <!-- QUICK LINKS -->
+    <div class="footer-column">
+
+      <h3>Quick Links</h3>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#booking">Book a Trip</a></li>
+      </ul>
+
+    </div>
+
+
+    <!-- POPULAR DESTINATIONS -->
+    <div class="footer-column">
+
+      <h3>Popular Destinations</h3>
+
+      <ul>
+        <li><a href="#destinations">Dubai</a></li>
+        <li><a href="#destinations">Paris</a></li>
+        <li><a href="#destinations">Cape Town</a></li>
+        <li><a href="#destinations">Maldives</a></li>
+        <li><a href="#destinations">London</a></li>
+        <li><a href="#destinations">Zanzibar</a></li>
+      </ul>
+
+    </div>
+
+
+    <!-- CONTACT INFORMATION -->
+    <div class="footer-column">
+
+      <h3>Contact Us</h3>
+
+      <ul class="footer-contact">
+        <li>Email: hello@wanderlusttravels.com</li>
+        <li>Phone: +234 800 000 0000</li>
+        <li>Location: Nigeria</li>
+      </ul>
+
+      <h3 class="social-heading">Follow Us</h3>
+
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+
+    <p>
+      &copy; 2026 Wanderlust Travels.
+      All Rights Reserved.
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+
+  </div>
+
+</footer>
+
+
+<button id="back-to-top" aria-label="Back to top">
+  ↑
+</button>
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Shopping Bag | The Gent's Edit</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    
+
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                THE GENT'S <span>EDIT.</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html"
+                   class="cart-icon-link"
+                   aria-label="Shopping cart">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8a3 3 0 0 1 6 0"></path>
+
+                    </svg>
+
+                    <span class="cart-count" id="cartCount">0</span>
+
+                </a>
+
+                <a href="shop.html" class="btn btn-primary header-cta">
+                    SHOP NOW
+                </a>
+
+                <button class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOBILE MENU -->
+        <div class="nav-overlay" id="navOverlay"></div>
+
+        <div class="mobile-menu" id="mobileMenu">
+
+            <button class="menu-close" id="menuClose">
+                &times;
+            </button>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CART PAGE -->
+    <main class="cart-page">
+
+        <div class="container">
+
+            <div class="cart-heading">
+                <p class="section-label">YOUR SELECTION</p>
+
+                <h1>Your Shopping Bag</h1>
+
+                <p>
+                    Review your essentials before completing your order.
+                </p>
+            </div>
+
+
+            <div class="cart-layout">
+
+                <!-- CART PRODUCTS -->
+                <section class="cart-items-section">
+
+                    <div class="cart-items-heading">
+                        <h2>Your Items</h2>
+                        <span id="cartItemCount">0 items</span>
+                    </div>
+
+                    <div id="cartItems">
+
+                        <!-- JavaScript will display cart products here -->
+
+                    </div>
+
+                    <div class="continue-shopping">
+                        <a href="shop.html">
+                            &larr; CONTINUE SHOPPING
+                        </a>
+                    </div>
+
+                </section>
+
+
+                <!-- ORDER SUMMARY -->
+                <aside class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="cartSubtotal">₦0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span>Calculated later</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="cartTotal">₦0</strong>
+                    </div>
+
+                    <a href="checkout.html"
+                       class="btn btn-primary checkout-btn"
+                       id="checkoutButton">
+                        PROCEED TO CHECKOUT
+                    </a>
+
+                    <p class="cart-note">
+                        Secure checkout experience.
+                        No payment will be processed in this demo.
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-bottom">
+            <p>
+                &copy; 2026 THE GENT'S EDIT.
+                ALL RIGHTS RESERVED.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/cart.js"></script>
+
+</body>
+</html>

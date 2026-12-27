@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard | CareerConnect</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+<body>
+
+   
+<header class="header">
+  <div class="container nav-container">
+
+    <a href="index.html" class="logo">
+      Career<span>Connect</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">
+      ☰
+    </button>
+
+    <nav id="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../jobs.html">Find Jobs</a>
+        <a href="#" id="logout-link">Log Out</a>
+      </nav>
+
+  </div>
+</header>
+
+  <main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+      <div>
+        <p class="welcome-label">JOB SEEKER DASHBOARD</p>
+        <h1>Welcome back, <span id="user-name">User</span>!</h1>
+        <p>Track your applications and discover your next opportunity.</p>
+      </div>
+
+      <a href="../jobs.html" class="dashboard-primary-btn">
+        Find a Job
+      </a>
+    </section>
+
+    <section class="dashboard-stats">
+      <div class="stat-card">
+        <p>Total Applications</p>
+        <h2 id="total-applications">0</h2>
+        <span>Applications submitted</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Pending</p>
+        <h2 id="pending-applications">0</h2>
+        <span>Awaiting a decision</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Accepted</p>
+        <h2 id="accepted-applications">0</h2>
+        <span>Positive responses</span>
+      </div>
+
+      <div class="stat-card">
+        <p>Rejected</p>
+        <h2 id="rejected-applications">0</h2>
+        <span>Unsuccessful applications</span>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+
+      <div class="dashboard-main">
+        <div class="dashboard-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Recent Applications</h2>
+              <p>Keep track of your job applications.</p>
+            </div>
+          </div>
+
+          <div id="applications-list">
+            <p class="empty-state">Loading applications...</p>
+          </div>
+        </div>
+
+        <div class="dashboard-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Recommended Jobs</h2>
+              <p>Explore opportunities you might like.</p>
+            </div>
+            <a href="../jobs.html">View all</a>
+          </div>
+
+          <div id="recommended-jobs" class="recommended-list"></div>
+        </div>
+      </div>
+
+      <aside class="dashboard-sidebar">
+        <div class="dashboard-panel profile-panel">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <h2 id="profile-name">User</h2>
+          <p id="profile-email">user@email.com</p>
+
+          <div class="profile-info">
+            <div>
+              <span>Account type</span>
+              <strong>Job Seeker</strong>
+            </div>
+            <div>
+              <span>Phone number</span>
+              <strong id="profile-phone">Not provided</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-panel quick-links">
+          <h2>Quick Links</h2>
+          <a href="../jobs.html">Browse available jobs</a>
+          <a href="profile.html">Edit Professional Profile</a>
+          <a href="../index.html">Visit homepage</a>
+          <a href="#" id="sidebar-logout">Log out</a>
+        </div>
+      </aside>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 CareerConnect. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../scripts/auth.js"></script>
+  <script src="../scripts/jobs.js"></script>
+  <script src="../scripts/applications.js"></script>
+  <script src="../scripts/seeker-dashboard.js"></script>
+</body>
+</html>

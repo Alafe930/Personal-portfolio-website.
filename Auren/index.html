@@ -1,0 +1,880 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AUREN | The Art of Men's Grooming</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Complimentary delivery on orders above ₦50,000</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="#" class="logo">AUREN<span>.</span></a>
+
+            <nav class="desktop-nav">
+                <a href="#home">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">Our Story</a>
+              <a href="faq.html">FAQ</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="search-btn" id="searchBtn" aria-label="Open search">
+    <span>Search</span>
+</button>
+
+                <button class="cart-btn" id="cartBtn" aria-label="Open shopping bag">
+    Bag (<span id="cartCount">0</span>)
+</button>
+
+                <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MOBILE NAVIGATION -->
+        <nav class="mobile-nav" id="mobileNav">
+
+            <button class="menu-close" id="menuClose"
+                aria-label="Close navigation">
+                &times;
+            </button>
+
+            <a href="#home">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">Our Story</a>
+          <a href="faq.html">FAQ</a>
+
+        </nav>
+
+        <div class="nav-overlay" id="navOverlay"></div>
+
+    </header>
+  
+  
+    <!-- SEARCH PANEL -->
+<div class="search-overlay" id="searchOverlay">
+    <div class="search-panel">
+        <div class="search-panel-header">
+            <h2>Find Your Essentials</h2>
+            <button id="searchClose" aria-label="Close search">✕</button>
+        </div>
+
+        <div class="search-input-wrapper">
+            <input
+                type="search"
+                id="productSearch"
+                placeholder="Search products..."
+                autocomplete="off"
+            >
+            <span>⌕</span>
+        </div>
+
+        <p class="search-hint">Search our grooming collection.</p>
+    </div>
+</div>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">THE MODERN GENTLEMAN</p>
+
+                <h1>
+                    Elevate Your
+                    <span>Everyday Ritual.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover premium grooming essentials
+                    designed for men who value confidence,
+                    quality and timeless style.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#shop" class="btn btn-primary">
+                        Explore Collection
+                    </a>
+
+                    <a href="#about" class="btn btn-secondary">
+                        Discover AUREN
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=85"
+                    alt="Premium skincare and grooming products">
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>QUALITY IN EVERY DETAIL</span>
+                <span>01 / 04</span>
+            </div>
+
+        </section>
+
+        <!-- MORE SECTIONS WILL FOLLOW -->
+        
+<!-- =====================================
+     SHOP BY CATEGORY
+===================================== -->
+
+<section class="categories-section" id="shop">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">EXPLORE AUREN</p>
+            <h2>Shop by <span>Category.</span></h2>
+        </div>
+
+        <p class="section-description">
+            Everything you need to look good,
+            feel confident and stay refined.
+        </p>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#products" class="category-card">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
+                 alt="Men's skincare products">
+            <div class="category-info">
+                <span>01</span>
+                <h3>Skincare</h3>
+                <p>Explore Collection ↗</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85"
+                 alt="Premium men's fragrance">
+            <div class="category-info">
+                <span>02</span>
+                <h3>Fragrances</h3>
+                <p>Explore Collection ↗</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card">
+            <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=700&q=85"
+                 alt="Men's beard grooming">
+            <div class="category-info">
+                <span>03</span>
+                <h3>Beard Care</h3>
+                <p>Explore Collection ↗</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card">
+            <img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=700&q=85"
+                 alt="Body care essentials">
+            <div class="category-info">
+                <span>04</span>
+                <h3>Body Care</h3>
+                <p>Explore Collection ↗</p>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     BEST SELLERS
+===================================== -->
+
+<section class="products-section" id="products">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">THE AUREN EDIT</p>
+            <h2>Our Best <span>Sellers.</span></h2>
+        </div>
+
+        <p class="section-description">
+            Carefully selected essentials
+            for your everyday grooming ritual.
+        </p>
+    </div>
+
+
+    <!-- PRODUCT FILTERS -->
+
+    <div class="product-filters">
+
+        <button class="filter-btn active" data-filter="all">
+            All Products
+        </button>
+
+        <button class="filter-btn" data-filter="skincare">
+            Skincare
+        </button>
+
+        <button class="filter-btn" data-filter="fragrance">
+            Fragrances
+        </button>
+
+        <button class="filter-btn" data-filter="beard">
+            Beard Care
+        </button>
+
+        <button class="filter-btn" data-filter="body">
+            Body Care
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <article class="product-card"
+                 data-category="skincare">
+
+            <div class="product-image">
+
+                <span class="product-badge">BESTSELLER</span>
+
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
+                     alt="Premium facial cleanser">
+
+            </div>
+
+            <div class="product-details">
+
+                <p class="product-category">SKINCARE</p>
+
+                <h3>Daily Facial Cleanser</h3>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">₦18,500</span>
+
+                    <button class="add-cart-btn"
+                            data-id="1"
+                            data-name="Daily Facial Cleanser"
+                            data-price="18500"
+                            data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85">
+                        Add to Bag +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article class="product-card"
+                 data-category="fragrance">
+
+            <div class="product-image">
+
+                <span class="product-badge">POPULAR</span>
+
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85"
+                     alt="Luxury men's fragrance">
+
+            </div>
+
+            <div class="product-details">
+
+                <p class="product-category">FRAGRANCE</p>
+
+                <h3>Signature Eau de Parfum</h3>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">₦35,000</span>
+
+                    <button class="add-cart-btn"
+                            data-id="2"
+                            data-name="Signature Eau de Parfum"
+                            data-price="35000"
+                            data-image="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85">
+                        Add to Bag +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article class="product-card"
+                 data-category="beard">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=700&q=85"
+                     alt="Men's beard grooming products">
+
+            </div>
+
+            <div class="product-details">
+
+                <p class="product-category">BEARD CARE</p>
+
+                <h3>Premium Beard Oil</h3>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">₦15,000</span>
+
+                    <button class="add-cart-btn"
+                            data-id="3"
+                            data-name="Premium Beard Oil"
+                            data-price="15000"
+                            data-image="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=700&q=85">
+                        Add to Bag +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article class="product-card"
+                 data-category="body">
+
+            <div class="product-image">
+
+                <span class="product-badge">NEW</span>
+
+                <img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=700&q=85"
+                     alt="Premium body care essentials">
+
+            </div>
+
+            <div class="product-details">
+
+                <p class="product-category">BODY CARE</p>
+
+                <h3>Daily Body Essentials</h3>
+
+                <div class="product-bottom">
+
+                    <span class="product-price">₦22,000</span>
+
+                    <button class="add-cart-btn"
+                            data-id="4"
+                            data-name="Daily Body Essentials"
+                            data-price="22000"
+                            data-image="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=700&q=85">
+                        Add to Bag +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FEATURED COLLECTION
+===================================== -->
+
+<section class="featured-collection" id="collections">
+
+    <div class="featured-image">
+        <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=1200&q=85"
+             alt="Luxury fragrance collection">
+    </div>
+
+    <div class="featured-content">
+
+        <p class="eyebrow">THE SIGNATURE COLLECTION</p>
+
+        <h2>
+            Confidence is
+            <span>in the Details.</span>
+        </h2>
+
+        <p>
+            Discover a collection of carefully selected
+            grooming essentials that bring sophistication
+            to your everyday routine.
+        </p>
+
+        <a href="#products" class="btn btn-primary">
+            Shop the Collection
+        </a>
+
+    </div>
+
+</section>
+      
+      
+<!-- =====================================
+     ABOUT AUREN
+===================================== -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85"
+            alt="Premium skincare products arranged elegantly">
+    </div>
+
+    <div class="about-content">
+
+        <p class="eyebrow">MORE THAN GROOMING</p>
+
+        <h2>
+            The Art of
+            <span>Looking Your Best.</span>
+        </h2>
+
+        <p>
+            At AUREN, we believe grooming is more than
+            a routine. It is an expression of confidence,
+            individuality and self-respect.
+        </p>
+
+        <p>
+            We bring together carefully selected
+            grooming essentials to help modern men
+            look sharp, feel confident and make
+            every day count.
+        </p>
+
+        <a href="#shop" class="about-link">
+            DISCOVER OUR COLLECTION ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     WHY CHOOSE AUREN
+===================================== -->
+
+<section class="values-section">
+
+    <div class="values-heading">
+        <p class="eyebrow">THE AUREN STANDARD</p>
+        <h2>Quality Without <span>Compromise.</span></h2>
+    </div>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+
+            <div class="value-icon">✧</div>
+
+            <h3>Premium Selection</h3>
+
+            <p>
+                Carefully selected grooming essentials
+                that meet our standards of quality.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">◇</div>
+
+            <h3>Everyday Confidence</h3>
+
+            <p>
+                Products that help you feel comfortable,
+                confident and ready for every occasion.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">◎</div>
+
+            <h3>Convenient Shopping</h3>
+
+            <p>
+                Discover your grooming essentials
+                through a simple and enjoyable
+                shopping experience.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">✦</div>
+
+            <h3>Attention to Detail</h3>
+
+            <p>
+                We believe that the little details
+                make a significant difference.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CUSTOMER TESTIMONIALS
+===================================== -->
+
+<section class="testimonials-section">
+
+    <div class="testimonials-heading">
+
+        <p class="eyebrow">THE AUREN EXPERIENCE</p>
+
+        <h2>Words From <span>Our Customers.</span></h2>
+
+        <p>
+            Discover what customers appreciate
+            about the AUREN experience.
+        </p>
+
+    </div>
+
+
+    <div class="testimonial-grid">
+
+        <article class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "I love how easy it is to find quality
+                grooming essentials. The whole shopping
+                experience feels premium."
+            </p>
+
+            <div class="customer-info">
+
+                <div class="customer-avatar">JM</div>
+
+                <div>
+                    <h3>James M.</h3>
+                    <span>Customer</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="testimonial-card featured-testimonial">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "The attention to detail is impressive.
+                AUREN makes everyday grooming feel
+                like something special."
+            </p>
+
+            <div class="customer-info">
+
+                <div class="customer-avatar">DO</div>
+
+                <div>
+                    <h3>David O.</h3>
+                    <span>Customer</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "A clean and beautiful shopping
+                experience. I can easily find the
+                essentials I need."
+            </p>
+
+            <div class="customer-info">
+
+                <div class="customer-avatar">AK</div>
+
+                <div>
+                    <h3>Andrew K.</h3>
+                    <span>Customer</span>
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     NEWSLETTER
+===================================== -->
+
+<section class="newsletter-section">
+
+    <div class="newsletter-content">
+
+        <p class="eyebrow">STAY IN THE LOOP</p>
+
+        <h2>
+            A Little More
+            <span>Refinement.</span>
+        </h2>
+
+        <p>
+            Get updates on new arrivals, exclusive
+            collections and grooming inspiration.
+        </p>
+
+        <form class="newsletter-form" id="newsletterForm">
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email address"
+                required>
+
+            <button type="submit">
+                SUBSCRIBE →
+            </button>
+
+        </form>
+
+        <p class="newsletter-message" id="newsletterMessage"
+           aria-live="polite"></p>
+
+        <small>
+            By subscribing, you agree to receive
+            occasional updates from AUREN.
+        </small>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <a href="#home" class="footer-logo">
+                AUREN<span>.</span>
+            </a>
+
+            <p>
+                The art of men's grooming.
+                Refined essentials for the modern gentleman.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="TikTok">TK</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>EXPLORE</h3>
+
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">Our Story</a>
+          <a href="faq.html">Frequently Asked Questions</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>SHOP</h3>
+
+            <a href="#products">Skincare</a>
+            <a href="#products">Fragrances</a>
+            <a href="#products">Beard Care</a>
+            <a href="#products">Body Care</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>GET IN TOUCH</h3>
+
+            <a href="mailto:hello@auren.example">
+                Email Us
+            </a>
+
+            <a href="#about">About AUREN</a>
+            <a href="#home">Customer Support</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 AUREN. All rights reserved.</p>
+
+        <p>CRAFTED FOR THE MODERN GENTLEMAN.</p>
+
+    </div>
+
+</footer>
+
+
+    </main>
+  
+  
+<!-- =====================================
+     SHOPPING CART DRAWER
+===================================== -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+
+        <div>
+            <p class="eyebrow">YOUR SELECTION</p>
+            <h2>Your Shopping Bag</h2>
+        </div>
+
+        <button class="cart-close" id="cartClose"
+                aria-label="Close shopping bag">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+        <!-- Cart products will be added here using JavaScript -->
+
+    </div>
+
+    <div class="cart-empty" id="cartEmpty">
+
+        <div class="empty-icon">✧</div>
+
+        <h3>Your bag is waiting.</h3>
+
+        <p>Discover something exceptional for your grooming routine.</p>
+
+        <button class="continue-shopping" id="continueShopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₦0</strong>
+        </div>
+
+        <p class="cart-note">
+            Delivery charges are calculated separately.
+        </p>
+
+        <button class="checkout-btn" id="checkoutBtn">
+            Proceed to Checkout
+        </button>
+
+        <button class="keep-shopping" id="keepShopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+
+
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>
+
+

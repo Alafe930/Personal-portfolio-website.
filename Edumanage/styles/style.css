@@ -1,0 +1,1084 @@
+
+/* =========================================
+   EDUMANAGE
+   MAIN STYLESHEET
+========================================= */
+
+
+/* 1. GLOBAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263445;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: #10233d;
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 10px 0 15px;
+}
+
+.section-heading > p:last-child {
+    color: #687586;
+}
+
+.section-label {
+    color: #10a36b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+
+/* 2. HEADER */
+
+.header {
+    width: 100%;
+    background: #ffffff;
+    position: relative;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.header-content {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #10233d;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #10a36b;
+}
+
+
+/* 3. DESKTOP NAVIGATION */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: #263445;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #10a36b;
+}
+
+.main-nav .nav-login {
+    background: #10a36b;
+    color: #ffffff;
+    padding: 11px 20px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.main-nav .nav-login:hover {
+    background: #087e51;
+    color: #ffffff;
+}
+
+
+/* 4. MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #10233d;
+    font-size: 29px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 5px;
+}
+
+
+/* 5. HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #10233d,
+        #173d5c
+    );
+    color: #ffffff;
+    padding: 95px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-label {
+    color: #22c98c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero-text h1 {
+    color: #ffffff;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-text h1 span {
+    color: #22c98c;
+    display: block;
+}
+
+.hero-description {
+    color: #d5e1eb;
+    font-size: 15px;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+/* 6. BUTTONS */
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 13px 24px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #10a36b;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #087e51;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.btn-outline:hover {
+    background: #ffffff;
+    color: #10233d;
+}
+
+
+/* 7. DASHBOARD PREVIEW */
+
+.hero-preview {
+    flex: 1;
+    max-width: 490px;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    color: #263445;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.dashboard-heading p {
+    color: #687586;
+    font-size: 12px;
+}
+
+.dashboard-heading h3 {
+    color: #10233d;
+    font-size: 19px;
+}
+
+.status-dot {
+    width: 11px;
+    height: 11px;
+    background: #10a36b;
+    border-radius: 50%;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.stat-box {
+    background: #f1f6f8;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.stat-box p {
+    color: #687586;
+    font-size: 12px;
+}
+
+.stat-box h2 {
+    color: #10a36b;
+    font-size: 27px;
+    margin: 5px 0;
+}
+
+.stat-box span {
+    color: #8995a2;
+    font-size: 11px;
+}
+
+.dashboard-note {
+    background: #e7f8f0;
+    padding: 15px;
+    margin-top: 18px;
+    border-radius: 7px;
+}
+
+.dashboard-note strong {
+    color: #087e51;
+    font-size: 13px;
+}
+
+.dashboard-note p {
+    color: #527564;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+
+/* 8. ABOUT SECTION */
+
+.about {
+    background: #ffffff;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    color: #10233d;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    color: #687586;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-highlight {
+    flex: 1;
+    padding: 35px;
+    background: #f0f8f5;
+    border-left: 5px solid #10a36b;
+    border-radius: 8px;
+}
+
+.about-highlight h3 {
+    color: #10233d;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.about-highlight p {
+    color: #687586;
+    font-size: 14px;
+}
+
+
+/* 9. FEATURES SECTION */
+
+.features {
+    background: #f6f9fb;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 9px;
+    border: 1px solid #edf0f2;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.07);
+}
+
+.feature-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7f8f0;
+    color: #10a36b;
+    font-size: 24px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: #10233d;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #687586;
+    font-size: 13px;
+}
+
+
+/* 10. ACADEMIC STRUCTURE */
+
+.academic {
+    background: #ffffff;
+}
+
+.academic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.academic-card {
+    background: #f6f9fb;
+    border: 1px solid #edf0f2;
+    padding: 30px;
+    border-radius: 9px;
+}
+
+.academic-card h3 {
+    color: #10233d;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.academic-card ul {
+    list-style: none;
+}
+
+.academic-card li {
+    color: #687586;
+    background: #ffffff;
+    padding: 11px 15px;
+    margin-bottom: 9px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.term-box {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f0f8f5;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.term-box h3 {
+    color: #10233d;
+    margin-bottom: 18px;
+}
+
+.term-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.term-list span {
+    background: #ffffff;
+    color: #087e51;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* 11. CALL TO ACTION */
+
+.cta {
+    background: #10233d;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta p:not(.section-label) {
+    color: #d5e1eb;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+}
+
+
+/* 12. FOOTER */
+
+.footer {
+    background: #0b192b;
+    color: #d5e1eb;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.footer-logo {
+    color: #ffffff;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.copyright {
+    color: #91a0af;
+    margin-top: 18px;
+}
+
+
+/* =========================================
+   13. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 39px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   14. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 65px 0;
+    }
+
+    /* HEADER */
+
+    .header-content {
+        min-height: 70px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+
+    /* MOBILE NAVIGATION PANEL */
+
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+
+        width: 82%;
+        max-width: 330px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        background: #10233d;
+        padding: 18px 22px;
+
+        box-shadow: -8px 12px 25px rgba(0, 0, 0, 0.2);
+
+        /* Start outside the screen */
+        transform: translateX(110%);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition:
+            transform 0.4s ease,
+            opacity 0.4s ease,
+            visibility 0s linear 0.4s;
+
+        z-index: 1000;
+    }
+
+
+    /* OPEN NAVIGATION */
+
+    .main-nav.show-menu {
+        transform: translateX(0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transition:
+            transform 0.4s ease,
+            opacity 0.4s ease,
+            visibility 0s;
+    }
+
+
+    /* NAVIGATION LINKS */
+
+    .main-nav a {
+        display: block;
+        width: 100%;
+
+        color: #ffffff;
+        padding: 13px 5px;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+        opacity: 0;
+        transform: translateX(35px);
+
+        transition:
+            opacity 0.35s ease,
+            transform 0.35s ease,
+            color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+        color: #22c98c;
+    }
+
+
+    /* LINKS SLIDE IN ONE AFTER ANOTHER */
+
+    .main-nav.show-menu a {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .main-nav.show-menu a:nth-child(1) {
+        transition-delay: 0.10s;
+    }
+
+    .main-nav.show-menu a:nth-child(2) {
+        transition-delay: 0.20s;
+    }
+
+    .main-nav.show-menu a:nth-child(3) {
+        transition-delay: 0.30s;
+    }
+
+    .main-nav.show-menu a:nth-child(4) {
+        transition-delay: 0.40s;
+    }
+
+    .main-nav.show-menu a:nth-child(5) {
+        transition-delay: 0.50s;
+    }
+
+
+    /* LOGIN LINK */
+
+    .main-nav .nav-login {
+        background: #10a36b;
+        color: #ffffff;
+        text-align: center;
+        border: none;
+        border-radius: 5px;
+        margin-top: 15px;
+        padding: 13px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    .hero-preview {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+
+    .stat-box {
+        padding: 14px;
+    }
+
+    .stat-box h2 {
+        font-size: 23px;
+    }
+
+
+    /* ABOUT */
+
+    .about-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about-text h3 {
+        font-size: 21px;
+    }
+
+    .about-highlight {
+        padding: 25px;
+    }
+
+
+    /* SECTION HEADINGS */
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+
+    /* FEATURES */
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+
+    /* ACADEMIC STRUCTURE */
+
+    .academic-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .academic-card {
+        padding: 23px;
+    }
+
+    .term-box {
+        padding: 22px 15px;
+    }
+
+    .term-list {
+        flex-direction: column;
+    }
+
+
+    /* CALL TO ACTION */
+
+    .cta {
+        padding: 65px 20px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+
+/* =========================================
+   EDUMANAGE - AUTHENTICATION PAGES
+========================================= */
+
+
+/* LOGIN PAGE BACKGROUND */
+
+.auth-page {
+    min-height: 100vh;
+    background: #f3f7fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+/* AUTHENTICATION CONTAINER */
+
+.auth-container {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+}
+
+
+/* BRAND SECTION */
+
+.auth-brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-brand .logo {
+    font-size: 30px;
+}
+
+.auth-brand p {
+    color: #687586;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* LOGIN CARD */
+
+.auth-card {
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(16, 35, 61, 0.08);
+    border: 1px solid #e9eef2;
+}
+
+
+/* LOGIN HEADING */
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-heading h1 {
+    color: #10233d;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.auth-heading p {
+    color: #687586;
+    font-size: 13px;
+}
+
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #263445;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;8
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #dce3e9;
+    border-radius: 6px;
+    outline: none;
+    color: #263445;
+    font-size: 14px;
+    background: #ffffff;
+    transition: border 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #10a36b;
+    box-shadow: 0 0 0 3px rgba(16, 163, 107, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #a0aab5;
+}
+
+
+/* FORM OPTIONS */
+
+.form-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #687586;
+    font-size: 12px;
+}
+
+.remember-option input {
+    accent-color: #10a36b;
+}
+
+.forgot-link {
+    color: #10a36b;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+
+/* SIGN IN BUTTON */
+
+.auth-button {
+    width: 100%;
+    height: 49px;
+    background: #10a36b;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.auth-button:hover {
+    background: #087e51;
+    transform: translateY(-2px);
+}
+
+
+/* AUTHENTICATION FOOTER */
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.auth-footer p {
+    color: #687586;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.auth-footer a {
+    color: #10a36b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+.auth-footer .back-home {
+    display: inline-block;
+    color: #687586;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+/* COPYRIGHT */
+
+.auth-copyright {
+    text-align: center;
+    color: #8995a2;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+
+/* MOBILE LOGIN RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .auth-page {
+        padding: 25px 15px;
+    }
+
+    .auth-brand .logo {
+        font-size: 26px;
+    }
+
+    .auth-card {
+        padding: 27px 20px;
+    }
+
+    .auth-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-options {
+        align-items: flex-start;
+    }
+
+}
+
+
+.form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dce2e8;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #333333;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group select:focus {
+    border-color: #10a36b;
+}
+
+
+.auth-brand h1 {
+    color: #10233d;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.auth-brand h1 span {
+    color: #10a36b;
+}
+
+
+
+/* =====================================
+   EDUMANAGE ADMIN DASHBOARD
+===================================== */
+
+
+
+
+

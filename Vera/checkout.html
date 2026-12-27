@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | VÉRA Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+   <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <p>GOOD FOOD. GREAT MOMENTS. <span>WELCOME TO VÉRA.</span></p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VÉRA<span>.</span>
+                <small>RESTAURANT</small>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservations.html">Reservations</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+
+                <a href="menu.html" class="btn btn-primary header-order-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="menu-close" id="menuClose" aria-label="Close navigation">
+            &times;
+        </button>
+
+        <div class="mobile-menu-content">
+
+            <p class="mobile-menu-label">EXPLORE VÉRA</p>
+
+            <nav class="mobile-nav-links">
+                <a href="index.html">Home <span>01</span></a>
+                <a href="menu.html">Our Menu <span>02</span></a>
+                <a href="about.html">Our Story <span>03</span></a>
+                <a href="gallery.html">Gallery <span>04</span></a>
+                <a href="reservations.html">Reservations <span>05</span></a>
+            </nav>
+
+            <p class="mobile-menu-footer">
+                An elevated dining experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- CHECKOUT HERO -->
+    <section class="checkout-hero">
+
+        <div class="container">
+
+            <span class="section-label">ALMOST THERE</span>
+
+            <h1>Complete Your <span>Order</span></h1>
+
+            <p>Just a few details and your VÉRA experience is one step closer.</p>
+
+        </div>
+
+    </section>
+
+    <!-- CHECKOUT SECTION -->
+    <section class="checkout-section">
+
+        <div class="container">
+
+            <div class="checkout-heading">
+                <div>
+                    <span class="section-label">SECURE CHECKOUT</span>
+                    <h2>Delivery Information</h2>
+                </div>
+
+                <a href="cart.html" class="continue-shopping">
+                    &larr; Back to Cart
+                </a>
+            </div>
+
+            <div class="checkout-layout">
+
+                <!-- CUSTOMER INFORMATION -->
+                <div class="checkout-form-area">
+
+                    <form id="checkoutForm">
+
+                        <div class="form-section">
+
+                            <h3>Personal Information</h3>
+
+                            <div class="checkout-form-grid">
+
+                                <div class="checkout-field">
+                                    <label for="customerName">Full Name</label>
+                                    <input
+                                        type="text"
+                                        id="customerName"
+                                        name="customerName"
+                                        placeholder="Enter your full name"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="customerPhone">Phone Number</label>
+                                    <input
+                                        type="tel"
+                                        id="customerPhone"
+                                        name="customerPhone"
+                                        placeholder="e.g. 08012345678"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="checkout-field full-width">
+                                    <label for="customerEmail">Email Address</label>
+                                    <input
+                                        type="email"
+                                        id="customerEmail"
+                                        name="customerEmail"
+                                        placeholder="Enter your email address"
+                                        required
+                                    >
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-section">
+
+                            <h3>Delivery Address</h3>
+
+                            <div class="checkout-form-grid">
+
+                                <div class="checkout-field full-width">
+                                    <label for="customerAddress">Street Address</label>
+                                    <input
+                                        type="text"
+                                        id="customerAddress"
+                                        name="customerAddress"
+                                        placeholder="House number, street name"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="customerCity">City</label>
+                                    <input
+                                        type="text"
+                                        id="customerCity"
+                                        name="customerCity"
+                                        placeholder="Enter your city"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="customerState">State</label>
+                                    <select id="customerState" name="customerState" required>
+                                        <option value="">Select state</option>
+                                        <option value="Abia">Abia</option>
+                                        <option value="Adamawa">Adamawa</option>
+                                        <option value="Akwa Ibom">Akwa Ibom</option>
+                                        <option value="Anambra">Anambra</option>
+                                        <option value="Bauchi">Bauchi</option>
+                                        <option value="Bayelsa">Bayelsa</option>
+                                        <option value="Benue">Benue</option>
+                                        <option value="Borno">Borno</option>
+                                        <option value="Cross River">Cross River</option>
+                                        <option value="Delta">Delta</option>
+                                        <option value="Ebonyi">Ebonyi</option>
+                                        <option value="Edo">Edo</option>
+                                        <option value="Ekiti">Ekiti</option>
+                                        <option value="Enugu">Enugu</option>
+                                        <option value="FCT">FCT</option>
+                                        <option value="Gombe">Gombe</option>
+                                        <option value="Imo">Imo</option>
+                                        <option value="Jigawa">Jigawa</option>
+                                        <option value="Kaduna">Kaduna</option>
+                                        <option value="Kano">Kano</option>
+                                        <option value="Katsina">Katsina</option>
+                                        <option value="Kebbi">Kebbi</option>
+                                        <option value="Kogi">Kogi</option>
+                                        <option value="Kwara">Kwara</option>
+                                        <option value="Lagos">Lagos</option>
+                                        <option value="Nasarawa">Nasarawa</option>
+                                        <option value="Niger">Niger</option>
+                                        <option value="Ogun">Ogun</option>
+                                        <option value="Ondo">Ondo</option>
+                                        <option value="Osun">Osun</option>
+                                        <option value="Oyo">Oyo</option>
+                                        <option value="Plateau">Plateau</option>
+                                        <option value="Rivers">Rivers</option>
+                                        <option value="Sokoto">Sokoto</option>
+                                        <option value="Taraba">Taraba</option>
+                                        <option value="Yobe">Yobe</option>
+                                        <option value="Zamfara">Zamfara</option>
+                                    </select>
+                                </div>
+
+                                <div class="checkout-field full-width">
+                                    <label for="deliveryNotes">Delivery Notes (Optional)</label>
+                                    <textarea
+                                        id="deliveryNotes"
+                                        name="deliveryNotes"
+                                        rows="4"
+                                        placeholder="Landmarks, directions or special instructions"
+                                    ></textarea>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-section">
+
+                            <h3>Payment Method</h3>
+
+                            <div class="payment-option">
+
+                                <input
+                                    type="radio"
+                                    id="cashPayment"
+                                    name="paymentMethod"
+                                    value="Cash on Delivery"
+                                    checked
+                                >
+
+                                <label for="cashPayment">
+                                    <strong>Cash on Delivery</strong>
+                                    <span>Pay when your order arrives.</span>
+                                </label>
+
+                            </div>
+
+                            <div class="payment-option">
+
+                                <input
+                                    type="radio"
+                                    id="bankTransfer"
+                                    name="paymentMethod"
+                                    value="Bank Transfer"
+                                >
+
+                                <label for="bankTransfer">
+                                    <strong>Bank Transfer</strong>
+                                    <span>Payment instructions will be provided separately.</span>
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="btn btn-primary place-order-btn">
+                            Place My Order
+                        </button>
+
+                        <p class="checkout-disclaimer">
+                            This is a demonstration checkout. No real payment is processed.
+                        </p>
+
+                    </form>
+
+                </div>
+
+                <!-- ORDER REVIEW -->
+                <aside class="checkout-order-summary">
+
+                    <h3>Your Order</h3>
+
+                    <div class="checkout-order-items" id="checkoutOrderItems">
+                        <!-- Order items will appear here -->
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="checkoutSubtotal">₦0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <strong id="checkoutDelivery">₦2,000</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong id="checkoutTotal">₦0</strong>
+                    </div>
+
+                    <a href="menu.html" class="checkout-edit-link">
+                        Add more items
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+ <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        VÉRA<span>.</span>
+                        <small>RESTAURANT</small>
+                    </a>
+
+                    <p>
+                        Great food. Beautiful moments.
+                        An experience worth remembering.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="reservations.html">Reservations</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:hello@verarestaurant.com">Email Us</a>
+                    <a href="menu.html">Order Online</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 VÉRA Restaurant. All rights reserved.</p>
+                <p>MADE FOR GOOD TASTE.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/2348000000000"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Chat with us on WhatsApp">
+        ✆
+    </a>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/checkout.js"></script>
+
+</body>
+</html>

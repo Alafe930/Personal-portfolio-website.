@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | AUREN</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="announcement-bar">
+        Complimentary delivery on orders above ₦50,000
+    </div>
+
+    <header class="shop-header">
+        <a href="index.html" class="logo">AUREN<span>.</span></a>
+
+        <nav class="shop-nav">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="index.html#about">Our Story</a>
+        </nav>
+
+        <button class="shop-bag-link" id="wishlistCartBtn">
+    Bag (<span id="wishlistCartCount">0</span>)
+</button>
+    </header>
+  
+    <!-- WISHLIST HERO -->
+    <section class="wishlist-hero">
+        <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+
+        <h1>My Wishlist</h1>
+
+        <p>
+            The pieces you've saved for another day.
+        </p>
+    </section>
+
+    <!-- WISHLIST PRODUCTS -->
+    <section class="wishlist-section">
+
+        <div class="wishlist-heading">
+            <h2>Saved Items</h2>
+            <span id="wishlistCount">0 items</span>
+        </div>
+
+        <div class="wishlist-grid" id="wishlistGrid"></div>
+
+        <div class="wishlist-empty hidden" id="wishlistEmpty">
+            <h2>Your wishlist is waiting.</h2>
+
+            <p>
+                You haven't saved any products yet.
+                Explore our collection and find something you love.
+            </p>
+
+            <a href="shop.html" class="wishlist-shop-btn">
+                Explore Collection
+            </a>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="shop-footer">
+        <p>© 2026 AUREN. The Art of Men's Grooming.</p>
+    </footer>
+  
+  
+<!-- SHOPPING BAG DRAWER -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button id="cartClose">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty hidden" id="cartEmpty">
+        <p>Your bag is currently empty.</p>
+        <button id="continueShopping">Continue Shopping</button>
+    </div>
+
+    <div class="cart-footer hidden" id="cartFooter">
+
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₦0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">
+            Proceed to Checkout
+        </button>
+
+        <button id="keepShopping" class="keep-shopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+
+
+    <script src="scripts/wishlist.js"></script>
+
+</body>
+</html>

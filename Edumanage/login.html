@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | EduManage</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <div class="auth-brand">
+            <a href="index.html" class="logo">
+                Edu<span>Manage</span>
+            </a>
+
+            <p>Welcome back to your school portal.</p>
+        </div>
+
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <h1>Sign In</h1>
+
+                <p>
+                    Enter your account details to continue.
+                </p>
+            </div>
+
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-options">
+
+                    <label class="remember-option">
+                        <input type="checkbox" id="remember">
+                        Remember me
+                    </label>
+
+                    <a href="#" class="forgot-link">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+
+                <button type="submit" class="auth-button">
+                    Sign In
+                </button>
+
+            </form>
+
+
+            <div class="auth-footer">
+
+                <p>
+                    Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </p>
+
+                <a href="index.html" class="back-home">
+                    ← Back to Homepage
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <p class="auth-copyright">
+            &copy; <span id="year"></span> EduManage.
+            All rights reserved.
+        </p>
+
+    </main>
+
+
+    <script src="scripts/auth.js"></script>
+
+</body>
+</html>

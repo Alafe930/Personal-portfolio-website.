@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Find Jobs | CareerConnect</title>
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+
+      <a href="index.html" class="logo">
+        Career<span>Connect</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+
+      <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="jobs.html" class="active">Find Jobs</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#about">About Us</a>
+
+        <div class="nav-buttons">
+          <a href="login.html" class="login-btn">Log In</a>
+          <a href="register.html" class="register-btn">Get Started</a>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- PAGE HEADING -->
+  <section class="jobs-banner">
+    <div class="container">
+      <h1>Find Your Next Opportunity</h1>
+      <p>Explore job opportunities and discover your next career move.</p>
+    </div>
+  </section>
+
+
+  <!-- JOB SEARCH AND FILTERS -->
+  <section class="jobs-section">
+
+    <div class="container">
+
+      <div class="jobs-search">
+
+        <div class="filter-field">
+          <label for="search-keyword">Job title or keyword</label>
+          <input
+            type="text"
+            id="search-keyword"
+            placeholder="e.g. Software Developer"
+          >
+        </div>
+
+        <div class="filter-field">
+          <label for="search-location">Location</label>
+          <input
+            type="text"
+            id="search-location"
+            placeholder="e.g. Lagos"
+          >
+        </div>
+
+        <button id="search-button">Search Jobs</button>
+
+      </div>
+
+
+      <div class="jobs-layout">
+
+        <!-- FILTER SIDEBAR -->
+        <aside class="filter-sidebar">
+
+          <div class="filter-heading">
+            <h3>Filters</h3>
+            <button id="clear-filters">Clear All</button>
+          </div>
+
+          <div class="filter-group">
+            <h4>Job Category</h4>
+
+            <label>
+              <input type="checkbox" value="Technology" class="category-filter">
+              Technology
+            </label>
+
+            <label>
+              <input type="checkbox" value="Design" class="category-filter">
+              Design
+            </label>
+
+            <label>
+              <input type="checkbox" value="Marketing" class="category-filter">
+              Marketing
+            </label>
+
+            <label>
+              <input type="checkbox" value="Finance" class="category-filter">
+              Finance
+            </label>
+
+            <label>
+              <input type="checkbox" value="Education" class="category-filter">
+              Education
+            </label>
+
+            <label>
+              <input type="checkbox" value="Healthcare" class="category-filter">
+              Healthcare
+            </label>
+
+            <label>
+              <input type="checkbox" value="Customer Service" class="category-filter">
+              Customer Service
+            </label>
+          </div>
+
+
+          <div class="filter-group">
+            <h4>Employment Type</h4>
+
+            <label>
+              <input type="checkbox" value="Full-time" class="type-filter">
+              Full-time
+            </label>
+
+            <label>
+              <input type="checkbox" value="Part-time" class="type-filter">
+              Part-time
+            </label>
+
+            <label>
+              <input type="checkbox" value="Internship" class="type-filter">
+              Internship
+            </label>
+
+            <label>
+              <input type="checkbox" value="Contract" class="type-filter">
+              Contract
+            </label>
+          </div>
+
+
+          <div class="filter-group">
+            <h4>Experience Level</h4>
+
+            <label>
+              <input type="checkbox" value="Entry-level" class="experience-filter">
+              Entry Level
+            </label>
+
+            <label>
+              <input type="checkbox" value="Intermediate" class="experience-filter">
+              Intermediate
+            </label>
+
+            <label>
+              <input type="checkbox" value="Senior" class="experience-filter">
+              Senior
+            </label>
+          </div>
+
+        </aside>
+
+
+        <!-- JOB RESULTS -->
+        <main class="jobs-results">
+
+          <div class="results-header">
+
+            <div>
+              <h2>Available Jobs</h2>
+              <p id="results-count">Loading jobs...</p>
+            </div>
+
+            <select id="sort-jobs">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="title">Job Title A-Z</option>
+            </select>
+
+          </div>
+
+          <div id="jobs-list" class="jobs-list">
+            <!-- Jobs generated by JavaScript -->
+          </div>
+
+          <div id="no-results" class="no-results" hidden>
+            <h3>No Jobs Found</h3>
+            <p>Try changing your search or filters.</p>
+          </div>
+
+        </main>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 CareerConnect. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="scripts/jobs.js"></script>
+  <script src="scripts/app.js"></script>
+  <script src="scripts/jobs-page.js"></script>
+  <script src="scripts/applications.js"></script>
+
+</body>
+</html>

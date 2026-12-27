@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Management | EduManage</title>
+    <link rel="stylesheet" href="styles/admin-dashboard.css">
+
+    <style>
+        .teacher-page {
+            padding: 25px 0;
+        }
+
+        .page-heading {
+            margin: 20px 0 25px;
+        }
+
+        .page-heading h2 {
+            color: #10233d;
+            font-size: 24px;
+        }
+
+        .page-heading p {
+            color: #7c8998;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .teacher-card {
+            background: #ffffff;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(16,35,61,0.06);
+            margin-bottom: 25px;
+        }
+
+        .teacher-card h3 {
+            color: #10233d;
+            margin-bottom: 20px;
+        }
+
+        .teacher-form {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #263445;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e8edf2;
+            border-radius: 6px;
+            outline: none;
+            font-size: 14px;
+            background: #ffffff;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #10a36b;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        .primary-btn {
+            background: #10a36b;
+            color: white;
+            border: none;
+            padding: 13px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .primary-btn:hover {
+            background: #087e51;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e8edf2;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .teacher-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 750px;
+        }
+
+        .teacher-table th,
+        .teacher-table td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf2;
+            font-size: 13px;
+        }
+
+        .teacher-table th {
+            color: #10233d;
+            background: #f4f7fb;
+        }
+
+        .teacher-table td {
+            color: #526174;
+        }
+
+        .delete-btn {
+            background: #fff0f0;
+            color: #d93636;
+            border: none;
+            padding: 7px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back-link {
+            color: #10a36b;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .edit-btn {
+            background: #e8f5ef;
+            color: #087e51;
+            border: none;
+            padding: 7px 10px;
+            border-radius: 5px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 600px) {
+            .teacher-form {
+                grid-template-columns: 1fr;
+            }
+
+            .full-width {
+                grid-column: auto;
+            }
+
+            .teacher-card {
+                padding: 16px;
+            }
+
+            .page-heading h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="top-header">
+    <button class="menu-toggle" id="sidebar-toggle">☰</button>
+
+    <div class="brand">
+        <h2>Edu<span>Manage</span></h2>
+    </div>
+
+    <div class="header-profile">
+        <div class="avatar" id="header-avatar">A</div>
+    </div>
+</header>
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-profile">
+        <div class="profile-avatar" id="profile-avatar">A</div>
+        <h3 id="sidebar-user-name">Administrator</h3>
+        <p>Administrator</p>
+    </div>
+
+    <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="students.html" class="nav-link">Students</a>
+        <a href="teachers.html" class="nav-link active">Teachers</a>
+        <a href="#" class="nav-link">Classes</a>
+        <a href="#" class="nav-link">Subjects</a>
+        <a href="#" class="nav-link">Results</a>
+        <a href="#" class="nav-link">Settings</a>
+        <a href="#" class="nav-link" id="logout-button">Logout</a>
+    </nav>
+
+</aside>
+
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+<main class="main-content">
+
+    <section class="teacher-page">
+
+        <a href="admin-dashboard.html" class="back-link">
+            ← Back to Dashboard
+        </a>
+
+        <div class="page-heading">
+            <h2>Teacher Management</h2>
+            <p>Register, assign and manage your school's teachers.</p>
+        </div>
+
+        <div class="teacher-card">
+
+            <h3>Register New Teacher</h3>
+
+            <form class="teacher-form" id="teacher-form">
+
+                <div class="form-group">
+                    <label for="teacher-name">Full Name</label>
+                    <input type="text" id="teacher-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-id">Staff ID</label>
+                    <input type="text" id="teacher-id" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-gender">Gender</label>
+                    <select id="teacher-gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-email">Email Address</label>
+                    <input type="email" id="teacher-email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-phone">Phone Number</label>
+                    <input type="tel" id="teacher-phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-subject">Subject</label>
+                    <select id="teacher-subject" required>
+                        <option value="">Select Subject</option>
+                        <option>Mathematics</option>
+                        <option>English Language</option>
+                        <option>Biology</option>
+                        <option>Chemistry</option>
+                        <option>Physics</option>
+                        <option>Basic Science</option>
+                        <option>Basic Technology</option>
+                        <option>Computer Studies</option>
+                        <option>Geography</option>
+                        <option>Economics</option>
+                        <option>Government</option>
+                        <option>Literature in English</option>
+                        <option>Agricultural Science</option>
+                        <option>Social Studies</option>
+                        <option>Business Studies</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="teacher-class">Assigned Class</label>
+                    <select id="teacher-class" required>
+                        <option value="">Select Class</option>
+                        <option>JSS1</option>
+                        <option>JSS2</option>
+                        <option>JSS3</option>
+                        <option>SS1</option>
+                        <option>SS2</option>
+                        <option>SS3</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <button type="submit" class="primary-btn">
+                        Register Teacher
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="teacher-card">
+
+            <h3>Registered Teachers</h3>
+
+            <input
+                type="search"
+                id="teacher-search"
+                class="search-box"
+                placeholder="Search by teacher name or staff ID..."
+            >
+
+            <div class="table-wrapper">
+
+                <table class="teacher-table">
+
+                    <thead>
+                        <tr>
+                            <th>Staff ID</th>
+                            <th>Teacher Name</th>
+                            <th>Gender</th>
+                            <th>Subject</th>
+                            <th>Assigned Class</th>
+                            <th>Phone</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="teacher-list">
+                        <tr>
+                            <td colspan="7">No teachers registered yet.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="dashboard-footer">
+        <p>
+            © <span id="dashboard-year">2026</span>
+            EduManage. All rights reserved.
+        </p>
+    </footer>
+
+</main>
+
+<script src="scripts/dashboard.js"></script>
+<script src="scripts/teachers.js"></script>
+
+</body>
+</html>

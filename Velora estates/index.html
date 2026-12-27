@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover exceptional properties and premium real estate with Velora Estates.">
+
+    <title>Velora Estates | Find Your Place</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                VELORA<span>.</span>
+                <small>ESTATES</small>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="active">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+                <a href="contact.html" class="nav-cta">
+                    Get in Touch <span>↗</span>
+                </a>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navMenu"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="section-label">
+                    DISCOVER EXCEPTIONAL LIVING
+                </span>
+
+                <h1>
+                    Find a Place<br>
+                    <span>To Call Home.</span>
+                </h1>
+
+                <p>
+                    Explore exceptional properties, discover
+                    beautiful spaces and experience a better
+                    way to find your next home.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="properties.html" class="btn btn-primary">
+                        EXPLORE PROPERTIES
+                        <span>↗</span>
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        DISCOVER VELORA
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>EXCEPTIONAL SPACES. EXTRAORDINARY LIVING.</span>
+                <span>01 — 05</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROPERTY SEARCH -->
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-heading">
+                <div>
+                    <span class="section-label">START YOUR SEARCH</span>
+                    <h2>Find Your Perfect Property</h2>
+                </div>
+
+                <p>
+                    Let us help you discover a property
+                    that suits your lifestyle.
+                </p>
+            </div>
+
+            <form class="property-search" id="propertySearch">
+
+                <div class="search-field">
+                    <label for="location">Location</label>
+
+                    <select id="location">
+                        <option value="">All Locations</option>
+                        <option value="lagos">Lagos</option>
+                        <option value="abuja">Abuja</option>
+                        <option value="ibadan">Ibadan</option>
+                    </select>
+                </div>
+
+
+                <div class="search-field">
+                    <label for="propertyType">Property Type</label>
+
+                    <select id="propertyType">
+                        <option value="">All Types</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="house">House</option>
+                        <option value="duplex">Duplex</option>
+                        <option value="land">Land</option>
+                    </select>
+                </div>
+
+
+                <div class="search-field">
+                    <label for="purpose">Purpose</label>
+
+                    <select id="purpose">
+                        <option value="">Buy or Rent</option>
+                        <option value="sale">For Sale</option>
+                        <option value="rent">For Rent</option>
+                    </select>
+                </div>
+
+
+                <button type="submit" class="search-btn">
+                    SEARCH PROPERTIES ↗
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="featured-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">HANDPICKED FOR YOU</span>
+                    <h2>Featured Properties</h2>
+                </div>
+
+                <a href="properties.html" class="text-link">
+                    VIEW ALL PROPERTIES ↗
+                </a>
+
+            </div>
+
+
+            <div class="property-grid">
+
+                <!-- PROPERTY 1 -->
+                <article class="property-card">
+
+                    <a href="property-details.html" class="property-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern luxury house with landscaped exterior"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            LEKKI PHASE 1, LAGOS
+                        </span>
+
+                        <h3>Modern Luxury Residence</h3>
+
+                        <div class="property-meta">
+                            <span>4 Bedrooms</span>
+                            <span>5 Bathrooms</span>
+                            <span>Duplex</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦185,000,000</strong>
+                            <a href="property-details.html" aria-label="View Modern Luxury Residence">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 2 -->
+                <article class="property-card">
+
+                    <a href="property-details.html" class="property-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                            alt="Contemporary luxury home interior"
+                        >
+
+                        <span class="property-tag">FOR RENT</span>
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            IKOYI, LAGOS
+                        </span>
+
+                        <h3>Contemporary City Apartment</h3>
+
+                        <div class="property-meta">
+                            <span>3 Bedrooms</span>
+                            <span>3 Bathrooms</span>
+                            <span>Apartment</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦12,000,000 / Year</strong>
+                            <a href="property-details.html" aria-label="View Contemporary City Apartment">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 3 -->
+                <article class="property-card">
+
+                    <a href="property-details.html" class="property-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                            alt="Elegant modern home with premium interior"
+                        >
+
+                        <span class="property-tag">FOR SALE</span>
+                    </a>
+
+                    <div class="property-info">
+
+                        <span class="property-location">
+                            MAITAMA, ABUJA
+                        </span>
+
+                        <h3>Elegant Family Home</h3>
+
+                        <div class="property-meta">
+                            <span>5 Bedrooms</span>
+                            <span>6 Bathrooms</span>
+                            <span>House</span>
+                        </div>
+
+                        <div class="property-bottom">
+                            <strong>₦250,000,000</strong>
+                            <a href="property-details.html" aria-label="View Elegant Family Home">↗</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+    
+    
+    <!-- ABOUT VELORA -->
+    <section class="home-about">
+        <div class="container home-about-container">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                    alt="Beautiful contemporary luxury living space"
+                >
+                <div class="image-caption">
+                    <span>THE VELORA EXPERIENCE</span>
+                    <strong>Spaces That Inspire Living.</strong>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-label">A BETTER WAY TO FIND HOME</span>
+
+                <h2>Real Estate, <span>Redefined.</span></h2>
+
+                <p>
+                    At Velora Estates, we believe finding a property
+                    should be an exciting and rewarding experience.
+                    Our approach combines professional guidance,
+                    attention to detail and a deep understanding of
+                    what makes a property truly exceptional.
+                </p>
+
+                <p>
+                    From beautiful residential homes to promising
+                    investment opportunities, we help you make
+                    confident property decisions.
+                </p>
+
+                <a href="about.html" class="btn btn-primary">
+                    DISCOVER OUR STORY <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WHY CHOOSE VELORA -->
+    <section class="why-velora">
+        <div class="container">
+
+            <div class="section-heading centered-heading">
+                <div>
+                    <span class="section-label">THE VELORA DIFFERENCE</span>
+                    <h2>Why Choose Velora?</h2>
+                </div>
+
+                <p>
+                    More than property listings, we offer
+                    guidance and a better real estate experience.
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+
+                <article class="benefit-card">
+                    <span class="benefit-number">01</span>
+                    <h3>Professional Guidance</h3>
+                    <p>
+                        Get informed support throughout your
+                        property search and decision-making process.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <span class="benefit-number">02</span>
+                    <h3>Quality Opportunities</h3>
+                    <p>
+                        Explore carefully presented property options
+                        suited to different needs and lifestyles.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <span class="benefit-number">03</span>
+                    <h3>Client-Focused Service</h3>
+                    <p>
+                        Your preferences and property goals
+                        remain at the centre of our approach.
+                    </p>
+                </article>
+
+                <article class="benefit-card">
+                    <span class="benefit-number">04</span>
+                    <h3>Transparent Communication</h3>
+                    <p>
+                        Enjoy clear communication and helpful
+                        information at every stage.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- OUR SERVICES -->
+    <section class="home-services">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">WHAT WE OFFER</span>
+                    <h2>Our Expertise</h2>
+                </div>
+
+                <a href="about.html" class="text-link">
+                    LEARN MORE ↗
+                </a>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern residential property"
+                        >
+                    </div>
+
+                    <div class="service-content">
+                        <span>01 / RESIDENTIAL</span>
+                        <h3>Property Sales</h3>
+                        <p>
+                            Discover residential properties
+                            that match your lifestyle and ambitions.
+                        </p>
+                        <a href="properties.html">EXPLORE PROPERTIES ↗</a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85"
+                            alt="Elegant apartment interior"
+                        >
+                    </div>
+
+                    <div class="service-content">
+                        <span>02 / LEASING</span>
+                        <h3>Property Rentals</h3>
+                        <p>
+                            Find comfortable and desirable spaces
+                            for your next chapter.
+                        </p>
+                        <a href="properties.html">EXPLORE RENTALS ↗</a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern architectural development"
+                        >
+                    </div>
+
+                    <div class="service-content">
+                        <span>03 / INVESTMENT</span>
+                        <h3>Property Investment</h3>
+                        <p>
+                            Explore property opportunities
+                            with your long-term goals in mind.
+                        </p>
+                        <a href="contact.html">MAKE AN ENQUIRY ↗</a>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+
+            <div class="section-heading centered-heading">
+                <div>
+                    <span class="section-label">CLIENT EXPERIENCES</span>
+                    <h2>Words That Matter.</h2>
+                </div>
+            </div>
+
+            <div class="testimonial-grid">
+
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p>
+                        "The experience was smooth and professional.
+                        I appreciated the attention to detail and
+                        the guidance throughout my property search."
+                    </p>
+
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AO</div>
+                        <div>
+                            <h3>Amara Okafor</h3>
+                            <span>Property Client</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p>
+                        "What stood out was the communication.
+                        Everything was explained clearly, and I felt
+                        supported throughout the process."
+                    </p>
+
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DM</div>
+                        <div>
+                            <h3>David Martins</h3>
+                            <span>Property Client</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p>
+                        "A refreshing approach to real estate.
+                        The team understood what I was looking for
+                        and helped me explore suitable options."
+                    </p>
+
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EO</div>
+                        <div>
+                            <h3>Esther Okoro</h3>
+                            <span>Property Client</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="home-cta">
+        <div class="container home-cta-content">
+
+            <span class="section-label">YOUR NEXT CHAPTER BEGINS HERE</span>
+
+            <h2>Let's Find Somewhere <span>Extraordinary.</span></h2>
+
+            <p>
+                Your ideal property could be closer than you think.
+                Take the first step with Velora Estates.
+            </p>
+
+            <div class="cta-buttons">
+                <a href="properties.html" class="btn btn-primary">
+                    EXPLORE PROPERTIES <span>↗</span>
+                </a>
+
+                <a href="contact.html" class="btn btn-outline">
+                    CONTACT OUR TEAM
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        VELORA<span>.</span>
+                        <small>ESTATES</small>
+                    </a>
+
+                    <p>
+                        Discover exceptional properties and
+                        experience a better approach to real estate.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="properties.html">Properties</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <a href="properties.html">Property Sales</a>
+                    <a href="properties.html">Property Rentals</a>
+                    <a href="contact.html">Investment Enquiries</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Get in Touch</h3>
+                    <a href="mailto:info@veloraestates.com">
+                        Email Us
+                    </a>
+                    <a href="contact.html">Contact Our Team</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Velora Estates. All rights reserved.</p>
+                <p>Designed with elegance.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

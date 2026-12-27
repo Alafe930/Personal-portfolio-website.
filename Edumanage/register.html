@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | EduManage</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <div class="auth-brand">
+            <h1>Edu<span>Manage</span></h1>
+            <p>Simplifying School Management, Empowering Education.</p>
+        </div>
+
+
+        <section class="auth-card">
+
+            <div class="auth-heading">
+                <h2>Create Your Account</h2>
+                <p>Fill in your details to get started.</p>
+            </div>
+
+
+            <form id="register-form">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="register-email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="role">Account Type</label>
+
+                    <select id="role" name="role" required>
+
+                        <option value="">Select account type</option>
+
+                        <option value="administrator">
+                            Administrator
+                        </option>
+
+                        <option value="teacher">
+                            Teacher
+                        </option>
+
+                        <option value="student">
+                            Student
+                        </option>
+
+                        <option value="parent">
+                            Parent
+                        </option>
+
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        name="password"
+                        placeholder="Create a password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Enter password again"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <div class="auth-footer">
+                <p>
+                    Already have an account?
+                    <a href="login.html">Login here</a>
+                </p>
+            </div>
+
+        </section>
+
+
+        <p class="auth-copyright">
+            &copy; <span id="year"></span> EduManage. All rights reserved.
+        </p>
+
+    </main>
+
+
+    <script src="scripts/auth.js"></script>
+
+</body>
+</html>

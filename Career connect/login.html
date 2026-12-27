@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | CareerConnect</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+
+  
+<header class="header">
+  <div class="container nav-container">
+
+    <a href="index.html" class="logo">
+      Career<span>Connect</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">
+      ☰
+    </button>
+
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="register.html">Create Account</a>
+    </nav>
+
+  </div>
+</header>
+
+
+  <main class="auth-section">
+    <div class="auth-card">
+      <div class="auth-heading">
+        <h1>Welcome back</h1>
+        <p>Log in to continue to CareerConnect.</p>
+      </div>
+
+      <form id="login-form">
+        <label for="login-email">Email address</label>
+        <input type="email" id="login-email" placeholder="you@example.com" required>
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required>
+
+        <p id="login-message" class="form-message" aria-live="polite"></p>
+
+        <button type="submit" class="auth-button">Log In</button>
+      </form>
+
+      <p class="auth-switch">
+        Don't have an account? <a href="register.html">Register here</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="scripts/app.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/login.js"></script>
+</body>
+</html>

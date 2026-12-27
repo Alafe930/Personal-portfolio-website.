@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard | EduManage</title>
+    <link rel="stylesheet" href="styles/teacher-dashboard.css">
+</head>
+
+<body>
+
+    <header class="teacher-header">
+        <h2>Edu<span>Manage</span></h2>
+        <button id="logout-button">Logout</button>
+    </header>
+
+    <main class="teacher-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-card">
+
+            <div>
+                <p>TEACHER PORTAL</p>
+                <h1>Welcome, <span id="teacher-name">Teacher</span>!</h1>
+                <p>Manage your classes and academic activities.</p>
+            </div>
+
+            <div class="teacher-avatar" id="teacher-avatar">T</div>
+
+        </section>
+
+
+        <!-- Teacher Profile -->
+        <section class="dashboard-section">
+
+            <h2>My Profile</h2>
+
+            <div class="profile-grid">
+
+                <div>
+                    <small>Full Name</small>
+                    <p id="profile-name">-</p>
+                </div>
+
+                <div>
+                    <small>Staff ID</small>
+                    <p id="profile-id">-</p>
+                </div>
+
+                <div>
+                    <small>Email Address</small>
+                    <p id="profile-email">-</p>
+                </div>
+
+                <div>
+                    <small>Phone Number</small>
+                    <p id="profile-phone">-</p>
+                </div>
+
+                <div>
+                    <small>Assigned Subject</small>
+                    <p id="profile-subject">-</p>
+                </div>
+
+                <div>
+                    <small>Assigned Class</small>
+                    <p id="profile-class">-</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-grid">
+
+            <div class="summary-card">
+                <small>Assigned Classes</small>
+                <h2 id="class-count">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <small>Assigned Subjects</small>
+                <h2 id="subject-count">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <small>Total Students</small>
+                <h2 id="student-count">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- Assigned Classes -->
+        <section class="dashboard-section">
+
+            <h2>My Assigned Classes</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>Subject</th>
+                            <th>Students</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="assigned-classes">
+                        <tr>
+                            <td colspan="3">No assigned classes available.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Students -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>My Students</h2>
+
+                <input
+                    type="search"
+                    id="student-search"
+                    placeholder="Search students..."
+                >
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Admission Number</th>
+                            <th>Student Name</th>
+                            <th>Class</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="teacher-students">
+                        <tr>
+                            <td colspan="3">No students available.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Academic Activities -->
+        <section class="dashboard-section">
+
+            <h2>Academic Activities</h2>
+
+            <div class="activity-grid">
+
+                <a href="results.html" class="activity-card">
+                    <span>▤</span>
+                    <h3>Manage Results</h3>
+                    <p>Enter and manage student academic results.</p>
+                </a>
+
+                <a href="report-card.html" class="activity-card">
+                    <span>▧</span>
+                    <h3>Report Cards</h3>
+                    <p>Access student academic report cards.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; <span id="year"></span> EduManage. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/teacher-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,514 @@
+
+/* =========================================
+   VELORA ESTATES
+   PROPERTIES PAGE
+========================================= */
+
+
+/* =========================================
+   PROPERTIES HERO
+========================================= */
+
+.properties-hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15,17,18,0.96),
+            rgba(15,17,18,0.65)
+        ),
+        url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.properties-hero-content {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.properties-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.properties-hero h1 span {
+    color: var(--accent-light);
+    font-style: italic;
+}
+
+.properties-hero p {
+    max-width: 500px;
+    color: #d0d0cd;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+.breadcrumb a {
+    color: var(--accent);
+    transition: 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    color: var(--accent-light);
+}
+
+
+/* =========================================
+   PROPERTIES SECTION
+========================================= */
+
+.properties-section {
+    padding: 90px 0 110px;
+    background: var(--bg-dark);
+}
+
+
+/* =========================================
+   LISTING HEADING
+========================================= */
+
+.listing-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.listing-heading h2 {
+    font-family: var(--heading-font);
+    font-size: 36px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.listing-heading p {
+    color: var(--text-muted);
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.sort-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sort-wrapper label {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.sort-wrapper select {
+    min-width: 165px;
+    padding: 12px;
+    background: var(--bg-card);
+    color: var(--text-light);
+    border: 1px solid var(--border);
+    outline: none;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.sort-wrapper select option {
+    background: var(--bg-secondary);
+    color: white;
+}
+
+
+/* =========================================
+   FILTER PANEL
+========================================= */
+
+.filter-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) auto;
+    align-items: center;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    margin-bottom: 40px;
+}
+
+.filter-field {
+    padding: 18px 22px;
+    border-right: 1px solid var(--border);
+}
+
+.filter-field label {
+    display: block;
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.filter-field select {
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-light);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.filter-field select option {
+    background: var(--bg-secondary);
+    color: white;
+}
+
+.clear-filter {
+    height: 100%;
+    padding: 0 24px;
+    background: transparent;
+    border: none;
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.clear-filter:hover {
+    background: var(--accent);
+    color: var(--bg-dark);
+}
+
+
+/* =========================================
+   PROPERTY GRID
+========================================= */
+
+.listing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px 23px;
+}
+
+.listing-card {
+    min-width: 0;
+}
+
+.listing-card.hidden {
+    display: none;
+}
+
+
+/* PROPERTY IMAGES */
+
+.listing-card .property-image {
+    height: 260px;
+}
+
+.listing-card .property-info {
+    padding: 22px;
+}
+
+.listing-card .property-info h3 {
+    font-size: 21px;
+    min-height: 56px;
+}
+
+.listing-card .property-bottom strong {
+    font-size: 13px;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.empty-state {
+    text-align: center;
+    padding: 75px 20px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+}
+
+.empty-state[hidden] {
+    display: none;
+}
+
+.empty-state h3 {
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    max-width: 420px;
+    margin: auto;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.empty-state button {
+    margin-top: 25px;
+    padding: 14px 23px;
+    background: var(--accent);
+    border: none;
+    color: var(--bg-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.empty-state button:hover {
+    background: var(--accent-light);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    background: #101213;
+    padding-top: 70px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 55px;
+}
+
+.footer-brand p {
+    max-width: 290px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.footer-links h4 {
+    font-family: var(--heading-font);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    font-size: 11px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--accent);
+}
+
+.footer-bottom {
+    min-height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: var(--text-muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .listing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-panel {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-field:nth-child(2) {
+        border-right: none;
+    }
+
+    .filter-field:nth-child(3) {
+        border-top: 1px solid var(--border);
+    }
+
+    .clear-filter {
+        min-height: 60px;
+        border-top: 1px solid var(--border);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .properties-hero {
+        min-height: 390px;
+        background-position: 60% center;
+    }
+
+    .properties-hero-content {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .properties-hero h1 {
+        font-size: clamp(40px, 10vw, 55px);
+    }
+
+    .properties-hero p {
+        font-size: 11px;
+    }
+
+    .properties-section {
+        padding: 65px 0 80px;
+    }
+
+    .listing-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .listing-heading h2 {
+        font-size: 30px;
+    }
+
+    .sort-wrapper {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .sort-wrapper select {
+        flex: 1;
+    }
+
+    .filter-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-field {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 17px;
+    }
+
+    .filter-field:nth-child(2) {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .filter-field:nth-child(3) {
+        border-top: none;
+    }
+
+    .clear-filter {
+        min-height: 52px;
+        border-top: none;
+    }
+
+    .listing-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .listing-card .property-image {
+        height: 280px;
+    }
+
+    .listing-card .property-info h3 {
+        min-height: auto;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        padding: 20px 0;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .properties-hero h1 {
+        font-size: 39px;
+    }
+
+    .listing-card .property-image {
+        height: 240px;
+    }
+
+    .listing-card .property-info {
+        padding: 18px;
+    }
+
+    .listing-card .property-info h3 {
+        font-size: 19px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+}
+
+
