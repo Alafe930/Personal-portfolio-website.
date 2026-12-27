@@ -1,0 +1,689 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews & Feedback | Princely Alafe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/reviews.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span>PRINCELY<span class="logo-highlight">.</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link active">Home</a>
+
+                <a href="projects.html" class="nav-link">Projects</a>
+
+                <a href="about.html" class="nav-link">About</a>
+                
+                <a href="#services" class = "nav-link">Services</a>
+
+                <a href="contact.html" class="nav-link">Contact</a>
+
+                <a href="contact.html" class="nav-cta">
+                    Let's Talk <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+
+        <!-- REVIEW HERO -->
+        <section class="reviews-hero">
+
+            <div class="reviews-container">
+
+                <div class="reviews-badge">
+                    <span></span>
+                    YOUR FEEDBACK MATTERS
+                </div>
+
+                <h1>
+                    Your experience.
+                    <span>Your feedback.</span>
+                    My next improvement.
+                </h1>
+
+                <p>
+                    Thank you for taking the time to explore my portfolio.
+                    I'd love to hear what you think about the design,
+                    projects and overall experience.
+                </p>
+
+                <a href="#reviewForm" class="review-hero-btn">
+                    Leave a Review
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVIEW INTRODUCTION -->
+        <section class="review-intro">
+
+            <div class="reviews-container">
+
+                <div class="review-intro-grid">
+
+                    <div>
+                        <span class="review-section-label">
+                            SHARE YOUR EXPERIENCE
+                        </span>
+
+                        <h2>
+                            Every opinion helps me
+                            <span>grow.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Whether you explored my projects, checked out my
+                        designs or simply visited to learn more about my work,
+                        your honest feedback is valuable.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVIEW FORM SECTION -->
+        <section class="review-form-section" id="reviewForm">
+
+            <div class="reviews-container">
+
+                <div class="review-form-grid">
+
+                    <!-- FORM INFORMATION -->
+                    <div class="review-form-info">
+
+                        <span class="review-section-label">
+                            WRITE A REVIEW
+                        </span>
+
+                        <h2>
+                            Tell me about
+                            <span>your experience.</span>
+                        </h2>
+
+                        <p>
+                            Your feedback helps me understand what works,
+                            what can be improved and how I can create
+                            better digital experiences.
+                        </p>
+
+                        <div class="review-benefits">
+
+                            <div>
+                                <i class="fas fa-check-circle"></i>
+                                Honest feedback is welcome.
+                            </div>
+
+                            <div>
+                                <i class="fas fa-check-circle"></i>
+                                Your review will be checked before publishing.
+                            </div>
+
+                            <div>
+                                <i class="fas fa-check-circle"></i>
+                                Your email will not appear publicly.
+                            </div>
+
+                        </div>
+
+                        <div class="review-privacy-note">
+                            <i class="fas fa-shield-alt"></i>
+
+                            <p>
+                                Reviews are moderated to keep this page
+                                genuine, respectful and professional.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- REVIEW FORM -->
+                    <div class="review-form-card">
+
+                        <div class="review-form-heading">
+
+                            <h3>Leave your feedback</h3>
+
+                            <p>
+                                All fields marked with * are required.
+                            </p>
+
+                        </div>
+
+
+                        <form id="reviewFormElement">
+
+                            <!-- NAME -->
+                            <div class="review-form-group">
+
+                                <label for="reviewName">
+                                    Your Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="reviewName"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    maxlength="60"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- EMAIL -->
+                            <div class="review-form-group">
+
+                                <label for="reviewEmail">
+                                    Email Address
+                                    <span>(Optional)</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="reviewEmail"
+                                    name="email"
+                                    placeholder="Enter your email address"
+                                >
+
+                            </div>
+
+
+                            <!-- CATEGORY -->
+                            <div class="review-form-group">
+
+                                <label for="reviewCategory">
+                                    What are you reviewing? *
+                                </label>
+
+                                <select
+                                    id="reviewCategory"
+                                    name="category"
+                                    required>
+
+                                    <option value="">
+                                        Select a category
+                                    </option>
+
+                                    <option value="Portfolio Design">
+                                        Portfolio Design
+                                    </option>
+
+                                    <option value="Projects">
+                                        Projects
+                                    </option>
+
+                                    <option value="User Experience">
+                                        User Experience
+                                    </option>
+
+                                    <option value="Overall Experience">
+                                        Overall Experience
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- STAR RATING -->
+                            <div class="review-form-group">
+
+                                <label>
+                                    Your Rating *
+                                </label>
+
+                                <div
+                                    class="star-rating"
+                                    id="starRating"
+                                    role="radiogroup"
+                                    aria-label="Select your rating">
+
+                                    <button type="button" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">
+                                        <i class="far fa-star"></i>
+                                    </button>
+
+                                    <button type="button" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">
+                                        <i class="far fa-star"></i>
+                                    </button>
+
+                                    <button type="button" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">
+                                        <i class="far fa-star"></i>
+                                    </button>
+
+                                    <button type="button" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">
+                                        <i class="far fa-star"></i>
+                                    </button>
+
+                                    <button type="button" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">
+                                        <i class="far fa-star"></i>
+                                    </button>
+
+                                </div>
+
+                                <input
+                                    type="hidden"
+                                    id="selectedRating"
+                                    name="rating"
+                                    required
+                                >
+
+                                <small id="ratingText">
+                                    Select your rating
+                                </small>
+
+                            </div>
+
+
+                            <!-- REVIEW TITLE -->
+                            <div class="review-form-group">
+
+                                <label for="reviewTitle">
+                                    Review Title *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="reviewTitle"
+                                    name="title"
+                                    placeholder="Give your review a title"
+                                    maxlength="100"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- REVIEW MESSAGE -->
+                            <div class="review-form-group">
+
+                                <label for="reviewMessage">
+                                    Your Review *
+                                </label>
+
+                                <textarea
+                                    id="reviewMessage"
+                                    name="message"
+                                    rows="6"
+                                    placeholder="Share your honest experience..."
+                                    minlength="10"
+                                    maxlength="1000"
+                                    required
+                                ></textarea>
+
+                                <small>
+                                    Maximum 1000 characters.
+                                </small>
+
+                            </div>
+
+
+                            <!-- SUBMISSION CONSENT -->
+                            <label class="review-consent">
+
+                                <input
+                                    type="checkbox"
+                                    id="reviewConsent"
+                                    required
+                                >
+
+                                <span>
+                                    I understand that my review may be
+                                    published publicly after approval.
+                                </span>
+
+                            </label>
+
+
+                            <!-- SUBMIT -->
+                            <button
+                                type="submit"
+                                class="review-submit-btn"
+                                id="reviewSubmitBtn">
+
+                                Submit Review
+                                <i class="fas fa-paper-plane"></i>
+
+                            </button>
+
+                            <p
+                                class="review-form-status"
+                                id="reviewFormStatus"
+                                aria-live="polite">
+                            </p>
+
+                            <p class="review-form-note">
+                                Submitting a review does not guarantee
+                                publication. All submissions are subject
+                                to approval.
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPROVED REVIEWS -->
+        <section class="published-reviews">
+
+            <div class="reviews-container">
+
+                <div class="published-heading">
+
+                    <span class="review-section-label">
+                        COMMUNITY FEEDBACK
+                    </span>
+
+                    <h2>
+                        What visitors <span>are saying.</span>
+                    </h2>
+
+                    <p>
+                        Reviews shared by visitors and approved for display.
+                    </p>
+
+                </div>
+
+
+                <div class="review-summary" id="reviewSummary">
+
+                    <div class="summary-rating">
+
+                        <strong id="averageRating">—</strong>
+
+                        <div class="summary-stars" id="summaryStars">
+                            No ratings yet
+                        </div>
+
+                        <small id="totalReviews">
+                            No published reviews yet
+                        </small>
+
+                    </div>
+
+                </div>
+                
+                <!-- REVIEW FILTERS -->
+<div class="review-controls">
+
+    <div class="review-filter">
+        <label for="ratingFilter">Filter by rating</label>
+
+        <select id="ratingFilter">
+            <option value="all">All ratings</option>
+            <option value="5">5 stars</option>
+            <option value="4">4 stars</option>
+            <option value="3">3 stars</option>
+            <option value="2">2 stars</option>
+            <option value="1">1 star</option>
+        </select>
+    </div>
+
+    <div class="review-sort">
+        <label for="reviewSort">Sort reviews</label>
+
+        <select id="reviewSort">
+            <option value="newest">Newest first</option>
+            <option value="highest">Highest rated</option>
+            <option value="lowest">Lowest rated</option>
+        </select>
+    </div>
+
+</div>
+
+
+                <div class="reviews-list" id="reviewsList">
+
+                    <div class="reviews-empty">
+
+                        <div class="empty-review-icon">
+                            <i class="far fa-comments"></i>
+                        </div>
+
+                        <h3>Be the first to share your experience.</h3>
+
+                        <p>
+                            Approved reviews will appear here.
+                            Your feedback could be the first.
+                        </p>
+
+                    </div>
+
+                </div>
+                <!-- REVIEW PAGINATION -->
+<div class="review-pagination" id="reviewPagination">
+
+    <button id="previousPage" disabled>
+        <i class="fas fa-chevron-left"></i>
+        Previous
+    </button>
+
+    <span id="pageIndicator">Page 1 of 1</span>
+
+    <button id="nextPage" disabled>
+        Next
+        <i class="fas fa-chevron-right"></i>
+    </button>
+
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="reviews-cta">
+
+            <div class="reviews-container">
+
+                <span class="review-section-label">
+                    THANK YOU FOR VISITING
+                </span>
+
+                <h2>
+                    Your feedback makes
+                    <span>a difference.</span>
+                </h2>
+
+                <p>
+                    Thank you for being part of my development journey.
+                </p>
+
+                <a href="index.html" class="review-hero-btn">
+                    Back to Portfolio
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">
+                        P<span>.</span> PRINCELY
+                    </a>
+
+                    <p>
+                        I'm Princely Alafe, a frontend developer passionate
+                        about building modern, responsive and user-friendly
+                        digital experiences.
+                    </p>
+
+                    <div class="footer-socials">
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://github.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a href="mailto:princelyalafe@gmail.com"
+                           aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="index.html#about">About Me</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>What I Do</h3>
+
+                    <ul>
+                        <li><a href="index.html#services">Frontend Development</a></li>
+                        <li><a href="index.html#services">Responsive Web Design</a></li>
+                        <li><a href="index.html#services">Website UI Design</a></li>
+                        <li><a href="index.html#services">Business Websites</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Have an idea or project? Let's discuss how we can
+                        bring it to life.
+                    </p>
+
+                    <a href="mailto:princelyalafe@gmail.com" class="footer-email">
+                        <i class="fas fa-envelope"></i>
+                        princelyalafe@gmail.com
+                    </a>
+
+                    <a href="https://wa.me/234XXXXXXXXXX"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="footer-whatsapp">
+
+                        <i class="fab fa-whatsapp"></i>
+                        Chat on WhatsApp
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span> Princely Alafe.
+                    All rights reserved.
+                </p>
+
+                <p class="footer-credit">
+                    Designed & developed with
+                    <i class="fas fa-heart"></i>
+                    by Princely.
+                </p>
+
+                <a href="#top" class="back-to-top">
+                    Back to top
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/reviews.js"></script>
+
+</body>
+</html>
