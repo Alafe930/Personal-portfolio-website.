@@ -1,26 +1,21 @@
 
-/* =====================================
-   TRIVEE EMPIRE
-   MAIN JAVASCRIPT
-===================================== */
-
-
-/* =====================================
-   MOBILE NAVIGATION
-===================================== */
-
 const menuToggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
+const mainNav = document.getElementById("mainNav");
 
-if (menuToggle && navMenu) {
+if (menuToggle && mainNav) {
 
     menuToggle.addEventListener("click", () => {
 
-        const isOpen = navMenu.classList.toggle("active");
+        const isOpen = mainNav.classList.toggle("show");
 
-        menuToggle.classList.toggle("active", isOpen);
+        menuToggle.innerHTML = isOpen
+            ? '<i class="fas fa-xmark"></i>'
+            : '<i class="fas fa-bars"></i>';
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
 
         menuToggle.setAttribute(
             "aria-label",
@@ -29,20 +24,57 @@ if (menuToggle && navMenu) {
 
     });
 
+}
 
-    // Close menu when a navigation link is clicked
 
-    const navLinks = navMenu.querySelectorAll("a");
+// UPDATE COPYRIGHT YEAR
 
-    navLinks.forEach(link => {
+const currentYear = document.getElementById("currentYear");
 
-        link.addEventListener("click", () => {
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
 
-            navMenu.classList.remove("active");
-            menuToggle.classList.remove("active");
 
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.setAttribute("aria-label", "Open navigation");
+
+
+/* =================================
+   COLLECTION CATEGORY FILTERS
+================================= */
+
+const filterButtons = document.querySelectorAll(".filter-button");
+const collectionItems = document.querySelectorAll(".collection-item");
+
+if (filterButtons.length && collectionItems.length) {
+
+    filterButtons.forEach((button) => {
+
+        button.addEventListener("click", () => {
+
+            const selectedCategory = button.dataset.filter;
+
+            // Update active button
+            filterButtons.forEach((filter) => {
+                filter.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            // Filter collection items
+            collectionItems.forEach((item) => {
+
+                const itemCategory = item.dataset.category;
+
+                if (
+                    selectedCategory === "all" ||
+                    itemCategory === selectedCategory
+                ) {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = "none";
+                }
+
+            });
 
         });
 
@@ -51,39 +83,163 @@ if (menuToggle && navMenu) {
 }
 
 
-/* =====================================
-   SCROLL REVEAL ANIMATIONS
-===================================== */
 
-const revealElements = document.querySelectorAll(
-    ".intro-content, .collection-card, .editorial-content, .bespoke-content"
-);
+/* =================================
+   COLLECTION DETAIL MODAL
+================================= */
 
-const revealObserver = new IntersectionObserver((entries, observer) => {
+const collectionModal = document.getElementById("collectionModal");
+const modalClose = document.getElementById("modalClose");
 
-    entries.forEach(entry => {
+const modalImage = document.getElementById("modalImage");
+const modalCategory = document.getElementById("modalCategory");
+const modalTitle = document.getElementById("modalTitle");
+const modalDescription = document.getElementById("modalDescription");
 
-        if (entry.isIntersecting) {
+const collectionCards = document.querySelectorAll(".collection-item");
 
-            entry.target.classList.add("revealed");
+let previousFocusedElement = null;
 
-            observer.unobserve(entry.target);
+if (collectionModal && modalClose && collectionCards.length) {
 
+    // Open modal
+    function openCollectionModal(card) {
+
+        const image = card.querySelector(".collection-item-image img");
+        const title = card.querySelector(".collection-item-info h3");
+        const category = card.querySelector(".collection-item-info span");
+
+        if (!image || !title || !category) return;
+
+        previousFocusedElement = card;
+
+        modalImage.src = image.src;
+        modalImage.alt = image.alt;
+
+        modalTitle.textContent = title.textContent;
+        modalCategory.textContent = category.textContent;
+
+        modalDescription.textContent =
+            card.dataset.description || "Explore this beautiful fashion concept.";
+
+        collectionModal.hidden = false;
+        document.body.style.overflow = "hidden";
+
+        modalClose.focus();
+    }
+
+    // Close modal
+    function closeCollectionModal() {
+
+        collectionModal.hidden = true;
+        document.body.style.overflow = "";
+
+        if (previousFocusedElement) {
+            previousFocusedElement.focus();
+        }
+    }
+
+    // Card click and keyboard support
+    collectionCards.forEach((card) => {
+
+        card.addEventListener("click", () => {
+            openCollectionModal(card);
+        });
+
+        card.addEventListener("keydown", (event) => {
+
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openCollectionModal(card);
+            }
+
+        });
+
+    });
+
+    // Close button
+    modalClose.addEventListener("click", closeCollectionModal);
+
+    // Close when clicking outside the modal content
+    collectionModal.addEventListener("click", (event) => {
+
+        if (event.target === collectionModal) {
+            closeCollectionModal();
         }
 
     });
 
-}, {
-    threshold: 0.15
-});
+    // Close with Escape key
+    document.addEventListener("keydown", (event) => {
+
+        if (event.key === "Escape" && !collectionModal.hidden) {
+            closeCollectionModal();
+        }
+
+    });
+
+}
 
 
-revealElements.forEach(element => {
+/* =================================
+   CONTACT FORM - WHATSAPP SUBMISSION
+================================= */
 
-    element.classList.add("reveal");
+const contactForm = document.getElementById("contactForm");
 
-    revealObserver.observe(element);
+if (contactForm) {
 
-});
+    contactForm.addEventListener("submit", (event) => {
 
+        event.preventDefault();
 
+        // Get form values
+        const fullName = document.getElementById("fullName").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const service = document.getElementById("service").value;
+        const eventDate = document.getElementById("eventDate").value;
+        const message = document.getElementById("message").value.trim();
+
+        // Your business WhatsApp number
+        const whatsappNumber = "2347063483091";
+
+        // Create WhatsApp message
+        const whatsappMessage = `
+Hello Trivee Empire!
+
+I would like to make a fashion enquiry.
+
+CUSTOMER DETAILS
+
+Name: ${fullName}
+Email: ${email}
+Phone: ${phone}
+
+SERVICE DETAILS
+
+Service Required: ${service}
+Event Date: ${eventDate || "Not specified"}
+
+DESIGN DESCRIPTION
+
+${message}
+
+I look forward to hearing from you.
+
+Thank you!
+        `;
+
+        // Encode message for WhatsApp
+        const encodedMessage = encodeURIComponent(whatsappMessage.trim());
+
+        // Generate WhatsApp URL
+        const whatsappURL =
+            `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+        // Open WhatsApp
+        window.open(whatsappURL, "_blank");
+
+    });
+
+}

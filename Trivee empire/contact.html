@@ -1,476 +1,431 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Contact Us | Trivee Empire</title>
 
-    <meta name="description" content="Get in touch with Trivee Empire for fashion enquiries, bespoke designs and consultations.">
+    <meta name="description" content="Get in touch with Trivee Empire to discuss your bespoke fashion ideas, request a consultation or make a booking.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
+    
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/home.css">
     <link rel="stylesheet" href="styles/contact.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
+    <header class="site-header">
 
-   <header class="header">
         <div class="container nav-wrapper">
 
-            <a href="index.html" class="logo">
-                TRIVEE <span>EMPIRE</span>
+            <a href="index.html" class="brand-logo">
+                TRIVEE<span> EMPIRE</span>
+                <small>FASHION HOUSE</small>
             </a>
 
-            <nav class="nav-menu" id="navMenu">
-                <a href="index.html" class="active">Home</a>
-                <a href="collections.html">Collections</a>
-                <a href="lookbook.html">Lookbook</a>
-                <a href="shop.html">Shop</a>
-                <a href="about.html">Our Story</a>
-                <a href="contact.html">Contact</a>
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html" class="nav-link">Home</a>
+
+                <a href="about.html" class="nav-link">About</a>
+
+                <a href="collections.html" class="nav-link">Collections</a>
+
+                <a href="services.html" class="nav-link">Services</a>
+
+                <a href="contact.html" class="nav-link active">Contact</a>
+
+                <a href="contact.html" class="mobile-booking">
+                    Book a Consultation
+                </a>
+
             </nav>
 
-            <a href="bespoke.html" class="nav-cta">
-                Book a Consultation
-            </a>
+            <div class="header-actions">
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-                <span></span>
-                <span></span>
+                <a href="contact.html" class="booking-button">
+                    Book a Consultation
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                type="button"
+            >
+                <i class="fas fa-bars"></i>
             </button>
 
         </div>
+
     </header>
 
 
 
-    <!-- CONTACT HERO -->
+    <main>
 
-    <section class="contact-hero">
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
 
-        <div class="contact-hero-content">
+            <div class="contact-hero-overlay"></div>
 
-            <span class="section-label">
-                WE WOULD LOVE TO HEAR FROM YOU
-            </span>
+            <div class="container contact-hero-content">
 
-            <h1>
-                Let's Start a
-                <span>Conversation.</span>
-            </h1>
-
-            <p>
-                Whether you have a question about our collections,
-                need assistance with an order or wish to create
-                something unique, we are here to help.
-            </p>
-
-            <a href="#contact-form" class="hero-contact-btn">
-                GET IN TOUCH
-                <span>↗</span>
-            </a>
-
-        </div>
-
-        <div class="contact-hero-image">
-
-            <img
-                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85"
-                alt="Elegant fashion editorial portrait"
-            >
-
-            <div class="hero-image-caption">
-                <span>TRIVEE EMPIRE</span>
-                <p>Elegance in every detail.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT INFORMATION -->
-
-    <section class="contact-details">
-
-        <div class="container">
-
-            <div class="section-heading">
-
-                <span class="section-label">
-                    CONNECT WITH US
+                <span class="section-eyebrow">
+                    LET'S CONNECT
                 </span>
 
-                <h2>We Are Just a Message Away</h2>
+                <h1>
+                    Your Dream Outfit
+                    <span>Starts Here.</span>
+                </h1>
 
                 <p>
-                    Choose your preferred way to reach us.
-                    We look forward to hearing from you.
+                    Have a design in mind? Let's talk about your vision
+                    and create something truly special together.
                 </p>
 
-            </div>
-
-
-            <div class="contact-cards">
-
-                <!-- WHATSAPP -->
-
-                <div class="contact-card">
-
-                    <div class="contact-card-icon">01</div>
-
-                    <h3>WhatsApp</h3>
-
-                    <p>
-                        Have a quick question or want to discuss
-                        a design? Send us a message.
-                    </p>
-
-                    <a href="#" class="contact-card-link">
-                        Chat With Us ↗
-                    </a>
-
-                </div>
-
-
-                <!-- EMAIL -->
-
-                <div class="contact-card">
-
-                    <div class="contact-card-icon">02</div>
-
-                    <h3>Email</h3>
-
-                    <p>
-                        For detailed enquiries, collaborations
-                        and other business communications.
-                    </p>
-
-                    <a href="#" class="contact-card-link">
-                        Send an Email ↗
-                    </a>
-
-                </div>
-
-
-                <!-- SOCIAL MEDIA -->
-
-                <div class="contact-card">
-
-                    <div class="contact-card-icon">03</div>
-
-                    <h3>Social Media</h3>
-
-                    <p>
-                        Follow our creative journey and discover
-                        more of our fashion inspiration.
-                    </p>
-
-                    <a href="#" class="contact-card-link">
-                        Explore Our Pages ↗
-                    </a>
-
-                </div>
+                <a href="#booking" class="contact-hero-button">
+                    Start an Enquiry
+                    <i class="fas fa-arrow-down"></i>
+                </a>
 
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- CONTACT FORM -->
+        <!-- CONTACT INTRO -->
+        <section class="contact-intro">
 
-    <section class="contact-form-section" id="contact-form">
+            <div class="container">
 
-        <div class="container contact-form-layout">
-
-
-            <!-- FORM INTRODUCTION -->
-
-            <div class="contact-form-intro">
-
-                <span class="section-label">
-                    GET IN TOUCH
+                <span class="section-eyebrow">
+                    WE WOULD LOVE TO HEAR FROM YOU
                 </span>
 
                 <h2>
-                    Tell Us
-                    What You Have in Mind.
+                    Let's Make Your Fashion
+                    <span>Vision a Reality.</span>
                 </h2>
 
                 <p>
-                    We appreciate every enquiry. Complete the form
-                    and tell us how we can assist you. Our team will
-                    be happy to hear from you.
+                    Whether you need a custom outfit, have a special
+                    occasion coming up or simply want to discuss an idea,
+                    we're ready to listen.
                 </p>
-
-
-                <div class="contact-note">
-
-                    <span>01</span>
-
-                    <div>
-                        <h4>Personalised Attention</h4>
-                        <p>
-                            Every enquiry receives individual attention.
-                        </p>
-                    </div>
-
-                </div>
-
-
-                <div class="contact-note">
-
-                    <span>02</span>
-
-                    <div>
-                        <h4>Made With Intention</h4>
-                        <p>
-                            We believe every fashion experience
-                            should feel special.
-                        </p>
-                    </div>
-
-                </div>
 
             </div>
 
+        </section>
 
-            <!-- FORM -->
 
-            <div class="contact-form-wrapper">
+        <!-- CONTACT INFORMATION AND FORM -->
+        <section class="contact-main" id="booking">
 
-                <div class="form-heading">
+            <div class="container contact-layout">
 
-                    <span class="section-label">
-                        YOUR MESSAGE
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-information">
+
+                    <span class="section-eyebrow">
+                        GET IN TOUCH
                     </span>
 
-                    <h3>Send Us an Enquiry</h3>
+                    <h2>
+                        Let's Start a
+                        <span>Conversation.</span>
+                    </h2>
 
                     <p>
-                        Fill in your details below.
+                        Tell us what you have in mind.
+                        We'll be happy to discuss your design,
+                        preferences and next steps.
                     </p>
+
+                    <div class="contact-info-list">
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+
+                            <div>
+                                <h4>Email Us</h4>
+                                <a href="mailto:princelyalafe.com">
+                                    your-email@example.com
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/2347063483091"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Chat With Us
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+
+                            <div>
+                                <h4>Consultations</h4>
+                                <p>By appointment</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-socials">
+
+                        <h4>Follow Our Journey</h4>
+
+                        <div class="contact-social-links">
+
+                            <a href="#" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#" aria-label="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
 
-                <form id="contactForm">
+                <!-- BOOKING FORM -->
+                <div class="contact-form-wrapper">
 
-                    <div class="form-group">
+                    <div class="contact-form-heading">
+                        <span>PERSONAL CONSULTATION</span>
 
-                        <label for="contactName">
-                            Full Name
-                        </label>
+                        <h3>Tell Us About Your Design</h3>
 
-                        <input
-                            type="text"
-                            id="contactName"
-                            placeholder="Enter your full name"
-                            required
-                        >
-
+                        <p>
+                            Complete the form below and we'll get
+                            in touch with you.
+                        </p>
                     </div>
 
 
-                    <div class="form-group">
+                    <form class="contact-form" id="contactForm">
 
-                        <label for="contactEmail">
-                            Email Address
-                        </label>
+                        <div class="form-row">
 
-                        <input
-                            type="email"
-                            id="contactEmail"
-                            placeholder="Enter your email address"
-                            required
-                        >
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
 
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label for="contactSubject">
-                            Subject
-                        </label>
-
-                        <select id="contactSubject" required>
-
-                            <option value="">Select an enquiry type</option>
-                            <option value="General Enquiry">General Enquiry</option>
-                            <option value="Collection Enquiry">Collection Enquiry</option>
-                            <option value="Order Enquiry">Order Enquiry</option>
-                            <option value="Bespoke Design">Bespoke Design</option>
-                            <option value="Collaboration">Collaboration</option>
-
-                        </select>
-
-                    </div>
+                                <input type="text"
+                                    id="fullName"
+                                    name="fullName"
+                                    placeholder="Your full name"
+                                    required>
+                            </div>
 
 
-                    <div class="form-group">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
 
-                        <label for="contactMessage">
-                            Your Message
-                        </label>
+                                <input type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Your email address"
+                                    required>
+                            </div>
 
-                        <textarea
-                            id="contactMessage"
-                            placeholder="Tell us how we can help..."
-                            rows="6"
-                            required
-                        ></textarea>
-
-                    </div>
+                        </div>
 
 
-                    <button type="submit" class="contact-submit">
-                        SEND MESSAGE
-                        <span>↗</span>
-                    </button>
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+
+                                <input type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Your phone number"
+                                    required>
+                            </div>
 
 
-                    <p class="contact-form-note">
-                        Your message will be prepared for sending
-                        through WhatsApp.
-                    </p>
+                            <div class="form-group">
+                                <label for="service">Service Required</label>
 
-                </form>
+                                <select id="service"
+                                    name="service"
+                                    required>
+
+                                    <option value="">
+                                        Select a service
+                                    </option>
+
+                                    <option value="Bespoke Gowns and Dresses">
+                                        Bespoke Gowns & Dresses
+                                    </option>
+
+                                    <option value="Traditional Outfits">
+                                        Traditional Outfits
+                                    </option>
+
+                                    <option value="Occasion Wear">
+                                        Occasion & Event Wear
+                                    </option>
+
+                                    <option value="Corporate Wear">
+                                        Corporate & Smart Wear
+                                    </option>
+
+                                    <option value="Bridal Wear">
+                                        Bridal & Engagement Wear
+                                    </option>
+
+                                    <option value="Alterations">
+                                        Alterations & Redesign
+                                    </option>
+
+                                    <option value="Other">
+                                        Other
+                                    </option>
+
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="eventDate">
+                                Event Date (Optional)
+                            </label>
+
+                            <input type="date"
+                                id="eventDate"
+                                name="eventDate">
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="message">
+                                Tell Us About Your Design
+                            </label>
+
+                            <textarea id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Describe the outfit you have in mind..."
+                                required></textarea>
+                        </div>
+
+
+                        <button type="submit" class="contact-submit-button">
+                            Send Enquiry
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                        <p class="form-message" id="formMessage"
+                            aria-live="polite"></p>
+
+                    </form>
+
+                </div>
 
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- SOCIAL MEDIA -->
+        <!-- FINAL CTA -->
+        <section class="contact-final-cta">
 
-    <section class="contact-social">
+            <div class="container">
 
-        <div class="container">
-
-            <div class="contact-social-content">
-
-                <span class="section-label">
-                    FOLLOW OUR JOURNEY
+                <span class="section-eyebrow">
+                    YOUR NEXT CHAPTER IN STYLE
                 </span>
 
-                <h2>Stay Connected With Us</h2>
+                <h2>
+                    Beautifully Made.
+                    <span>Uniquely Yours.</span>
+                </h2>
 
                 <p>
-                    Discover our latest designs, creative inspiration
-                    and everything happening at Trivee Empire.
+                    Every great design begins with a conversation.
+                    Let's create something worth remembering.
                 </p>
 
+                <a href="https://wa.me/2347063483091"
+                    class="contact-whatsapp-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
 
-                <div class="social-links">
+                    <i class="fab fa-whatsapp"></i>
+                    Chat With Us on WhatsApp
 
-                    <a href="#" target="_blank">Instagram ↗</a>
-
-                    <a href="#" target="_blank">Facebook ↗</a>
-
-                    <a href="#" target="_blank">TikTok ↗</a>
-
-                </div>
+                </a>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
-
-
-    <!-- FINAL CTA -->
-
-    <section class="contact-final">
-
-        <div class="container">
-
-            <span class="section-label">
-                YOUR VISION, OUR CRAFT
-            </span>
-
-            <h2>
-                Have Something Special in Mind?
-            </h2>
-
-            <p>
-                Let us help you bring your fashion ideas to life
-                with a personalised bespoke design experience.
-            </p>
-
-            <a href="bespoke.html" class="primary-btn">
-                EXPLORE BESPOKE DESIGN
-            </a>
-
-        </div>
-
-    </section>
+    </main>
 
 
     <!-- FOOTER -->
+   <footer class="site-footer">
 
-    <footer class="footer">
+        <div class="container footer-content">
 
-        <div class="container footer-main">
+            <a href="index.html" class="brand-logo footer-logo">
+                TRIVEE<span> EMPIRE</span>
+                <small>FASHION HOUSE</small>
+            </a>
 
-            <div class="footer-brand">
-                <a href="index.html" class="logo">
-                    TRIVEE <span>EMPIRE</span>
-                </a>
+            <p>Elegance Tailored to Perfection.</p>
 
-                <p>
-                    Elegance tailored to perfection.
-                    Fashion that celebrates individuality.
-                </p>
+            <div class="footer-bottom">
+                &copy; <span id="currentYear"></span> Trivee Empire.
+                All rights reserved.
             </div>
 
-            <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="collections.html">Collections</a>
-                <a href="lookbook.html">Lookbook</a>
-                <a href="shop.html">Shop</a>
-                <a href="about.html">Our Story</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>Information</h3>
-                <a href="bespoke.html">Bespoke Services</a>
-                <a href="contact.html">Contact Us</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>Connect</h3>
-                <a href="#">Instagram</a>
-                <a href="#">Facebook</a>
-                <a href="https://wa.me/2347063483091">WhatsApp</a>
-            </div>
-
-        </div>
-
-        <div class="container footer-bottom">
-            <p>© 2026 TRIVEE EMPIRE. All rights reserved.</p>
-            <p>Designed with elegance.</p>
         </div>
 
     </footer>
 
 
-
     <script src="scripts/main.js"></script>
-    <script src="scripts/contact.js"></script>
 
 </body>
 </html>
