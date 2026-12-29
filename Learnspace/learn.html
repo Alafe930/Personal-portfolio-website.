@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Room | LearnSpace</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/learn.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="logo">
+                Learn<span>Space</span><span class="logo-dot">.</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Explore Courses</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+
+                <div class="mobile-actions">
+                    <a href="dashboard.html" class="nav-dashboard">
+                        My Learning
+                    </a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="dashboard.html" class="dashboard-link active">
+                    My Learning
+                </a>
+
+                <a href="courses.html" class="nav-cta">
+                    Explore Courses
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- LEARNING ROOM -->
+    <main class="learning-room">
+
+        <!-- COURSE HEADER -->
+        <section class="learning-header">
+            <div class="container">
+
+                <a href="dashboard.html" class="back-dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to My Learning
+                </a>
+
+                <div class="learning-course-heading">
+
+                    <div>
+                        <span class="learning-label">YOUR LEARNING ROOM</span>
+
+                        <h1 id="learningCourseTitle">
+                            Loading course...
+                        </h1>
+
+                        <p id="learningInstructor">
+                            Instructor information
+                        </p>
+                    </div>
+
+                    <div class="learning-progress-summary">
+                        <span>Course Progress</span>
+
+                        <strong id="courseProgressText">0%</strong>
+
+                        <div class="learning-progress-track">
+                            <div
+                                class="learning-progress-fill"
+                                id="courseProgressBar"
+                            ></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- LEARNING CONTENT -->
+        <section class="learning-content">
+            <div class="container learning-layout">
+
+                <!-- LESSON AREA -->
+                
+<div class="lesson-player lesson-content-viewer">
+
+    <div class="lesson-content-inner">
+
+        <span class="lesson-content-tag">
+            <i class="fas fa-book-open"></i>
+            LESSON MATERIAL
+        </span>
+
+        <h2 id="materialHeading">
+            Welcome to your lesson
+        </h2>
+
+        <div id="lessonMaterial">
+            Select a lesson to view its learning materials.
+        </div>
+
+    </div>
+
+</div>
+
+                    
+<!-- LESSON QUIZ -->
+<section class="lesson-quiz-section" id="lessonQuizSection">
+
+    <div class="quiz-heading">
+        <span>TEST YOUR KNOWLEDGE</span>
+        <h2>Lesson Quiz</h2>
+        <p>Answer the questions to check your understanding.</p>
+    </div>
+
+    <div id="quizContainer">
+        <p class="quiz-empty">
+            No quiz available for this lesson yet.
+        </p>
+    </div>
+
+    <div id="quizResult" class="quiz-result"></div>
+
+</section>
+
+
+                    <div class="lesson-information">
+
+                        <span class="lesson-number" id="lessonNumber">
+                            LESSON 01
+                        </span>
+
+                        <h2 id="lessonTitle">
+                            Select a lesson to begin
+                        </h2>
+
+                        <p id="lessonDescription">
+                            Choose a lesson from the course curriculum
+                            to start learning.
+                        </p>
+
+                        <div class="lesson-actions">
+
+                            <button
+                                type="button"
+                                id="previousLesson"
+                                class="lesson-nav-button"
+                                disabled
+                            >
+                                <i class="fas fa-arrow-left"></i>
+                                Previous
+                            </button>
+
+                            <button
+                                type="button"
+                                id="completeLesson"
+                                class="complete-lesson-button"
+                                disabled
+                            >
+                                Mark as Complete
+                                <i class="fas fa-check"></i>
+                            </button>
+
+                            <button
+                                type="button"
+                                id="nextLesson"
+                                class="lesson-nav-button"
+                                disabled
+                            >
+                                Next
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COURSE CURRICULUM -->
+                <aside class="curriculum-sidebar">
+
+                    <div class="curriculum-heading">
+                        <div>
+                            <span>COURSE CONTENT</span>
+                            <h2>Lessons</h2>
+                        </div>
+
+                        <span id="lessonCount">0 Lessons</span>
+                    </div>
+
+                    <div
+                        class="curriculum-list"
+                        id="curriculumList"
+                    >
+                        <p class="curriculum-loading">
+                            Loading course lessons...
+                        </p>
+                    </div>
+
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </span>
+                    LearnSpace
+                </a>
+
+                <p>
+                    Empowering learners with practical knowledge,
+                    expert guidance and the skills needed to move
+                    confidently into the future.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Explore Courses</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- CATEGORIES -->
+            <div class="footer-column">
+                <h3>Popular Categories</h3>
+
+                <ul>
+                    <li><a href="courses.html?category=Development">Development</a></li>
+                    <li><a href="courses.html?category=Design">Design</a></li>
+                    <li><a href="courses.html?category=Marketing">Marketing</a></li>
+                    <li><a href="courses.html?category=Business">Business</a></li>
+                </ul>
+            </div>
+
+            <!-- LEARNING -->
+            <div class="footer-column">
+                <h3>For Learners</h3>
+
+                <ul>
+                    <li><a href="dashboard.html">My Learning</a></li>
+                    <li><a href="courses.html">Find a Course</a></li>
+                    <li><a href="contact.html">Get Support</a></li>
+                    <li><a href="contact.html">Send Feedback</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="currentYear"></span>
+                LearnSpace. All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+
+    <!-- SCRIPTS -->
+    <script src="scripts/app.js"></script>
+    <script src="scripts/courses.js"></script>
+    <script src="scripts/learn.js"></script>
+
+</body>
+</html>

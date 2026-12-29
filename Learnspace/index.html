@@ -1,270 +1,1031 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnSpace | Learn Without Limits</title>
+
+    <title>LearnSpace | Learn Skills That Move You Forward</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header>
-        <div class="logo">Learn<span>Space.</span></div>
+    <header class="header">
 
-        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <div class="container nav-wrapper">
 
-        <nav id="main-nav">
-            <a href="#home">Home</a>
-            <a href="#courses">Courses</a>
-            <a href="#about">About</a>
-            <a href="#dashboard">My Learning</a>
-        </nav>
+            <a href="index.html" class="logo">
+                Learn<span>Space</span><span class="logo-dot">.</span>
+            </a>
 
-        <div class="header-actions">
-            <button id="login-btn" class="login-btn">Login</button>
-            <button id="signup-btn" class="signup-btn">Sign Up</button>
-        </div>
-    </header>
+            <nav class="nav-menu" id="navMenu">
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="eyebrow">LEARN. GROW. SUCCEED.</p>
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="courses.html" class="nav-link">Explore Courses</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
 
-            <h1>Unlock Your Potential With Online Learning</h1>
+                <div class="mobile-actions">
+                    <a href="dashboard.html" class="nav-dashboard">
+                        My Learning
+                    </a>
+                </div>
 
-            <p>
-                Discover practical courses, develop valuable skills
-                and take the next step towards your goals.
-            </p>
+            </nav>
 
-            <a href="#courses" class="hero-btn">Explore Courses</a>
-        </div>
+            <div class="nav-actions">
 
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
-                 alt="Students learning together">
-        </div>
-    </section>
+                <a href="dashboard.html" class="dashboard-link">
+                    My Learning
+                </a>
 
-    <!-- STATISTICS -->
-    <section class="stats">
-        <div>
-            <h2>500+</h2>
-            <p>Online Courses</p>
-        </div>
+                <a href="courses.html" class="nav-cta">
+                    Explore Courses
+                    <i class="fas fa-arrow-right"></i>
+                </a>
 
-        <div>
-            <h2>10K+</h2>
-            <p>Active Students</p>
-        </div>
-
-        <div>
-            <h2>50+</h2>
-            <p>Expert Instructors</p>
-        </div>
-
-        <div>
-            <h2>95%</h2>
-            <p>Student Satisfaction</p>
-        </div>
-    </section>
-
-    <!-- COURSES -->
-    <section class="courses" id="courses">
-        <div class="section-heading">
-            <p>EXPLORE OUR PROGRAMS</p>
-            <h2>Popular Courses</h2>
-        </div>
-
-        <div class="course-controls">
-            <input type="search" id="course-search"
-                   placeholder="Search for a course...">
-
-            <div class="filter-buttons">
-                <button class="filter-btn active" data-category="All">All</button>
-                <button class="filter-btn" data-category="Technology">Technology</button>
-                <button class="filter-btn" data-category="Business">Business</button>
-                <button class="filter-btn" data-category="Design">Design</button>
             </div>
-        </div>
 
-        <div class="course-grid" id="course-list">
-            <!-- Courses will be added with JavaScript -->
-        </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-        <div>
-            <p>WHY LEARNSPACE?</p>
-            <h2>Learning That Moves You Forward</h2>
-            <p>
-                LearnSpace helps learners develop practical skills
-                through accessible, flexible and engaging online courses.
-            </p>
-        </div>
-    </section>
-
-    <!-- STUDENT DASHBOARD -->
-    
-    <section class="dashboard" id="dashboard">
-        
-        <!-- STUDENT PROFILE -->
-<div class="student-profile" id="student-profile">
-
-    <div class="profile-heading">
-        <div class="profile-avatar" id="profile-avatar">S</div>
-
-        <div>
-            <h2 id="profile-name">Welcome, Student</h2>
-            <p id="profile-email">Login to view your profile</p>
-        </div>
-    </div>
-
-    <div class="profile-stats">
-
-        <div class="profile-stat">
-            <h3 id="total-enrolled">0</h3>
-            <p>Enrolled Courses</p>
-        </div>
-
-        <div class="profile-stat">
-            <h3 id="completed-courses">0</h3>
-            <p>Completed Courses</p>
-        </div>
-
-    </div>
-
-</div>
-        <div class="section-heading">
-            <p>YOUR LEARNING JOURNEY</p>
-            <h2>My Learning</h2>
-        </div>
-
-        <div id="enrolled-courses">
-            <p>You haven't enrolled in any courses yet.</p>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <h2>Learn<span>Space.</span></h2>
-        <p>Learn today. Build your tomorrow.</p>
-        <p>&copy; 2026 LearnSpace. All rights reserved.</p>
-    </footer>
-
-    <!-- COURSE DETAILS MODAL -->
-<div class="course-modal" id="course-modal" hidden>
-
-    <div class="modal-content">
-
-        <button id="close-modal" class="close-modal">
-            &times;
-        </button>
-
-        <img id="modal-image" src="" alt="Course image">
-
-        <div class="modal-info">
-
-            <span id="modal-category"></span>
-
-            <h2 id="modal-title"></h2>
-
-            <p id="modal-instructor"></p>
-
-            <p id="modal-duration"></p>
-
-            <p id="modal-description"></p>
-
-            <h3 id="modal-price"></h3>
-
-            <button id="modal-enroll">
-                Enroll Now
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
             </button>
 
         </div>
 
-    </div>
+    </header>
 
-</div>
-    
-<!-- LESSON VIEWER -->
-<div class="lesson-modal" id="lesson-modal" hidden>
-    <div class="lesson-content">
 
-        <button id="close-lesson" class="close-lesson">&times;</button>
+    <!-- HERO SECTION -->
+    <main>
 
-        <h2 id="lesson-course-title">Course Title</h2>
+        <section class="hero">
 
-        <div class="lesson-layout">
-            <div class="lesson-sidebar">
-                <h3>Course Lessons</h3>
-                <div id="lesson-list"></div>
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <span class="hero-tag">
+                        <i class="fas fa-graduation-cap"></i>
+                        YOUR FUTURE STARTS HERE
+                    </span>
+
+                    <h1>
+                        Learn New Skills.
+                        <span>Build Your Future.</span>
+                    </h1>
+
+                    <p>
+                        Discover expert-led courses, develop practical
+                        skills and take your personal and professional
+                        growth to the next level.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="courses.html" class="btn-primary">
+                            Explore Courses
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="about.html" class="btn-secondary">
+                            Discover LearnSpace
+                        </a>
+
+                    </div>
+
+                    <div class="hero-trust">
+
+                        <div class="trust-avatars">
+                            <span>J</span>
+                            <span>M</span>
+                            <span>A</span>
+                            <span>K</span>
+                        </div>
+
+                        <div>
+                            <strong>Learn at your own pace</strong>
+                            <small>Build skills that matter.</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85"
+                            alt="Students collaborating while learning"
+                        >
+
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+
+                        <div class="floating-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+
+                        <div>
+                            <strong>Learn something new</strong>
+                            <small>Every single day</small>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+
+                        <div class="progress-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+
+                        <div>
+                            <strong>Keep growing</strong>
+                            <small>Your journey, your pace.</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="lesson-main">
-                <p id="lesson-number">Lesson 1</p>
-                <h2 id="lesson-title">Lesson Title</h2>
-                <div id="lesson-body"></div>
+        </section>
 
-                <button id="complete-lesson">
-                    Mark Lesson Complete
-                </button>
+
+        <!-- COURSE SEARCH -->
+        <section class="search-section">
+
+            <div class="container search-wrapper">
+
+                <div class="search-intro">
+                    <h2>What do you want to learn?</h2>
+                    <p>Find the right course for your next step.</p>
+                </div>
+
+                <form class="course-search" id="courseSearchForm">
+
+                    <i class="fas fa-search"></i>
+
+                    <input
+                        type="search"
+                        id="courseSearch"
+                        placeholder="Search for courses, skills..."
+                    >
+
+                    <button type="submit">
+                        Search Courses
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED COURSES -->
+        <section class="featured-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">LEARN SOMETHING NEW</span>
+                        <h2>Explore Popular Courses</h2>
+                        <p>Discover courses designed to help you grow.</p>
+                    </div>
+
+                    <a href="courses.html" class="view-all">
+                        View All Courses
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="course-grid" id="featuredCourses">
+
+                    <!-- Course cards will be added here in the next stage -->
+
+                </div>
+
+            </div>
+
+        </section>
+        
+        
+<!-- COURSE CATEGORIES -->
+<section class="categories-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-tag">FIND YOUR PATH</span>
+
+                <h2>Explore by Category</h2>
+
+                <p>
+                    Choose an area of interest and start developing
+                    valuable skills.
+                </p>
+            </div>
+
+            <a href="courses.html" class="view-all">
+                Explore All Categories
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="categories-grid">
+
+            <a href="courses.html?category=Development"
+               class="category-card">
+
+                <div class="category-icon development-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Development</h3>
+                    <p>Build websites and applications.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+
+            <a href="courses.html?category=Design"
+               class="category-card">
+
+                <div class="category-icon design-icon">
+                    <i class="fas fa-pen-ruler"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Design & Creativity</h3>
+                    <p>Turn creative ideas into designs.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+
+            <a href="courses.html?category=Marketing"
+               class="category-card">
+
+                <div class="category-icon marketing-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Digital Marketing</h3>
+                    <p>Grow brands and businesses online.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+
+            <a href="courses.html?category=Business"
+               class="category-card">
+
+                <div class="category-icon business-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Business</h3>
+                    <p>Develop entrepreneurial skills.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+
+            <a href="courses.html?category=Technology"
+               class="category-card">
+
+                <div class="category-icon technology-icon">
+                    <i class="fas fa-microchip"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Technology</h3>
+                    <p>Understand modern technologies.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+
+            <a href="courses.html?category=Personal Development"
+               class="category-card">
+
+                <div class="category-icon personal-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+
+                <div class="category-info">
+                    <h3>Personal Development</h3>
+                    <p>Improve your skills and mindset.</p>
+                    <span>Explore Courses <i class="fas fa-arrow-right"></i></span>
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+        
+        
+        
+<!-- WHY CHOOSE LEARNSPACE -->
+<section class="why-section">
+
+    <div class="container">
+
+        <div class="why-heading">
+
+            <span class="why-tag">THE LEARNSPACE ADVANTAGE</span>
+
+            <h2>
+                More Than Just Courses.
+                <span>A Better Way to Learn.</span>
+            </h2>
+
+            <p>
+                Learning should be practical, flexible and accessible.
+                We bring everything together to help you move forward.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <h3>Learn from Experts</h3>
+
+                <p>
+                    Explore thoughtfully designed lessons from
+                    experienced instructors and industry professionals.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <h3>Practical Learning</h3>
+
+                <p>
+                    Build real-world knowledge through practical
+                    exercises, projects and hands-on activities.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+
+                <h3>Flexible Learning</h3>
+
+                <p>
+                    Learn at your own pace and make progress
+                    whenever and wherever it works for you.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <h3>Track Your Progress</h3>
+
+                <p>
+                    Keep track of your learning journey and
+                    celebrate every milestone along the way.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="why-bottom">
+
+            <div>
+                <h3>Ready to invest in yourself?</h3>
+
+                <p>
+                    Take the next step towards your learning goals.
+                </p>
+            </div>
+
+            <a href="courses.html" class="why-cta">
+                Start Learning
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+        
+        
+<!-- HOW LEARNSPACE WORKS -->
+<section class="learning-journey">
+
+    <div class="container">
+
+        <div class="journey-heading">
+
+            <span class="section-tag">YOUR LEARNING JOURNEY</span>
+
+            <h2>Four Steps to a Better You</h2>
+
+            <p>
+                Getting started is simple. Follow your interests,
+                learn something valuable and keep growing.
+            </p>
+
+        </div>
+
+
+        <div class="journey-grid">
+
+            <div class="journey-step">
+
+                <div class="journey-number">
+                    <span>01</span>
+                    <div class="journey-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+
+                <h3>Discover</h3>
+
+                <p>
+                    Explore our course library and find subjects
+                    that match your interests and goals.
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-number">
+                    <span>02</span>
+                    <div class="journey-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                </div>
+
+                <h3>Enrol</h3>
+
+                <p>
+                    Choose a course and add it to your personal
+                    learning dashboard.
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-number">
+                    <span>03</span>
+                    <div class="journey-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                </div>
+
+                <h3>Learn</h3>
+
+                <p>
+                    Study your lessons, complete activities and
+                    develop practical knowledge.
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-number">
+                    <span>04</span>
+                    <div class="journey-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+
+                <h3>Grow</h3>
+
+                <p>
+                    Monitor your progress and celebrate
+                    your learning achievements.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="journey-bottom">
+
+            <p>
+                Every new skill begins with a decision to learn.
+            </p>
+
+            <a href="courses.html">
+                Find Your First Course
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- MEET OUR INSTRUCTORS -->
+<section class="instructors-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-tag">LEARN FROM THE BEST</span>
+
+                <h2>Meet Our Instructors</h2>
+
+                <p>
+                    Learn from experienced professionals passionate
+                    about sharing knowledge.
+                </p>
+            </div>
+
+            <a href="courses.html" class="view-all">
+                Explore Their Courses
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="instructors-grid">
+
+            <!-- INSTRUCTOR 1 -->
+            <article class="instructor-card">
+
+                <div class="instructor-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=85"
+                        alt="Portrait of Daniel Roberts"
+                        loading="lazy"
+                    >
+
+                    <div class="instructor-socials">
+                        <a href="#" aria-label="Daniel's LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" aria-label="Daniel's Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="instructor-details">
+                    <span class="instructor-specialty">WEB DEVELOPMENT</span>
+                    <h3>Daniel Roberts</h3>
+                    <p>Frontend Developer & Educator</p>
+                </div>
+
+            </article>
+
+
+            <!-- INSTRUCTOR 2 -->
+            <article class="instructor-card">
+
+                <div class="instructor-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=85"
+                        alt="Portrait of Sarah Mitchell"
+                        loading="lazy"
+                    >
+
+                    <div class="instructor-socials">
+                        <a href="#" aria-label="Sarah's LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" aria-label="Sarah's Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="instructor-details">
+                    <span class="instructor-specialty">UI/UX DESIGN</span>
+                    <h3>Sarah Mitchell</h3>
+                    <p>Product Designer & Creative Lead</p>
+                </div>
+
+            </article>
+
+
+            <!-- INSTRUCTOR 3 -->
+            <article class="instructor-card">
+
+                <div class="instructor-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=85"
+                        alt="Portrait of Michael Anderson"
+                        loading="lazy"
+                    >
+
+                    <div class="instructor-socials">
+                        <a href="#" aria-label="Michael's LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" aria-label="Michael's X">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="instructor-details">
+                    <span class="instructor-specialty">DIGITAL MARKETING</span>
+                    <h3>Michael Anderson</h3>
+                    <p>Digital Marketing Strategist</p>
+                </div>
+
+            </article>
+
+
+            <!-- INSTRUCTOR 4 -->
+            <article class="instructor-card">
+
+                <div class="instructor-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=85"
+                        alt="Portrait of Olivia Bennett"
+                        loading="lazy"
+                    >
+
+                    <div class="instructor-socials">
+                        <a href="#" aria-label="Olivia's LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" aria-label="Olivia's Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="instructor-details">
+                    <span class="instructor-specialty">BUSINESS</span>
+                    <h3>Olivia Bennett</h3>
+                    <p>Business Consultant & Mentor</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+        
+        
+        
+<!-- STUDENT TESTIMONIALS -->
+<section class="testimonials-section">
+
+    <div class="container">
+
+        <div class="testimonial-heading">
+
+            <span class="section-tag">STUDENT EXPERIENCES</span>
+
+            <h2>Learning That Makes a Difference</h2>
+
+            <p>
+                Discover how our sample learners describe
+                their learning experiences.
+            </p>
+
+        </div>
+
+
+        <div class="testimonials-grid">
+
+            <!-- TESTIMONIAL 1 -->
+            <article class="testimonial-card">
+
+                <div class="testimonial-top">
+
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <i class="fas fa-quote-right quote-icon"></i>
+
+                </div>
+
+                <p class="testimonial-message">
+                    "The web development course gave me a clear
+                    learning path. I especially enjoyed the practical
+                    lessons and project-based approach."
+                </p>
+
+                <div class="testimonial-person">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=85"
+                        alt="Sample learner portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Amara Johnson</h3>
+                        <span>Web Development Student</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TESTIMONIAL 2 -->
+            <article class="testimonial-card">
+
+                <div class="testimonial-top">
+
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <i class="fas fa-quote-right quote-icon"></i>
+
+                </div>
+
+                <p class="testimonial-message">
+                    "I wanted to improve my design skills, and the
+                    structured lessons made learning easier.
+                    The platform is simple and enjoyable to use."
+                </p>
+
+                <div class="testimonial-person">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=85"
+                        alt="Sample learner portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>David Williams</h3>
+                        <span>UI/UX Design Student</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TESTIMONIAL 3 -->
+            <article class="testimonial-card">
+
+                <div class="testimonial-top">
+
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <i class="fas fa-quote-right quote-icon"></i>
+
+                </div>
+
+                <p class="testimonial-message">
+                    "The flexible learning approach helped me study
+                    around my schedule. I could revisit lessons and
+                    work towards my goals at my own pace."
+                </p>
+
+                <div class="testimonial-person">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=150&q=85"
+                        alt="Sample learner portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Grace Thompson</h3>
+                        <span>Digital Marketing Student</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="testimonial-disclaimer">
+            <i class="fas fa-info-circle"></i>
+            These are illustrative sample testimonials, not verified student reviews.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CALL TO ACTION -->
+<section class="final-cta">
+    <div class="container final-cta-content">
+        <span class="cta-label">YOUR FUTURE STARTS HERE</span>
+
+        <h2>Your Next Chapter Starts with Learning.</h2>
+
+        <p>
+            Take the next step towards your goals.
+            Discover practical courses, develop valuable skills
+            and build a future you can be proud of.
+        </p>
+
+        <div class="cta-buttons">
+            <a href="courses.html" class="cta-primary">
+                Explore Courses
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="about.html" class="cta-secondary">
+                Learn About Us
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    </main>
+    
+    
+    
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </span>
+                    LearnSpace
+                </a>
+
+                <p>
+                    Empowering learners with practical knowledge,
+                    expert guidance and the skills needed to move
+                    confidently into the future.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Explore Courses</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- CATEGORIES -->
+            <div class="footer-column">
+                <h3>Popular Categories</h3>
+
+                <ul>
+                    <li><a href="courses.html?category=Development">Development</a></li>
+                    <li><a href="courses.html?category=Design">Design</a></li>
+                    <li><a href="courses.html?category=Marketing">Marketing</a></li>
+                    <li><a href="courses.html?category=Business">Business</a></li>
+                </ul>
+            </div>
+
+            <!-- LEARNING -->
+            <div class="footer-column">
+                <h3>For Learners</h3>
+
+                <ul>
+                    <li><a href="dashboard.html">My Learning</a></li>
+                    <li><a href="courses.html">Find a Course</a></li>
+                    <li><a href="contact.html">Get Support</a></li>
+                    <li><a href="contact.html">Send Feedback</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="currentYear"></span>
+                LearnSpace. All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
             </div>
         </div>
 
     </div>
-</div>
-    
-    <!-- AUTHENTICATION MODAL -->
-<div class="auth-modal" id="auth-modal" hidden>
-    <div class="auth-content">
+</footer>
 
-        <button id="close-auth" class="close-auth">&times;</button>
 
-        <h2 id="auth-heading">Create Your Account</h2>
-        <p id="auth-description">Join LearnSpace and start learning.</p>
 
-        <!-- SIGN UP FORM -->
-        <form id="signup-form">
-            <input type="text" id="signup-name"
-                placeholder="Full Name" required>
-
-            <input type="email" id="signup-email"
-                placeholder="Email Address" required>
-
-            <input type="password" id="signup-password"
-                placeholder="Create Password" minlength="6" required>
-
-            <button type="submit">Create Account</button>
-        </form>
-
-        <!-- LOGIN FORM -->
-        <form id="login-form" hidden>
-            <input type="email" id="login-email"
-                placeholder="Email Address" required>
-
-            <input type="password" id="login-password"
-                placeholder="Password" required>
-
-            <button type="submit">Login</button>
-        </form>
-
-        <p id="auth-message"></p>
-
-        <p class="auth-switch" id="auth-switch">
-            Already have an account?
-            <span id="show-login">Login</span>
-        </p>
-
-    </div>
-</div>
-    
-    
-    
     <script src="scripts/app.js"></script>
 
 </body>

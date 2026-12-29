@@ -6,11 +6,43 @@
 
 
 /* 1. GLOBAL STYLES */
+/* =========================================
+   GLOBAL RESET & RESPONSIVE FIX
+========================================= */
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
+}
+
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+section,
+header,
+footer {
+    max-width: 100%;
 }
 
 html {

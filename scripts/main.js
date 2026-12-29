@@ -126,3 +126,45 @@ if (floatingTop) {
 
 }
 
+
+// =================================
+// HOMEPAGE SECTION NAVIGATION
+// =================================
+
+const aboutSection = document.getElementById("about");
+const servicesSection = document.getElementById("services");
+
+const aboutLink = document.querySelector('.nav-link[href="#about"]');
+const servicesLink = document.querySelector('.nav-link[href="#services"]');
+const homeLink = document.querySelector('.nav-link[href="index.html"]');
+
+if (aboutSection && servicesSection) {
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                aboutLink?.classList.remove("active");
+                servicesLink?.classList.remove("active");
+                homeLink?.classList.remove("active");
+
+                if (entry.target.id === "about") {
+                    aboutLink?.classList.add("active");
+                }
+
+                if (entry.target.id === "services") {
+                    servicesLink?.classList.add("active");
+                }
+            }
+
+        });
+
+    }, {
+        threshold: 0.35
+    });
+
+    sectionObserver.observe(aboutSection);
+    sectionObserver.observe(servicesSection);
+}

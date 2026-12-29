@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Courses | LearnSpace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/courses.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </span>
+                LearnSpace
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link active">Explore Courses</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="dashboard.html" class="nav-link mobile-dashboard-link">My Learning</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="dashboard.html" class="login-link">My Learning</a>
+
+                <a href="courses.html" class="nav-cta">
+                    Start Learning
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="courses-hero">
+            <div class="container">
+
+                <div class="courses-hero-content">
+                    <span class="section-label">LEARN SOMETHING NEW</span>
+
+                    <h1>Explore Courses That <span>Move You Forward.</span></h1>
+
+                    <p>
+                        Discover practical courses designed to help you
+                        develop valuable skills, grow professionally
+                        and achieve your learning goals.
+                    </p>
+
+                    <div class="courses-hero-stats">
+                        <div>
+                            <strong>50+</strong>
+                            <span>Learning Resources</span>
+                        </div>
+
+                        <div>
+                            <strong>15+</strong>
+                            <span>Expert Instructors</span>
+                        </div>
+
+                        <div>
+                            <strong>10+</strong>
+                            <span>Learning Categories</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- COURSE CATALOGUE -->
+        <section class="catalogue-section">
+            <div class="container">
+
+                <div class="catalogue-heading">
+                    <div>
+                        <span class="section-label">OUR LEARNING LIBRARY</span>
+                        <h2>Find Your Next Course</h2>
+                        <p>Explore courses and discover what you can achieve.</p>
+                    </div>
+
+                    <span class="course-count" id="courseCount">
+                        0 courses available
+                    </span>
+                </div>
+
+
+                <!-- SEARCH -->
+                <div class="catalogue-search">
+                    <i class="fas fa-search"></i>
+
+                    <input
+                        type="search"
+                        id="courseSearchInput"
+                        placeholder="Search courses, skills or instructors..."
+                        aria-label="Search courses"
+                    >
+                </div>
+
+
+                <!-- FILTERS -->
+                <div class="catalogue-layout">
+
+                    <aside class="course-sidebar">
+
+                        <div class="filter-heading">
+                            <h3>Filters</h3>
+                            <button id="clearFilters" type="button">
+                                Clear all
+                            </button>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Categories</h4>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="All" checked>
+                                All Courses
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Development">
+                                Development
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Design">
+                                Design & Creativity
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Marketing">
+                                Digital Marketing
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Business">
+                                Business
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Technology">
+                                Technology
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category"
+                                    value="Personal Development">
+                                Personal Development
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Course Level</h4>
+
+                            <label>
+                                <input type="checkbox" name="level"
+                                    value="Beginner">
+                                Beginner
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="level"
+                                    value="Intermediate">
+                                Intermediate
+                            </label>
+
+                            <label>
+                                <input type="checkbox" name="level"
+                                    value="Advanced">
+                                Advanced
+                            </label>
+                        </div>
+
+                    </aside>
+
+
+                    <!-- COURSE RESULTS -->
+                    <div class="catalogue-results">
+
+                        <div class="catalogue-toolbar">
+                            <p>Showing available courses</p>
+
+                            <select id="courseSort" aria-label="Sort courses">
+                                <option value="popular">Most Popular</option>
+                                <option value="rating">Highest Rated</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+
+                        <div class="course-grid" id="allCourses">
+
+                            <!-- JavaScript will generate course cards here -->
+
+                        </div>
+
+                        <div class="empty-courses" id="emptyCourses" hidden>
+                            <i class="fas fa-book-open"></i>
+                            <h3>No courses found</h3>
+                            <p>Try changing your search or filter selections.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- REUSE THE FOOTER FROM index.html HERE -->
+  <footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </span>
+                    LearnSpace
+                </a>
+
+                <p>
+                    Empowering learners with practical knowledge,
+                    expert guidance and the skills needed to move
+                    confidently into the future.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Explore Courses</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- CATEGORIES -->
+            <div class="footer-column">
+                <h3>Popular Categories</h3>
+
+                <ul>
+                    <li><a href="courses.html?category=Development">Development</a></li>
+                    <li><a href="courses.html?category=Design">Design</a></li>
+                    <li><a href="courses.html?category=Marketing">Marketing</a></li>
+                    <li><a href="courses.html?category=Business">Business</a></li>
+                </ul>
+            </div>
+
+            <!-- LEARNING -->
+            <div class="footer-column">
+                <h3>For Learners</h3>
+
+                <ul>
+                    <li><a href="dashboard.html">My Learning</a></li>
+                    <li><a href="courses.html">Find a Course</a></li>
+                    <li><a href="contact.html">Get Support</a></li>
+                    <li><a href="contact.html">Send Feedback</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="currentYear"></span>
+                LearnSpace. All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+
+    <script src="scripts/app.js"></script>
+    <script src="scripts/courses.js"></script>
+
+</body>
+</html>

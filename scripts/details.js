@@ -34,6 +34,7 @@ const projects = {
 
     "gents-edit": {
         title: "The Gents Edit",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./The%20Gents%20edits/",
         category: "E-commerce Website",
         subtitle: "A stylish online fashion store concept created to showcase men's fashion and shopping experiences.",
         overview: "The Gents Edit is a fictional men's fashion e-commerce concept. It explores a modern shopping interface with carefully organized product displays, stylish visual presentation and responsive layouts designed to make browsing easier.",
@@ -54,6 +55,7 @@ const projects = {
 
     trivee: {
         title: "Trivee Empire",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Trivee%20empire/",
         category: "Fashion Website",
         subtitle: "An elegant fashion designer website concept that combines sophistication, creativity and a professional brand identity.",
         overview: "Trivee Empire is a fictional fashion brand website concept designed to present a fashion designer's identity, showcase collections and encourage customer inquiries. Its visual direction focuses on elegance, premium styling and a smooth browsing experience.",
@@ -74,6 +76,7 @@ const projects = {
 
     velora: {
         title: "Velora Estates",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Velora%20estates/",
         category: "Real Estate Website",
         subtitle: "A contemporary real estate website concept designed to showcase properties and make property discovery easier.",
         overview: "Velora Estates is a fictional real estate website concept. It focuses on property presentation, clear navigation and an organized layout that helps visitors explore available properties and learn more about the business.",
@@ -94,6 +97,7 @@ const projects = {
 
     edumanage: {
         title: "EduManage",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Edumanage/",
         category: "Education Dashboard",
         subtitle: "A school management portal concept designed to organize school information and provide role-based dashboard experiences.",
         overview: "EduManage is a fictional secondary school management portal built as a frontend development project. The concept explores administrative dashboards, student and teacher management interfaces, and role-based navigation for different school users.",
@@ -115,6 +119,7 @@ const projects = {
 
     vera: {
         title: "Vera Restaurant",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Vera/",
         category: "Restaurant E-commerce",
         subtitle: "A modern restaurant website concept with a rich visual identity and an engaging food ordering experience.",
         overview: "Vera Restaurant is a fictional restaurant website concept designed to present a restaurant's food offerings and brand identity. It explores attractive food presentation, organized menu sections and a user-friendly ordering interface.",
@@ -135,6 +140,7 @@ const projects = {
 
     portfolio: {
         title: "Personal Portfolio",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./The%20Gents%20edits/",
         category: "Portfolio Website",
         subtitle: "A personal developer portfolio designed to showcase projects, technical skills and professional information.",
         overview: "This portfolio website presents my frontend development journey, selected projects and areas of interest. It is designed to provide visitors with a clear overview of my work, skills and contact information.",
@@ -156,6 +162,7 @@ const projects = {
 
     dailytrack: {
         title: "Daily Track",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Daily%20track/",
         category: "Productivity Dashboard",
         subtitle: "A habit and productivity tracking concept designed to help users organize daily activities and monitor progress.",
         overview: "Daily Track is a fictional productivity application concept. It explores a simple dashboard experience where users can organize habits, record daily progress and review their activity through an organized interface.",
@@ -176,6 +183,7 @@ const projects = {
 
     groomly: {
         title: "Groomly",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Groomly/",
         category: "E-commerce Website",
         subtitle: "A modern men's grooming store concept designed to present grooming products through a clean shopping experience.",
         overview: "Groomly is a fictional men's grooming e-commerce concept. It focuses on product presentation, organized shopping sections and a modern visual identity that makes browsing grooming essentials straightforward.",
@@ -196,6 +204,7 @@ const projects = {
 
     learnspace: {
         title: "LearnSpace",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Learnspace/",
         category: "Education Platform",
         subtitle: "An online learning platform concept designed to help learners discover courses and organize their learning activities.",
         overview: "LearnSpace is a fictional online learning platform concept. It explores course discovery, category filtering, enrollment interfaces and a simple dashboard experience using browser-based storage.",
@@ -217,6 +226,7 @@ const projects = {
 
     savory: {
         title: "Savory Bites",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Savorybites/",
         category: "Food E-commerce",
         subtitle: "A modern food business website concept designed to showcase food offerings and provide a convenient ordering interface.",
         overview: "Savory Bites is a fictional food business website concept. It explores food presentation, menu organization and a visually engaging interface that helps visitors discover products and learn about the business.",
@@ -237,6 +247,7 @@ const projects = {
 
     wanderlust: {
         title: "Wanderlust",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Wanderlust/",
         category: "Travel Website",
         subtitle: "A travel agency website concept designed to inspire exploration and present travel destinations and trip packages.",
         overview: "Wanderlust is a fictional travel agency website concept. It focuses on destination presentation, travel package information and an engaging booking inquiry experience through a responsive interface.",
@@ -257,6 +268,7 @@ const projects = {
 
     careerconnect: {
         title: "CareerConnect",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Career%20connect/",
         category: "Career Dashboard",
         subtitle: "A career platform concept designed to provide job seekers with an organized interface for managing their professional profiles.",
         overview: "CareerConnect is a fictional career platform concept. It explores a job seeker dashboard, profile management and an organized interface for presenting career-related information.",
