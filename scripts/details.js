@@ -140,7 +140,7 @@ const projects = {
 
     portfolio: {
         title: "Personal Portfolio",
-        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./The%20Gents%20edits/",
+        liveUrl: "https://alafe930.github.io/Personal-portfolio-website./Personal%20portfolio%20website/",
         category: "Portfolio Website",
         subtitle: "A personal developer portfolio designed to showcase projects, technical skills and professional information.",
         overview: "This portfolio website presents my frontend development journey, selected projects and areas of interest. It is designed to provide visitors with a clear overview of my work, skills and contact information.",
